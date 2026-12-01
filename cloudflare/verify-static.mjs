@@ -44,4 +44,24 @@ for(const slug of ['','about/','class/','coaches/','locations/','partner/']){
   assert.ok(!/name=['"]robots['"][^>]*noindex/.test(html));
   assert.ok(html.includes('line.me/R/ti/p/@869usyqy'));
 }
-console.log(JSON.stringify({result:'pass',pages:6,files:files.length,scope:'Static publication integrity'}));
+// Discover published pages so future routes cannot silently miss the sitemap.
+const canonicalOrigin='https://playtt.tw';
+const publicUrls=[];
+for(const file of files.filter(file=>path.basename(file)==='index.html')){
+  const html=await readFile(file,'utf8');
+  if(/<meta\b[^>]*name=['"]robots['"][^>]*content=['"][^'"]*\bnoindex\b/i.test(html))continue;
+  const relative=path.relative(root,path.dirname(file)).split(path.sep).join('/');
+  const expected=canonicalOrigin+'/'+(relative?relative+'/':'');
+  const canonical=html.match(/<link\b[^>]*rel=['"]canonical['"][^>]*href=['"]([^'"]+)/i)?.[1];
+  assert.equal(canonical,expected,'Canonical URL must match published route: '+file);
+  publicUrls.push(expected);
+}
+const sitemap=await readFile(path.join(root,'sitemap.xml'),'utf8');
+assert.match(sitemap,/<urlset\b[^>]*xmlns="http:\/\/www.sitemaps.org\/schemas\/sitemap\/0.9"/);
+const sitemapUrls=[...sitemap.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(m=>m[1]);
+assert.equal(sitemapUrls.length,new Set(sitemapUrls).size,'Duplicate sitemap URL');
+assert.deepEqual([...sitemapUrls].sort(),publicUrls.sort(),'Sitemap must contain exactly the published canonical pages');
+const robots=await readFile(path.join(root,'robots.txt'),'utf8');
+assert.match(robots,/^Sitemap:\s*https:\/\/playtt\.tw\/sitemap\.xml\s*$/m);
+assert.ok(!/^Disallow:\s*\/\s*$/m.test(robots),'Public site must allow crawling');
+console.log(JSON.stringify({result:'pass',pages:publicUrls.length,sitemapUrls:sitemapUrls.length,files:files.length,scope:'Static publication integrity'}));
