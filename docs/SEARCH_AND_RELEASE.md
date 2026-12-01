@@ -4,7 +4,7 @@
 
 ## 發布方式
 
-正式內容位於 `cloudflare/public`。Cloudflare Pages 專案 `playtt-brand-preview` 使用 GitHub 的 `dropout-tech/playtt`，建置根目錄 `cloudflare`、命令 `node verify-static.mjs`、輸出 `public`；環境變數 `SKIP_DEPENDENCY_INSTALL=1`。主分支合併完成後，正式分支改為 `master`；設定與部署結果記錄於本輪驗收文件。
+正式內容位於 `cloudflare/public`。Cloudflare Pages 專案 `playtt-brand-preview` 使用 GitHub 的 `dropout-tech/playtt`，建置根目錄 `cloudflare`、命令 `node verify-static.mjs`、輸出 `public`；環境變數 `SKIP_DEPENDENCY_INSTALL=1`。PR #4 已合併為 `3c47364a407715252a2749199cfba20e9cb23acf`，正式分支已改為 `master` 並讀回自動部署啟用；[本輪驗收紀錄](verification/release-search-20261202/README.md)。
 
 `.github/workflows/deploy.yml` 已由舊React／GitHub Pages發布改為只讀靜態檔及sitemap驗證；不再建立另一個舊站部署，也不需要Pages寫入權限。Cloudflare既有Git整合負責發布。
 
@@ -16,7 +16,7 @@ WordPress匯出器從 `wordpress/lets-play/inc/pages.json` 產生路徑及sitema
 
 `verify-static.mjs` 現在另外核對所有實際公開 `index.html` 與sitemap一對一相符、canonical等於正式路徑、沒有重複網址，且robots未封鎖全站。新增頁面漏入sitemap、混入預覽網址或未發布路徑會失敗。5項回歸測試涵蓋現況、未來新增頁面先失敗再補齊通過、重複項目、外站網址及全站封鎖。
 
-Search Console 使用 `info@dropout.tw` 的 `playtt.tw` 網域資源，涵蓋子網域與HTTP／HTTPS，方便後續擴展監測。新增資源／DNS驗證及提交已獲使用者於本輪明確授權。Google接受sitemap不等於所有頁面立即被收錄；提交與讀取狀態另記，不以公開檔存在冒充提交成功。
+Search Console 使用 `info@dropout.tw` 的 `playtt.tw` 網域資源，涵蓋子網域與HTTP／HTTPS，方便後續擴展監測。新增資源／DNS驗證及提交已獲使用者於本輪明確授權。2026-12-02 已完成 DNS TXT 驗證及提交，報表顯示「成功」、探索到 6 個網頁及 0 部影片。保留 Google 驗證 TXT；既有郵件 DNS 不改。探索到網址不等於所有頁面已被收錄。
 
 ## 後續擴展建議
 

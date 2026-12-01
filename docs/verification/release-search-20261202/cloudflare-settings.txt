@@ -1,0 +1,191 @@
+
+  - tablist:
+    - tab "Deployments":
+      - generic: Deployments
+    - tab "Metrics":
+      - generic: Metrics
+    - tab "Custom domains":
+      - generic: Custom domains
+    - tab "Settings" [selected]:
+      - generic: Settings
+  - button:
+  - button:
+  - link "dropout-tech/playtt":
+    - /url: https://github.com/dropout-tech/playtt
+    - generic: dropout-tech/playtt
+  - heading "Build" [level=2]
+  - heading "Git repository" [level=3]
+  - link "dropout-tech/playtt":
+    - /url: https://github.com/dropout-tech/playtt
+    - generic: dropout-tech/playtt
+  - button "Disconnect":
+    - generic: Disconnect
+  - link "Manage":
+    - /url: https://github.com/settings/installations/172969072
+    - generic: Manage
+  - heading "Build configuration" [level=3]
+  - generic: "Build command:"
+  - text: node verify-static.mjs
+  - generic: "Build output:"
+  - text: public
+  - generic: "Root directory:"
+  - text: cloudflare
+  - generic: "Build comments:"
+  - text: Enabled
+  - button "Edit":
+  - heading "Build cache Beta" [level=3]:
+    - generic: Build cache
+    - generic: Beta
+  - generic: Disabled
+  - button "Enable":
+    - generic: Enable
+  - heading "Branch control" [level=3]
+  - generic: "Production branch:"
+  - text: master
+  - generic: "Automatic deployments:"
+  - text: Enabled
+  - button "Edit" [active]:
+  - heading "Build watch paths" [level=3]
+  - generic: "Include paths:"
+  - code: "*"
+  - button "Edit":
+  - heading "Build system version" [level=3]
+  - generic: Version 3
+  - button "Edit":
+  - heading "Deploy Hooks" [level=3]:
+    - generic: Deploy Hooks
+  - generic: No deploy hooks defined
+  - button "Add Deploy hooks":
+  - heading "Variables and secrets" [level=2]
+  - button "Add":
+    - generic: Add
+  - paragraph:
+    - text: Define the text, secret or build variables for your project
+    - link "Documentation":
+      - /url: https://developers.cloudflare.com/pages/configuration/build-configuration/#environment-variables
+  - table:
+    - rowgroup:
+      - row "Type Name Value Actions":
+        - columnheader "Type":
+          - paragraph: Type
+        - columnheader "Name":
+          - paragraph: Name
+        - columnheader "Value":
+          - paragraph: Value
+        - columnheader "Actions":
+          - generic: Actions
+    - rowgroup:
+      - row "Type Name SKIP_DEPENDENCY_INSTALL Value 1 Delete":
+        - cell "Type":
+          - generic: Type
+          - combobox "Type":
+            - generic: Text
+          - textbox: plain_text
+        - cell "Name SKIP_DEPENDENCY_INSTALL":
+          - generic: Name
+          - textbox "Name": SKIP_DEPENDENCY_INSTALL
+        - cell "Value 1":
+          - generic: Value
+          - textbox "Value": "1"
+        - cell "Delete":
+          - button "Delete":
+  - heading "Bindings" [level=2]
+  - button "Add":
+    - generic: Add
+  - paragraph:
+    - text: Define the set of resources available to your
+    - link "Pages Functions":
+      - /url: https://developers.cloudflare.com/pages/platform/functions
+      - generic: Pages Functions
+    - link "Documentation":
+      - /url: https://developers.cloudflare.com/pages/functions/bindings/
+  - generic: Configure ways to interact with storage, databases, AI and more from your Worker
+  - heading "Runtime" [level=2]
+  - paragraph:
+    - text: Define the runtime configuration for your
+    - link "Pages Functions":
+      - /url: https://developers.cloudflare.com/pages/platform/functions
+      - generic: Pages Functions
+  - generic: Placement
+  - button:
+  - combobox "Placement":
+    - generic: Default
+  - textbox: "off"
+  - generic: Compatibility date
+  - button:
+  - button "2026-11-16":
+    - text: 2026-11-16
+  - generic: Compatibility flags
+  - button:
+  - combobox "Compatibility flags"
+  - textbox
+  - heading "Fail open/closed" [level=3]:
+    - generic: Fail open/closed
+  - generic: Fail open
+  - button "Edit":
+  - heading "General" [level=2]
+  - heading "Name" [level=3]
+  - generic: playtt-brand-preview
+  - button "Rename":
+    - generic: Rename
+  - heading "Notifications" [level=3]
+  - generic: Subscribe to specific events by adding a notification to your project
+  - link "Manage":
+    - /url: /3baadbd4abd9fd63c7f7e51664b26f67/notifications
+    - generic: Manage
+  - heading "Preview access" [level=3]
+  - text: Preview deployments are public by default. Restrict previews with
+  - link "Cloudflare Access":
+    - /url: https://www.cloudflare.com/teams-access/
+    - generic: Cloudflare Access
+  - text: so visitors must sign in before viewing them.
+  - generic: You can customize who is allowed in Zero Trust.
+  - generic: This protects preview deployment URLs only. Production pages.dev and custom domains are managed separately in Zero Trust.
+  - button "Restrict previews":
+    - generic: Restrict previews
+  - generic: Permanently delete this Pages project including all deployments, assets, functions and configurations associated with it.
+  - button "Delete":
+    - generic: Delete
+  - complementary:
+    - combobox:
+      - generic: Production
+    - textbox: production
+    - navigation:
+      - list:
+        - link "Build":
+          - /url: "#build"
+          - generic: Build
+        - link "Variables and secrets":
+          - /url: "#variables"
+          - generic: Variables and secrets
+        - link "Bindings":
+          - /url: "#bindings"
+          - generic: Bindings
+        - link "Runtime":
+          - /url: "#runtime-section"
+          - generic: Runtime
+        - link "General":
+          - /url: "#general"
+          - generic: General
+    - link "Pages configuration":
+      - /url: https://developers.cloudflare.com/pages/configuration/
+      - generic: Pages configuration
+- contentinfo:
+  - list:
+    - link "Support":
+      - /url: https://support.cloudflare.com
+    - link "System status":
+      - /url: https://www.cloudflarestatus.com
+    - link "Careers":
+      - /url: https://www.cloudflare.com/careers/
+    - link "Terms of Use":
+      - /url: https://www.cloudflare.com/website-terms/
+    - link "Report Security Issues":
+      - /url: https://www.cloudflare.com/disclosure/
+    - link "Privacy Policy":
+      - /url: https://www.cloudflare.com/privacypolicy/
+    - button "A blue and white pill with a checkmark and an x, representing privacy choices Cookie Preferences":
+      - img "A blue and white pill with a checkmark and an x, representing privacy choices"
+      - text: Cookie Preferences
+    - generic: © 2026 Cloudflare, Inc.
+- region "Notifications"

@@ -8,7 +8,7 @@
 node verify-static.mjs
 ```
 
-已建立免費 Cloudflare Pages 專案 `playtt-brand-preview`，公開預覽：https://playtt-brand-preview.pages.dev 。GitHub 來源限定 `dropout-tech/playtt`，production branch 暫用 `codex/playtt-wordpress-cloudflare`，根目錄 `cloudflare`，建置 `node verify-static.mjs`，輸出 `public`，環境變數 `SKIP_DEPENDENCY_INSTALL=1`。建置只使用 Node 內建模組，避免根目錄舊站 Yarn lock 影響發布。
+已建立免費 Cloudflare Pages 專案 `playtt-brand-preview`，正式網站：https://playtt.tw/ 。GitHub 來源限定 `dropout-tech/playtt`，production branch 自 2026-12-02 改為 `master` 並啟用自動部署，根目錄 `cloudflare`，建置 `node verify-static.mjs`，輸出 `public`，環境變數 `SKIP_DEPENDENCY_INSTALL=1`。建置只使用 Node 內建模組，避免根目錄舊站 Yarn lock 影響發布。完整品牌候選仍在獨立預覽分支；[發布與搜尋維護](../docs/SEARCH_AND_RELEASE.md)。
 
 現有 `wrangler.jsonc` 是可選 Workers 靜態資產部署設定；Pages 會略過它，使用上述儀表板設定。CLI Workers 部署仍需另外授權，未部署動態 WordPress Worker。
 

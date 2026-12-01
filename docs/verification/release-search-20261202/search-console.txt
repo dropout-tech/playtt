@@ -1,0 +1,143 @@
+- banner:
+  - button "主選單":
+  - link "Google Search Console":
+    - /url: ./search-console?resource_id=sc-domain%3Aplaytt.tw
+  - search:
+    - textbox [disabled]: 檢查「playtt.tw」中的任何網址
+    - combobox "檢查「noworry.club」中的任何網址"
+    - button "搜尋":
+  - button "說明":
+    - generic: help_outline
+  - tooltip: 說明
+  - button "使用者設定":
+    - generic: manage_accounts
+  - tooltip: 使用者設定
+  - button "未讀訊息：1":
+    - generic: notifications
+  - tooltip: 留言
+  - generic: "1"
+  - button "Google 應用程式":
+  - button "Google 帳戶： 琢奧科技有限公司 (info@dropout.tw)":
+- dialog "navigational drawer":
+  - navigation "主要":
+    - button "搜尋資源":
+      - img "網站小圖示"
+      - combobox "playtt.tw"
+      - generic: 
+    - link "概述":
+      - /url: ./search-console?resource_id=sc-domain%3Aplaytt.tw
+      - generic: home
+      - generic: 概述
+    - link "深入分析":
+      - /url: ./search-console/performance/insights?resource_id=sc-domain%3Aplaytt.tw
+      - generic: lightbulb_2
+      - generic: 深入分析
+    - link "成效":
+      - /url: ./search-console/performance/search-analytics?resource_id=sc-domain%3Aplaytt.tw
+      - generic: trending_up
+      - generic: 成效
+    - button "網址審查":
+      - generic: search
+      - generic: 網址審查
+    - generic: 產生索引
+    - button "「產生索引」報表部分" [expanded]:
+      - generic: keyboard_arrow_up
+    - link "網頁":
+      - /url: ./search-console/index?resource_id=sc-domain%3Aplaytt.tw
+      - generic: file_copy
+      - generic: 網頁
+    - link "Sitemap":
+      - /url: ./search-console/sitemaps?resource_id=sc-domain%3Aplaytt.tw
+      - generic: account_tree
+      - generic: Sitemap
+    - link "移除網址":
+      - /url: ./search-console/removals?resource_id=sc-domain%3Aplaytt.tw
+      - generic: visibility_off
+      - generic: 移除網址
+    - generic: 體驗
+    - button "「體驗」報表部分" [expanded]:
+      - generic: keyboard_arrow_up
+    - link "網站使用體驗核心指標":
+      - /url: ./search-console/core-web-vitals?resource_id=sc-domain%3Aplaytt.tw
+      - generic: speed
+      - generic: 網站使用體驗核心指標
+    - generic: 安全性與人工判決處罰
+    - button "「安全性與人工判決處罰」報表部分":
+      - generic: keyboard_arrow_down
+    - link "連結報告":
+      - /url: ./search-console/links?resource_id=sc-domain%3Aplaytt.tw
+      - generic: link_2
+      - generic: 連結
+    - link "成就":
+      - /url: ./search-console/achievements?resource_id=sc-domain%3Aplaytt.tw
+      - generic: trophy
+      - generic: 成就
+    - link "設定":
+      - /url: ./search-console/settings?resource_id=sc-domain%3Aplaytt.tw
+      - generic: settings
+      - generic: 設定
+    - button "提交意見":
+      - generic: feedback
+      - generic: 提交意見
+    - button "關於 Search Console":
+      - generic: info
+      - generic: 關於 Search Console
+    - link "隱私權":
+      - /url: https://myaccount.google.com/privacypolicy?hl=zh-TW
+    - link "條款":
+      - /url: https://myaccount.google.com/termsofservice?hl=zh-TW
+- navigation "導覽標記":
+  - heading "Sitemap" [level=1]
+- main:
+  - generic: 新增 Sitemap
+  - textbox "輸入 Sitemap 網址"
+  - generic: 輸入 Sitemap 網址
+  - button "提交" [disabled] [active]:
+    - generic: 提交
+  - heading "已提交的 Sitemap" [level=1]:
+    - generic: 已提交的 Sitemap
+  - button "篩選表格列":
+    - generic: 
+  - table:
+    - rowgroup:
+      - row "Sitemap 類型 已送出 上次讀取時間 狀態 系統探索到的網頁 系統探索到的影片":
+        - columnheader "Sitemap":
+          - text: Sitemap
+        - columnheader "類型":
+          - text: 類型
+        - columnheader "已送出":
+          - text: 已送出
+        - columnheader "上次讀取時間":
+          - text: 上次讀取時間
+        - columnheader "狀態":
+          - text: 狀態
+        - columnheader "系統探索到的網頁":
+          - text: 系統探索到的網頁
+        - columnheader "系統探索到的影片":
+          - text: 系統探索到的影片
+        - columnheader
+    - rowgroup:
+      - row "https://playtt.tw/sitemap.xml Sitemap 2026年12月2日 2026年12月2日 成功 6 0":
+        - cell "https://playtt.tw/sitemap.xml"
+        - cell "Sitemap"
+        - cell "2026年12月2日"
+        - cell "2026年12月2日"
+        - cell "成功":
+          - generic: 成功
+        - cell "6"
+        - cell "0"
+        - cell:
+          - button:
+            - generic: 
+  - generic: 每頁列數：
+  - listbox "每頁列數":
+    - option "5"
+    - option "10" [selected]
+    - option "25"
+    - option "50"
+    - option "100"
+    - option "250"
+    - option "500"
+  - generic: 1-1 列，共 1 列
+  - generic: 
+  - generic: 

@@ -1,5 +1,7 @@
 # WordPress 與 Cloudflare 操作手冊
 
+2026-12-02：PR #4 已合併至預設主分支 `master`，Cloudflare Pages 正式分支已同步改為 `master`。Search Console 網域驗證與 sitemap 提交成功，讀取 6 頁。最新發布規則以[主分支發布與搜尋收錄](SEARCH_AND_RELEASE.md)為準；下文 11 月的分支與版本敘述保留為歷史紀錄。正式站維持既有版型及 21 位教練，完整品牌預覽與私人 WordPress 後台尚未切換。
+
 目前環境、交付版本、A01–A20證據與執行條件統一見[2026-11-25交付總表](RELEASE_READINESS_20261125.md)。本文件保留早期操作紀錄；不同版本的安裝／後台試驗不可合併視為最新版本已在正式環境完成。
 
 ## 最新主題與內容編輯

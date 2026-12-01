@@ -1,0 +1,134 @@
+Name
+Type
+Content
+Proxy status
+TTL
+Tags
+Comment
+Details
+gm1._domainkey.playtt.tw
+CNAME
+gm1.gandimail.net
+DNS only
+Auto
+—
+—
+—
+Edit
+gm2._domainkey.playtt.tw
+CNAME
+gm2.gandimail.net
+DNS only
+Auto
+—
+—
+—
+Edit
+gm3._domainkey.playtt.tw
+CNAME
+gm3.gandimail.net
+DNS only
+Auto
+—
+—
+—
+Edit
+playtt.tw
+CNAME
+playtt-brand-preview.pages.dev
+Proxied
+Auto
+—
+—
+—
+Edit
+webmail.playtt.tw
+CNAME
+webmail.gandi.net
+DNS only
+Auto
+—
+—
+—
+Edit
+www.playtt.tw
+CNAME
+playtt-brand-preview.pages.dev
+Proxied
+Auto
+—
+—
+—
+Edit
+playtt.tw
+MX
+spool.mail.gandi.net
+DNS only
+Auto
+—
+—
+10
+Edit
+playtt.tw
+MX
+fb.mail.gandi.net
+DNS only
+Auto
+—
+—
+50
+Edit
+_imaps._tcp.playtt.tw
+SRV
+1 993 mail.gandi.net
+DNS only
+Auto
+—
+—
+0
+Edit
+_imap._tcp.playtt.tw
+SRV
+0 0 .
+DNS only
+Auto
+—
+—
+0
+Edit
+_pop3s._tcp.playtt.tw
+SRV
+1 995 mail.gandi.net
+DNS only
+Auto
+—
+—
+10
+Edit
+_pop3._tcp.playtt.tw
+SRV
+0 0 .
+DNS only
+Auto
+—
+—
+0
+Edit
+_submission._tcp.playtt.tw
+SRV
+1 465 mail.gandi.net
+DNS only
+Auto
+—
+—
+0
+Edit
+playtt.tw
+TXT
+"v=spf1 include:_mailcust.gandi.net ?all"
+DNS only
+Auto
+—
+—
+—
+Edit
