@@ -1,0 +1,149 @@
+
+  - generic: Production
+  - heading "Deployment details" [level=1]
+  - paragraph: "Deployment ID: ea14027d-176d-4bcd-ac72-733b3cc70b87"
+  - paragraph:
+    - text: "Deployment URL:"
+    - link "https://ea14027d.playtt-brand-preview.pages.dev":
+      - /url: https://ea14027d.playtt-brand-preview.pages.dev
+  - generic: "Aliases:"
+  - list:
+    - link "playtt.tw":
+      - /url: https://playtt.tw
+    - text: ","
+    - link "www.playtt.tw":
+      - /url: https://www.playtt.tw
+  - button "Manage deployment":
+    - generic: Manage deployment
+  - generic: "Repository:"
+  - link "dropout-tech/playtt":
+    - /url: https://github.com/dropout-tech/playtt
+    - generic: dropout-tech/playtt
+  - generic: "Branch:"
+  - generic: master
+  - link "105e92d":
+    - /url: https://github.com/dropout-tech/playtt/commit/105e92dfbe728c506b64212660709b0aa1db5f61
+  - generic: Document verified Search Console sitemap and master publication
+  - generic: "Status:"
+  - generic: success
+  - time: 12:33AM December 2, 2026
+  - generic: "Duration:"
+  - generic: 15s
+  - generic "Build settings 1":
+    - generic: ›
+    - generic: Build settings
+    - generic: "1"
+  - link "Build log":
+    - /url: /3baadbd4abd9fd63c7f7e51664b26f67/pages/view/playtt-brand-preview/ea14027d-176d-4bcd-ac72-733b3cc70b87
+    - generic: Build log
+  - link "Assets uploaded":
+    - /url: /3baadbd4abd9fd63c7f7e51664b26f67/pages/view/playtt-brand-preview/ea14027d-176d-4bcd-ac72-733b3cc70b87/files
+    - generic: Assets uploaded
+  - link "Functions":
+    - /url: /3baadbd4abd9fd63c7f7e51664b26f67/pages/view/playtt-brand-preview/ea14027d-176d-4bcd-ac72-733b3cc70b87/functions
+    - generic: Functions
+  - link "Redirects":
+    - /url: /3baadbd4abd9fd63c7f7e51664b26f67/pages/view/playtt-brand-preview/ea14027d-176d-4bcd-ac72-733b3cc70b87/redirects
+    - generic: Redirects
+  - link "Headers":
+    - /url: /3baadbd4abd9fd63c7f7e51664b26f67/pages/view/playtt-brand-preview/ea14027d-176d-4bcd-ac72-733b3cc70b87/headers
+    - generic: Headers
+  - heading "Build log" [level=2]
+  - generic: initialize
+  - generic: 2s
+  - generic: clone repo
+  - generic: 4s
+  - generic: build
+  - generic: 4s
+  - generic: deploy
+  - generic: 5s
+  - button "Copy log":
+    - generic: Copy log
+  - button "Download log":
+    - generic: Download log
+  - generic: "1"
+  - generic: "2"
+  - generic: "3"
+  - generic: "4"
+  - generic: "5"
+  - generic: "6"
+  - generic: "7"
+  - generic: "8"
+  - generic: "9"
+  - generic: "10"
+  - generic: "11"
+  - generic: "12"
+  - generic: "13"
+  - generic: "14"
+  - generic: "15"
+  - generic: "16"
+  - generic: "17"
+  - generic: "18"
+  - generic: "19"
+  - generic: "20"
+  - generic: "21"
+  - generic: "22"
+  - generic: "23"
+  - generic: "24"
+  - generic: "25"
+  - generic: "26"
+  - generic: "27"
+  - generic: "28"
+  - generic: "29"
+  - generic: "30"
+  - generic: "31"
+  - generic: "32"
+  - generic: "33"
+  - code:
+    - generic: 2026-12-01T16:33:41.91448Z Cloning repository...
+    - generic: 2026-12-01T16:33:45.154162Z From https://github.com/dropout-tech/playtt
+    - generic: 2026-12-01T16:33:45.154552Z * branch 105e92dfbe728c506b64212660709b0aa1db5f61 -> FETCH_HEAD
+    - generic: 2026-12-01T16:33:45.154615Z
+    - generic: 2026-12-01T16:33:45.732884Z HEAD is now at 105e92d Document verified Search Console sitemap and master publication
+    - generic: 2026-12-01T16:33:45.733407Z
+    - generic: 2026-12-01T16:33:46.108326Z
+    - generic: 2026-12-01T16:33:46.108844Z Using v2 root directory strategy
+    - generic: "2026-12-01T16:33:46.122556Z Success: Finished cloning repository files"
+    - generic: 2026-12-01T16:33:47.368943Z Checking for configuration in a Wrangler configuration file (BETA)
+    - generic: 2026-12-01T16:33:47.369423Z
+    - generic: 2026-12-01T16:33:47.369823Z Found wrangler.json file. Reading build configuration...
+    - generic: "2026-12-01T16:33:47.489406Z A Wrangler configuration file was found but it does not appear to be valid. Did you mean to use wrangler.toml to configure Pages? If so, then make sure the file is valid and contains the `pages_build_output_dir` property. Skipping file and continuing."
+    - generic: "2026-12-01T16:33:47.873013Z Detected the following tools from environment: npm@10.9.9, yarn@4.9.1, nodejs@22.23.4"
+    - generic: 2026-12-01T16:33:47.873412Z SKIP_DEPENDENCY_INSTALL is present in environment. Skipping automatic dependency installation.
+    - generic: "2026-12-01T16:33:47.87365Z Executing user command: node verify-static.mjs"
+    - generic: "2026-12-01T16:33:48.290655Z {\"result\":\"pass\",\"pages\":6,\"sitemapUrls\":6,\"files\":69,\"scope\":\"Static publication integrity\"}"
+    - generic: 2026-12-01T16:33:48.302831Z Finished
+    - generic: 2026-12-01T16:33:48.895771Z Checking for configuration in a Wrangler configuration file (BETA)
+    - generic: 2026-12-01T16:33:48.896334Z
+    - generic: 2026-12-01T16:33:48.896557Z Found wrangler.json file. Reading build configuration...
+    - generic: "2026-12-01T16:33:49.009963Z A Wrangler configuration file was found but it does not appear to be valid. Did you mean to use wrangler.toml to configure Pages? If so, then make sure the file is valid and contains the `pages_build_output_dir` property. Skipping file and continuing."
+    - generic: "2026-12-01T16:33:49.01076Z Note: No functions dir at /functions found. Skipping."
+    - generic: 2026-12-01T16:33:49.010936Z Validating asset output directory
+    - generic: 2026-12-01T16:33:50.142152Z Deploying your site to Cloudflare's global network...
+    - generic: 2026-12-01T16:33:50.918791Z Parsed 2 valid redirect rules.
+    - generic: 2026-12-01T16:33:50.919137Z Parsed 3 valid header rules.
+    - generic: 2026-12-01T16:33:51.865461Z Uploading... (67/67)
+    - generic: 2026-12-01T16:33:51.86596Z ✨ Success! Uploaded 0 files (67 already uploaded) (0.26 sec)
+    - generic: 2026-12-01T16:33:51.86607Z
+    - generic: 2026-12-01T16:33:52.325276Z ✨ Upload complete!
+    - generic: "2026-12-01T16:33:53.290772Z Success: Assets published!"
+    - generic: "2026-12-01T16:33:55.331626Z Success: Your site was deployed!"
+- contentinfo:
+  - list:
+    - link "Support":
+      - /url: https://support.cloudflare.com
+    - link "System status":
+      - /url: https://www.cloudflarestatus.com
+    - link "Careers":
+      - /url: https://www.cloudflare.com/careers/
+    - link "Terms of Use":
+      - /url: https://www.cloudflare.com/website-terms/
+    - link "Report Security Issues":
+      - /url: https://www.cloudflare.com/disclosure/
+    - link "Privacy Policy":
+      - /url: https://www.cloudflare.com/privacypolicy/
+    - button "A blue and white pill with a checkmark and an x, representing privacy choices Cookie Preferences":
+      - img "A blue and white pill with a checkmark and an x, representing privacy choices"
+      - text: Cookie Preferences
+    - generic: © 2026 Cloudflare, Inc.
+- region "Notifications"
