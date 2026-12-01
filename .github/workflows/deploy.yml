@@ -1,24 +1,28 @@
-name: Deploy to GitHub Pages
+name: Validate Cloudflare publication
 
 on:
   push:
     branches:
       - master
       - main
+      - codex/playtt-wordpress-cloudflare
+    paths: ['cloudflare/**', '.github/workflows/deploy.yml']
+  pull_request:
+    branches: [master, main]
+    paths: ['cloudflare/**', '.github/workflows/deploy.yml']
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: "pages"
   cancel-in-progress: false
 
 jobs:
-  build:
+  validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -26,32 +30,12 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '24'
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Build
-        run: npm run build
-        env:
-          CI: false
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: './build'
-
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      # Cloudflare's Git integration owns deployment; the retired React build
+      # must not be published to GitHub Pages when the default branch changes.
+      - name: Check public files, links and sitemap
+        run: node cloudflare/verify-static.mjs
+      - name: Check sitemap regression cases
+        run: node --test cloudflare/verify-static.test.mjs
 
