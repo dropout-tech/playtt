@@ -136,6 +136,47 @@ a,button,summary { -webkit-tap-highlight-color:transparent; }
 .lp-faq summary { font-size:18px; font-weight:700; cursor:pointer; min-height:44px; }
 .lp-faq p { max-width:760px; color:#52636d; }
 .lp-notice { border-left:3px solid var(--lp-blue); padding-left:20px; font-size:14px; color:#52636d; }
+.lp-notice-strong { border-left:4px solid var(--lp-pink); background:#fff; padding:16px 20px; font-size:15px; font-weight:700; color:var(--lp-ink); margin-top:20px; }
+.lp-photo-card { background:white; border:1px solid var(--lp-rule); display:flex; flex-direction:column; }
+.lp-photo-card .lp-photo-frame { margin:0; overflow:hidden; background:#e8ecef; aspect-ratio:4/3; }
+.lp-photo-card .lp-photo-frame img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .3s ease; }
+.lp-photo-card:hover .lp-photo-frame img { transform:scale(1.03); }
+.lp-photo-card .lp-photo-frame--wide { aspect-ratio:16/9; }
+.lp-photo-card .lp-photo-frame--contain { aspect-ratio:4/3; background:white; padding:24px; border-bottom:1px solid var(--lp-rule); }
+.lp-photo-card .lp-photo-frame--contain img { object-fit:contain; }
+.lp-photo-card .lp-photo-frame--tall { aspect-ratio:4/5; }
+.lp-photo-card-body { padding:24px; flex:1; display:flex; flex-direction:column; gap:10px; }
+.lp-photo-card-body h3 { margin:0; font-size:22px; line-height:1.35; }
+.lp-photo-card-body p { margin:0; color:#52636d; font-size:15px; line-height:1.75; }
+.lp-badge-row { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:4px; }
+.lp-badge { display:inline-block; padding:4px 10px; font-size:12px; font-weight:800; letter-spacing:.04em; background:var(--lp-blue); color:white; }
+.lp-badge--yellow { background:var(--lp-yellow); color:var(--lp-ink); }
+.lp-badge--green { background:var(--lp-green); color:var(--lp-ink); }
+.lp-badge--pink { background:var(--lp-pink); color:white; }
+.lp-badge--soft { background:#e8f0f9; color:var(--lp-blue); }
+.lp-trial-banner { background:var(--lp-yellow); color:var(--lp-ink); padding:32px 36px; border-left:6px solid var(--lp-blue); display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; margin-top:32px; }
+.lp-trial-banner h3 { margin:0 0 8px; font-size:clamp(22px,2.4vw,30px); color:var(--lp-ink); }
+.lp-trial-banner p { margin:0; color:var(--lp-ink); font-size:15px; max-width:620px; }
+.lp-trial-banner .lp-actions { margin-top:0; }
+.lp-schedule-wrap { overflow-x:auto; background:white; border:1px solid var(--lp-rule); margin-top:24px; -webkit-overflow-scrolling:touch; }
+.lp-schedule-table { width:100%; min-width:760px; border-collapse:collapse; font-size:14px; }
+.lp-schedule-table th { background:var(--lp-blue); color:white; font-weight:800; text-align:left; padding:14px 12px; border-right:1px solid rgba(255,255,255,.15); white-space:nowrap; }
+.lp-schedule-table th:first-child { background:var(--lp-ink); width:110px; }
+.lp-schedule-table td { padding:12px; border-top:1px solid var(--lp-rule); border-right:1px solid var(--lp-rule); vertical-align:top; color:var(--lp-ink); }
+.lp-schedule-table td:first-child { font-weight:800; background:#f8fafb; white-space:nowrap; color:var(--lp-blue); }
+.lp-schedule-table tr:nth-child(even) td:not(:first-child) { background:#fbfcfd; }
+.lp-slot-tag { display:inline-block; padding:2px 8px; margin:2px 3px 2px 0; font-size:12px; font-weight:700; border-radius:2px; background:#edf3fa; color:var(--lp-ink); }
+.lp-slot-tag--toddler { background:#fff4b8; color:var(--lp-ink); }
+.lp-slot-tag--super { background:#ffd6ee; color:#8b0053; }
+.lp-slot-tag--kids { background:#ddf7db; color:#13540f; }
+.lp-slot-tag--afterschool { background:#ffe8e8; color:#8a1c1c; }
+.lp-slot-tag--teen { background:#dcebff; color:#00468e; }
+.lp-slot-tag--adult { background:#e6e8ec; color:var(--lp-ink); }
+.lp-slot-tag--elite { background:#f3e5ff; color:#5a189a; }
+.lp-location-media { margin:0 0 22px; overflow:hidden; aspect-ratio:16/10; background:#e8ecef; }
+.lp-location-media img { width:100%; height:100%; object-fit:cover; display:block; }
+.lp-rule-list { margin:12px 0 0; padding-left:20px; color:#52636d; font-size:15px; line-height:1.9; }
+.lp-rule-list li { margin-bottom:6px; }
 .lp-404 { padding-block:100px; min-height:55vh; }
 .lp-404 h1 { font-size:48px; }
 .editor-styles-wrapper .lp-shell { width:100%; }
