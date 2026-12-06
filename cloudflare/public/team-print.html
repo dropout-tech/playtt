@@ -8,13 +8,17 @@
   <style>
     :root {
       --lp-blue: #0071CE;
-      --lp-blue-deep: #004E92;
       --lp-green: #3AD531;
       --lp-yellow: #FFDA00;
       --lp-pink: #FF41B4;
       --lp-ink: #142B41;
       --lp-paper: #F5F6F6;
-      --lp-rule: #D7DDD9;
+      --lp-r-xl: 20px;
+      --lp-r-lg: 14px;
+      --lp-r-md: 10px;
+      --lp-r-sm: 8px;
+      --lp-border: 1px solid rgba(15, 23, 42, 0.09);
+      --lp-shadow: 0 6px 24px rgba(0, 113, 206, 0.06);
     }
     * { box-sizing: border-box; }
     body {
@@ -50,8 +54,8 @@
       text-decoration: none;
       font-size: 13px;
       font-weight: 700;
-      padding: 8px 12px;
-      border-radius: 6px;
+      padding: 8px 14px;
+      border-radius: var(--lp-r-md);
       background: rgba(255, 255, 255, 0.12);
     }
     .toolbar a:hover { background: rgba(255, 255, 255, 0.22); }
@@ -68,7 +72,7 @@
       font-size: 13px;
       font-weight: 800;
       padding: 8px 14px;
-      border-radius: 6px;
+      border-radius: var(--lp-r-md);
       cursor: pointer;
     }
     .tb-btn.is-active {
@@ -91,17 +95,17 @@
       width: 100%;
       max-width: 1520px;
       background: #ffffff;
-      border-radius: 12px;
+      border-radius: var(--lp-r-xl);
       overflow: hidden;
-      box-shadow: 0 18px 48px rgba(20, 43, 65, 0.16);
+      box-shadow: 0 18px 48px rgba(20, 43, 65, 0.14);
       display: flex;
       flex-direction: column;
     }
     .poster-header {
-      background: var(--lp-blue);
+      background: linear-gradient(135deg, #0071CE 0%, #005AA6 100%);
       color: #ffffff;
       padding: 16px 26px;
-      border-bottom: 6px solid var(--lp-yellow);
+      border-bottom: 5px solid var(--lp-yellow);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -115,7 +119,7 @@
     .poster-logo-box {
       background: #ffffff;
       padding: 8px 14px;
-      border-radius: 8px;
+      border-radius: var(--lp-r-md);
       display: inline-flex;
       align-items: center;
     }
@@ -136,7 +140,7 @@
       font-size: 13px;
       color: var(--lp-yellow);
       font-weight: 800;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
     }
     .poster-right {
       display: flex;
@@ -146,15 +150,15 @@
     .poster-motifs-strip {
       display: grid;
       grid-template-columns: repeat(6, 36px);
-      gap: 4px;
-      padding: 4px;
+      gap: 5px;
+      padding: 5px;
       background: rgba(255, 255, 255, 0.14);
-      border-radius: 6px;
+      border-radius: var(--lp-r-md);
     }
     .poster-motif-tile {
       width: 36px;
-      height: 50px;
-      border-radius: 4px;
+      height: 48px;
+      border-radius: var(--lp-r-sm);
       overflow: hidden;
       display: block;
     }
@@ -168,7 +172,7 @@
       background: var(--lp-yellow);
       color: var(--lp-ink);
       padding: 8px 14px;
-      border-radius: 999px;
+      border-radius: var(--lp-r-sm);
       font-size: 13px;
       font-weight: 900;
       letter-spacing: 0.04em;
@@ -179,17 +183,18 @@
       background: var(--lp-paper);
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 11px;
+      gap: 12px;
       flex: 1 1 auto;
     }
     .poster-card {
       background: #ffffff;
-      border: 1px solid var(--lp-rule);
+      border: var(--lp-border);
       border-top: 4px solid var(--lp-blue);
-      border-radius: 8px;
+      border-radius: var(--lp-r-lg);
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      box-shadow: var(--lp-shadow);
       break-inside: avoid;
     }
     .poster-card:nth-child(4n+2) { border-top-color: var(--lp-green); }
@@ -209,26 +214,26 @@
     }
     .poster-idx {
       position: absolute;
-      left: 7px;
-      top: 7px;
+      left: 8px;
+      top: 8px;
       background: rgba(20, 43, 65, 0.86);
       color: #ffffff;
       font-size: 10px;
       font-weight: 800;
       padding: 2px 7px;
-      border-radius: 999px;
+      border-radius: var(--lp-r-sm);
       letter-spacing: 0.06em;
     }
     .poster-yrs {
       position: absolute;
-      right: 7px;
-      top: 7px;
+      right: 8px;
+      top: 8px;
       background: var(--lp-yellow);
       color: var(--lp-ink);
       font-size: 10px;
       font-weight: 900;
       padding: 2px 7px;
-      border-radius: 999px;
+      border-radius: var(--lp-r-sm);
     }
     .poster-body {
       padding: 8px 10px 9px;
@@ -265,8 +270,8 @@
       font-weight: 700;
       background: #e8f3fc;
       color: #0058a3;
-      padding: 2px 6px;
-      border-radius: 3px;
+      padding: 2px 7px;
+      border-radius: var(--lp-r-sm);
       line-height: 1.3;
     }
     .poster-chips span:nth-child(2) {
@@ -309,7 +314,7 @@
       display: grid;
       grid-template-columns: 40% 1fr;
       background: #ffffff;
-      border-radius: 12px;
+      border-radius: var(--lp-r-xl);
       overflow: hidden;
       border-top: 8px solid var(--lp-yellow);
       border-bottom: 6px solid var(--lp-green);
@@ -337,12 +342,12 @@
       color: var(--lp-ink);
       font-size: 12px;
       font-weight: 900;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       padding: 5px 12px;
-      border-radius: 999px;
+      border-radius: var(--lp-r-sm);
     }
     .sheet-body {
-      background: var(--lp-blue);
+      background: linear-gradient(135deg, #0071CE 0%, #005AA6 100%);
       color: #ffffff;
       padding: 32px 36px;
       display: flex;
@@ -359,7 +364,7 @@
     .sheet-logo-pill {
       background: #ffffff;
       padding: 6px 12px;
-      border-radius: 6px;
+      border-radius: var(--lp-r-md);
       display: inline-flex;
     }
     .sheet-logo-pill img {
@@ -371,7 +376,7 @@
       color: var(--lp-green);
       font-size: 12px;
       font-weight: 900;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.1em;
     }
     .sheet-body h2 {
       margin: 0 0 18px;
@@ -408,8 +413,8 @@
       border-top: 1px solid rgba(255, 255, 255, 0.25);
       font-size: 12px;
       font-weight: 700;
-      color: rgba(255, 255, 255, 0.85);
-      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.88);
+      letter-spacing: 0.04em;
     }
 
     @media screen and (max-width: 1120px) {
@@ -444,7 +449,7 @@
       .poster-logo-box img { height: 34px; }
       .poster-heading h1 { font-size: 21px; }
       .poster-heading p { font-size: 11px; }
-      .poster-motifs-strip { grid-template-columns: repeat(6, 26px); gap: 3px; }
+      .poster-motifs-strip { grid-template-columns: repeat(6, 26px); gap: 4px; }
       .poster-motif-tile { width: 26px; height: 36px; }
       .poster-badge { font-size: 11px; padding: 6px 11px; }
       .poster-grid {
@@ -456,7 +461,7 @@
       .poster-body { padding: 6px 8px 7px; gap: 3px; }
       .poster-title h2 { font-size: 13.5px; }
       .poster-title small { font-size: 10.5px; }
-      .poster-chips span { font-size: 9px; padding: 1px 5px; }
+      .poster-chips span { font-size: 9px; padding: 2px 6px; }
       .poster-desc { font-size: 9.5px; line-height: 1.35; }
       .poster-footer { padding: 7px 18px; font-size: 10.5px; }
 
@@ -502,7 +507,7 @@
           </div>
           <div class="poster-heading">
             <h1>Let’s Play 專業教練團隊</h1>
-            <p>JOOOOO! WITH US. · Jo起來，玩一下！從喜歡開始，一起玩桌球</p>
+            <p>全台最會玩的桌球聯盟 · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</p>
           </div>
         </div>
         <div class="poster-right">
@@ -742,7 +747,7 @@
       </section>
 
       <footer class="poster-footer">
-        <div><strong>Let’s Play 桌球聯盟</strong> · playtt.tw</div>
+        <div><strong>Let’s Play 桌球聯盟</strong> · playtt.tw · 運動 × 創新</div>
         <div>蘆洲店：新北市蘆洲區長樂路106號3樓（LINE @869usyqy）｜ 林口桌球：新北市林口區中山路248號B1（LINE @932epyan）</div>
         <div><strong>直接加入官方 LINE 預約免費體驗！</strong></div>
       </footer>
@@ -758,11 +763,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 01</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 01</div>
         </div>
         <h2>郭則寬 <span>阿寬</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>透過引導式教學，陪伴不同年齡的學員認識桌球，輕鬆建立基本動作與打球信心。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>12年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>麗山國中體育班 · 松山家商體育班 · 宜蘭大學休閒產業與健康促進學系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>Let’s Play 執行長 · 華江高中運動中心 · 台北市民權國小</p></div><div class="sheet-sec"><h3>證照</h3><p>B級桌球教練證照 · C級桌球教練證照 · C級桌球裁判證照 · 中華民國體適能協會C級健身指導員</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>全國自由盃錦標賽高中團體第五名 · 中港澳臺兩岸四地交流賽單打第三名 · 全國大專院校公開組團體第八名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -773,11 +778,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 02</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 02</div>
         </div>
         <h2>楊秉翰 <span>羊羊</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>用遊戲培養學習興趣，依照學員需求調整內容，讓技術練習也能充滿樂趣。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>3年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新莊國中體育班 · 長榮中學體育班 · 國立體育大學球類系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>台南小霸王乒乓世界 · 台南崇學國小 · 台北雨農國小 · 新北路亞實驗小學社團 · Let’s Play 善導寺店</p></div><div class="sheet-sec"><h3>證照</h3><p>中華桌協C級教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>自由盃高中團體第五名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -788,11 +793,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 03</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 03</div>
         </div>
         <h2>賴佩圻 <span>Peggy</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>依學員需求調整教學方式，耐心建立基本功，也能進一步要求技術品質，讓學員保持對桌球的熱情。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新北市新興國小桌球隊 · 淡江國高中 · 淡江大學桌球隊</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>Let’s Play 蘆洲店 · 新興國小桌球校隊 · 學齡前、學齡孩童、成人與退休人員個別／團體教學 · 淡江國中112學年舞蹈社團老師</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>110年全國中等學校運動會團體第三名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -803,11 +808,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 04</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 04</div>
         </div>
         <h2>王韻涵 <span>Amber</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>用簡單易懂的方式帶領學員學習基本技巧與桌球知識，培養對運動的熱情，開心享受練習。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新北市新興國小桌球隊 · 苗栗縣維真國中體育班 · 大同高中體育班 · 國立體育大學球類系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>Let’s Play 蘆洲店 · 雲林大埤國小桌球隊 · 桃園大業國小桌球隊 · 新北厚德國小桌球隊</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>110年全國中等學校運動會團體冠軍 · 111年全國中等學校運動會團體亞軍 · 112年全國中等學校運動會女雙亞軍</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -818,11 +823,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 05</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 05</div>
         </div>
         <h2>蔡鎮宇 <span>小蔡</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>從基礎技巧到戰術、心理素質與實戰演練，透過量身安排及即時回饋提升桌球實力。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>10年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>蘆洲國小 · 桃園國中 · 壽山高中 · 虎尾科技大學</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>大埤國小 · 文昌國小 · 大埤國中</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>15歲青少年國手 · 全中運團體第三名 · 全大運團體第五名 · 帶隊成績：虎科盃國小組團體第五名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -833,11 +838,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 06</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 06</div>
         </div>
         <h2>林培中 <span>派派</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>教學生動活潑、親和力十足，依照學員程度安排合適的課程，在練習中逐步進步。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>10年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>台北市麗山國中 · 臺北市立松山高商 · 國立宜蘭大學休閒系學士</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>雨農國小桌球校隊培訓員 · 華江高中校隊培訓員</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練證照</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>全國自由盃社男甲組團體第二名 · 宜蘭縣桌球錦標賽團體冠軍 · 全國大專院校運動會甲組團體第八名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -848,11 +853,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 07</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 07</div>
         </div>
         <h2>温達威 <span>威廉</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>耐心帶領基本動作練習，以明確目標累積成就感，引發學員主動學習的動機。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>4年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>元生國小體育班 · 內壢國中體育班 · 臺灣師範大學體育系</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>桃園市市長盃團體亞軍 · 積分賽2200分以下組曾獲冠軍、亞軍及季軍</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -863,11 +868,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 08</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 08</div>
         </div>
         <h2>周長德 <span>小周</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>尊重每位學員，重視技術與創新，透過示範培養桌球能力與運動精神。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>8年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>台北市天母國中 · 國立台北商業大學五專 · 國立台北商業大學二技</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練證照</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>大專盃團體第五名 · 全國中等學校運動會團體第五名 · 全國自由盃國小組單打第五名 · 全國自由盃國小組雙打第五名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -878,11 +883,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 09</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 09</div>
         </div>
         <h2>周益民 <span>益民</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>引導學員快速掌握桌球基礎，並將體態調整的觀念融入練習。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>11年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新北市修德國小桌球隊 · 新北市新莊國中桌球隊 · 新北市泰山高中桌球隊 · 臺北市立體育學院桌球選手專長</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>修德國小男子桌球隊 · 永和國小桌球隊教練 · 板橋國小女子桌球隊教練 · 新莊國中女子桌球隊教練 · 泰山高中女子桌球隊教練 · 蘆洲國民聯盟球館店長 · 善導寺乒乓世界教練 · 新莊卓越乒乓球館教練</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練證照 · B級桌球教練證照</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>全國自由盃高中組第三名 · 全中運高中組團體第五名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -893,11 +898,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 10</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 10</div>
         </div>
         <h2>許力仁 <span>小許</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>以耐心陪伴幫助學員建立自信與成就感，在輕鬆愉快的氣氛中培養對桌球的熱情。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>8年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新莊國中體育班 · 泰山高中體育班 · 臺北市立大學球類系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>新北市正義國小 · 台北市新和國小 · 台北市幸安國小 · 板橋永信乒乓</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>106年全中運國中組第八名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -908,11 +913,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 11</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 11</div>
         </div>
         <h2>周秉澄 <span>Bingo</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>以情境式引導幫助學員理解球路，並帶領進階學員練習技術與戰術的運用。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>3年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>台北市雨農國小桌球隊 · 台北市誠正國中體育班 · 台北市松山家商體育班 · 台北市立大學體育學系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>台北市吉林國小 · 台北市誠正國中 · 台北市南門國中 · 台北市華江高中</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>109年15歲青少年國手第一名 · 110年全中運團體第一名 · 110年全中運個人雙打第一名 · 111年斯洛維尼亞公開賽U19第二名 · 111年約旦公開賽U19第三名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -923,11 +928,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 12</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 12</div>
         </div>
         <h2>柳俊佑 <span>小佑</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>依照學員程度調整教學內容，透過耐心引導，建立學習自信與成就感。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>台北市民權國小 · 台北市麗山國中體育班</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>萬華社區大學 · 全民桌訓教練 · 羅東陳教師乒乓</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -938,11 +943,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 13</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 13</div>
         </div>
         <h2>陳予晴 <span>Jessie</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>以耐心陪伴營造快樂、輕鬆的學習氣氛，讓學員享受每一次練習。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>大同高中國中部體育班 · 大同高中體育班 · 國立體育大學體育系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>新竹巨城乒乓 · 桃園大業國小 · 長庚科技大學系隊 · Live互動美語育群文理語文補習班社團</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>全中運國中團體第五名 · 全中運高中個人女雙第五名 · 全中運高中團體第五名 · 自由盃高中團體第五名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -953,11 +958,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 14</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 14</div>
         </div>
         <h2>邱昱衽 <span>阿邱</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>從正確姿勢與基本動作開始，依照學習狀況調整教學方式，讓每次練習更有效率。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新北市三和國中 · 新北市泰山高中體育班</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>新北市民安國小</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>新北市中等學校運動會團體第二名 · 新北市中等學校運動會個人雙打第五名</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
     <article class="sheet-card">
@@ -968,11 +973,11 @@
       <div class="sheet-body">
         <div class="sheet-brand-top">
           <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
-          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 15</div>
+          <div class="sheet-kicker">全台最會玩的桌球聯盟 · COACH 15</div>
         </div>
         <h2>陳品勳 <span>小勳</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>依照程度調整課程進度，結合遊戲與體能訓練，讓學員在多元練習中進步。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>大業國小桌球隊 · 桃園壽山高中體育班 · 明志科大桌球隊</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>壽山高中桌球隊 · 大有國中桌球社</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練證照</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>北區北港媽祖盃U18男單優勝 · 112年桃園市市長盃高中組亞軍 · 113年桃園市市長盃高中組季軍</p></div></div>
-        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</div>
       </div>
     </article>
   </section>
