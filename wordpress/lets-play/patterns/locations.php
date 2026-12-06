@@ -36,17 +36,56 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p>新北市蘆洲區長樂路106號3樓</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p><a href="tel:+886988521012">0988-521-012 郭執行長</a><br><a href="tel:+886282861011">02-8286-1011</a></p>
+<p><a href="tel:+886282861011">02-8286-1011</a><br><a href="tel:+886988521012">0988-521-012 郭執行長</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">營業時間</h4>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>平日（週一至週五）13:30–21:00</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>週六、週日 09:00–18:00</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>非營業時間可視課程調整，請先聯繫。</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">大眾運輸</h4>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>蘆洲捷運站步行約500公尺（6分鐘）。</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>公車225、221、紅9至柳堤公園站，下車步行約200公尺（3分鐘）。</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">停車與入館</h4>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>球館對面停車場，步行約30公尺（1分鐘）。</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>鄰近路段另有路邊停車格；位置可參考交通圖。</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>鄰近鷺江國中、忠義國小、柳堤公園。</p>
 <!-- /wp:paragraph -->
 <!-- wp:buttons {"className":"lp-actions"} -->
 <div class="wp-block-buttons lp-actions"><!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80%E9%95%B7%E6%A8%82%E8%B7%AF106%E8%99%9F3%E6%A8%93">蘆洲店地圖 ↗</a></div>
 <!-- /wp:button -->
 <!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">洽詢課程</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/330apKT">蘆洲 LINE 洽詢 ↗</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( get_theme_file_uri( 'assets/images/luzhou-visit.jpg' ) ); ?>">查看蘆洲交通圖 ↗</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://m.facebook.com/Letsplaypp">蘆洲店 Facebook ↗</a></p>
+<!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"lp-location","layout":{"type":"default"}} -->
@@ -54,32 +93,68 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p class="lp-eyebrow">02 / LINKOU</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">林口桌球</h3>
+<h3 class="wp-block-heading">林口桌球（林口店）</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>新北市林口區中山路248號B1-2</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>地下室特力屋入口；到館前請先聯繫。</p>
+<p><a href="tel:+886912322382">0912-322-382 余教練</a></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p><a href="tel:+886988521012">0988-521-012 郭執行長</a><br><a href="tel:+886282861011">02-8286-1011</a></p>
+<p>LINE ID：@932epyan</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">營業時間</h4>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>營業與上課時段請先洽林口店確認。</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">大眾運輸</h4>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>公車於中華電信站下車，步行約1–3分鐘。</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">停車與入館</h4>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>可使用特力屋B1共用停車場，免費停車。</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>① 從三益宮與特力屋招牌中間轉入。</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>② 左手邊沿B1指標下坡。</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>③ 下坡後靠左，尋找「林口桌球」指標。</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>由特力屋入口進入，到館前可先聯繫余教練。</p>
 <!-- /wp:paragraph -->
 <!-- wp:buttons {"className":"lp-actions"} -->
 <div class="wp-block-buttons lp-actions"><!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF248%E8%99%9FB1-2">林口桌球地圖 ↗</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF248%E8%99%9FB1-2">林口店地圖 ↗</a></div>
 <!-- /wp:button -->
 <!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">洽詢課程</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/rwmthOI">林口 LINE 洽詢 ↗</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( get_theme_file_uri( 'assets/images/linkou-parking.jpg' ) ); ?>">查看林口停車圖解 ↗</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://www.facebook.com/profile.php?id=61584864704682">林口店 Facebook ↗</a></p>
+<!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 </div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"lp-notice"} -->
-<p class="lp-notice">各據點的營業、上課及租桌時段，請於到館前透過 LINE 確認。</p>
+<p class="lp-notice">臨時公休、課程及租桌時段，請於到館前向各分店確認。</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

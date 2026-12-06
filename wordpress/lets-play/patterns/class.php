@@ -442,3 +442,33 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 </section>
 <!-- /wp:group -->
+<!-- wp:group {"tagName":"section","className":"lp-section ","layout":{"type":"default"}} -->
+<section class="wp-block-group lp-section "><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
+<div class="wp-block-group lp-shell"><!-- wp:group {"className":"lp-section-head","layout":{"type":"default"}} -->
+<div class="wp-block-group lp-section-head"><!-- wp:group {"className":"lp-heading-group","layout":{"type":"default"}} -->
+<div class="wp-block-group lp-heading-group"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
+<p class="lp-eyebrow">WINTER 2027</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">2027 寒假，一起打桌球。</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph -->
+<p>2026/12/20 前報名享早鳥85折。特訓班與個人班，北投會館、板橋捷運、南港展覽館桌球場。</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:buttons {"className":"lp-actions"} -->
+<div class="wp-block-buttons lp-actions"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/winter-camp-2027/' ) ); ?>">查看梯次與報名 ↗</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/learning/' ) ); ?>">課程流程與四階段課綱 ↗</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->

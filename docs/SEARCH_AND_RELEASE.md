@@ -10,7 +10,7 @@
 
 ## Sitemap
 
-唯一提交入口：<https://playtt.tw/sitemap.xml>。目前包含首頁、關於、課程、教練、據點、合作六頁。`robots.txt` 已宣告此入口。現階段六頁使用單一urlset即可；未建立的擴展內容不提前加入。
+唯一提交入口：<https://playtt.tw/sitemap.xml>。2026-12-06 增加 `/winter-camp-2027/` 與 `/learning/`，連同首頁、關於、課程、教練、據點、合作共八頁。`robots.txt` 已宣告此入口。現階段使用單一urlset即可；未建立的擴展內容不提前加入。Google 已於12月2日接受同一入口，八頁版等待後續重新擷取；本輪未宣稱Search Console已讀取八頁。
 
 WordPress匯出器從 `wordpress/lets-play/inc/pages.json` 產生路徑及sitemap。新增內容時：先完成並匯出實際頁面，再更新正式輸出；保留既有URL，若確實改路徑，須一併設定301、站內連結及canonical。
 
@@ -21,7 +21,7 @@ Search Console 使用 `info@dropout.tw` 的 `playtt.tw` 網域資源，涵蓋子
 ## 後續擴展建議
 
 - 現階段保留 `/class/`、`/coaches/`、`/locations/` 等入口；新增獨立課程與據點頁時由入口連入，避免只存在sitemap的孤立頁面。
-- 日後若增加課程、據點、文章等大量內容，可把相同 `/sitemap.xml` 入口升為sitemap index，再按內容類型拆分子sitemap；目前不為六頁增加拆分。
+- 日後若增加課程、據點、文章等大量內容，可把相同 `/sitemap.xml` 入口升為sitemap index，再按內容類型拆分子sitemap；目前不為八頁增加拆分。
 - 只在內容確實修改且能追溯時加入 `lastmod`，不用每次部署時間冒充內容更新時間。
 - 未公布北投、私人WordPress、草稿、預覽網址及待釐清教練身份不進正式sitemap。
 

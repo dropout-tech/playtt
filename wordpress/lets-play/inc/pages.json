@@ -1,5 +1,17 @@
 [
   {
+    "slug": "winter-camp-2027",
+    "pattern": "winter-camp-2027",
+    "title": "2027桌球寒假課程",
+    "excerpt": "2027寒假桌球特訓與個人班，2026/12/20前報名早鳥85折。查看三梯次、費用、北投會館／板橋捷運／南港展覽館上課場地及線上報名。"
+  },
+  {
+    "slug": "learning",
+    "pattern": "learning",
+    "title": "課程流程、課綱與檢定",
+    "excerpt": "冬夏令營3小時流程、初階至菁英五日課綱，以及檢定考試與學員盃Q&A。"
+  },
+  {
     "slug": "home",
     "pattern": "home",
     "title": "Let’s Play 桌球聯盟",
@@ -27,7 +39,7 @@
     "slug": "locations",
     "pattern": "locations",
     "title": "據點資訊",
-    "excerpt": "Let’s Play 蘆洲店與林口桌球的地址、聯絡電話與課程洽詢。"
+    "excerpt": "Let’s Play 蘆洲店與林口桌球的地址、營業時間、大眾運輸、停車指引及分店 LINE 聯絡方式。"
   },
   {
     "slug": "partner",

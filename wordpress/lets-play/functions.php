@@ -23,7 +23,7 @@ add_filter( 'render_block_core/image', function ( $html, $block ) {
     static $dimensions = null;
     if ( null === $dimensions ) {
         $dimensions = array();
-        foreach ( glob( get_theme_file_path( 'assets/images/*.webp' ) ) as $file ) {
+        foreach ( array_merge( glob( get_theme_file_path( 'assets/images/*.webp' ) ), glob( get_theme_file_path( 'assets/images/*.jpg' ) ) ) as $file ) {
             $size = wp_getimagesize( $file );
             if ( $size ) { $dimensions[ get_theme_file_uri( 'assets/images/' . basename( $file ) ) ] = array( $size[0], $size[1] ); }
         }

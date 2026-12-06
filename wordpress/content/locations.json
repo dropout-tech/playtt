@@ -1,0 +1,35 @@
+[
+  {
+    "id": "luzhou",
+    "eyebrow": "01 / LUZHOU",
+    "name": "蘆洲店",
+    "address": "新北市蘆洲區長樂路106號3樓",
+    "phones": [{"href":"tel:+886282861011","label":"02-8286-1011"},{"href":"tel:+886988521012","label":"0988-521-012 郭執行長"}],
+    "line": "https://lin.ee/330apKT",
+    "facebook": "https://m.facebook.com/Letsplaypp",
+    "hours": ["平日（週一至週五）13:30–21:00", "週六、週日 09:00–18:00", "非營業時間可視課程調整，請先聯繫。"],
+    "transit": ["蘆洲捷運站步行約500公尺（6分鐘）。", "公車225、221、紅9至柳堤公園站，下車步行約200公尺（3分鐘）。"],
+    "parking": ["球館對面停車場，步行約30公尺（1分鐘）。", "鄰近路段另有路邊停車格；位置可參考交通圖。"],
+    "landmarks": "鄰近鷺江國中、忠義國小、柳堤公園。",
+    "guide": "luzhou-visit.jpg",
+    "guideLabel": "查看蘆洲交通圖 ↗",
+    "sources": ["8550.jpg"]
+  },
+  {
+    "id": "linkou",
+    "eyebrow": "02 / LINKOU",
+    "name": "林口桌球（林口店）",
+    "address": "新北市林口區中山路248號B1-2",
+    "phones": [{"href":"tel:+886912322382","label":"0912-322-382 余教練"}],
+    "line": "https://lin.ee/rwmthOI",
+    "lineId": "@932epyan",
+    "facebook": "https://www.facebook.com/profile.php?id=61584864704682",
+    "hours": ["營業與上課時段請先洽林口店確認。"],
+    "transit": ["公車於中華電信站下車，步行約1–3分鐘。"],
+    "parking": ["可使用特力屋B1共用停車場，免費停車。", "① 從三益宮與特力屋招牌中間轉入。", "② 左手邊沿B1指標下坡。", "③ 下坡後靠左，尋找「林口桌球」指標。"],
+    "landmarks": "由特力屋入口進入，到館前可先聯繫余教練。",
+    "guide": "linkou-parking.jpg",
+    "guideLabel": "查看林口停車圖解 ↗",
+    "sources": ["8547.jpg", "8548.jpg", "8549.jpg"]
+  }
+]

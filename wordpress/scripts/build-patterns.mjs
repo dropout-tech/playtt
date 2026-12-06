@@ -1,3 +1,4 @@
+import { learningPatterns } from './learning-patterns.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -26,7 +27,16 @@ const intro = (en,title,description) => group('lp-page-intro',group('lp-shell',p
 const cta = () => group('lp-cta',group('lp-shell lp-cta-row',group('lp-cta-copy',p('YOUR NEXT RALLY STARTS HERE','lp-eyebrow')+h('下一球，<br>一起玩。')+p('加入 LINE，聊聊適合你的第一堂課。'))+actions(button('LINE 預約體驗 ↗',line))),'section');
 const courseCard = (number,title,desc,photo) => group('lp-course',p(number,'lp-index')+h(title,3)+p(desc)+(photo?img(photo+'.webp',title+'桌球教學情境'):'')+p(`<a href="${href('/class/')}">探索課程 ↗</a>`,'lp-text-link'));
 const coachCard = (coach,full=true) => group('lp-coach-card',img(coach.photo+'.webp',coach.name+'教練')+group('lp-coach-body',p(escape(coach.nickname||'LET’S PLAY'),'lp-eyebrow')+h(escape(coach.name),3)+p(escape((coach.sections.find(s=>/理念|特色/.test(s.title))||coach.sections[0]).items[0]))+(full?detail('教練經歷與教學特色',coach.sections.map(s=>h(escape(s.title),4)+s.items.map(t=>p(escape(t))).join('')).join('')):'')));
-const locations = () => group('lp-grid-2',group('lp-location',p('01 / LUZHOU','lp-eyebrow')+h('蘆洲店',3)+p('新北市蘆洲區長樂路106號3樓')+p('<a href="tel:+886988521012">0988-521-012 郭執行長</a><br><a href="tel:+886282861011">02-8286-1011</a>')+actions(button('蘆洲店地圖 ↗','https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent('新北市蘆洲區長樂路106號3樓'),true),button('洽詢課程',line)))+group('lp-location',p('02 / LINKOU','lp-eyebrow')+h('林口桌球',3)+p('新北市林口區中山路248號B1-2')+p('地下室特力屋入口；到館前請先聯繫。')+p('<a href="tel:+886988521012">0988-521-012 郭執行長</a><br><a href="tel:+886282861011">02-8286-1011</a>')+actions(button('林口桌球地圖 ↗','https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent('新北市林口區中山路248號B1-2'),true),button('洽詢課程',line))));
+const locationData = JSON.parse(await readFile(path.join(root, 'content/locations.json'), 'utf8'));
+const locations = (full=false) => group('lp-grid-2',locationData.map(location => group('lp-location',
+  p(location.eyebrow,'lp-eyebrow')+h(location.name,3)+p(location.address)
+  +p(location.phones.map(phone=>`<a href="${phone.href}">${phone.label}</a>`).join('<br>'))
+  +(location.lineId?p('LINE ID：'+location.lineId):'')
+  +(full?h('營業時間',4)+location.hours.map(text=>p(text)).join('')+h('大眾運輸',4)+location.transit.map(text=>p(text)).join('')+h('停車與入館',4)+location.parking.map(text=>p(text)).join('')+p(location.landmarks):'')
+  +actions(button(location.id==='luzhou'?'蘆洲店地圖 ↗':'林口店地圖 ↗','https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent(location.address),true),button(location.id==='luzhou'?'蘆洲 LINE 洽詢 ↗':'林口 LINE 洽詢 ↗',location.line))
+  +(full?p(`<a href="${asset(location.guide)}">${location.guideLabel}</a>`)+p(`<a href="${location.facebook}">${location.id==='luzhou'?'蘆洲店':'林口店'} Facebook ↗</a>`):'')
+)).join(''));
+
 const patterns = {};
 const navItems = [['關於我們','/about/'],['課程資訊','/class/'],['教練團隊','/coaches/'],['據點','/locations/'],['合作招募','/partner/']];
 patterns.header = group('lp-header',group('lp-shell lp-header-row',block('image',{sizeSlug:'full',linkDestination:'custom',className:'lp-logo'},`<figure class="wp-block-image size-full lp-logo"><a href="${href('/')}"><img src="${asset('brand-logo.svg')}" alt="Let’s Play 桌球聯盟首頁"/></a></figure>`)+block('navigation',{overlayMenu:'mobile',ariaLabel:'主要導覽',layout:{type:'flex',justifyContent:'right'}},navItems.map(([label,url])=>self('navigation-link',{label,url:href(url),kind:'custom'})).join(''))));
@@ -70,16 +80,24 @@ patterns.class = intro('CLASSES & LEARNING','你的第一拍，從這裡開始�
     +detail('請假、補課或退費如何處理？',p('報名前請透過 LINE 確認所選方案的請假、補課、退費及遲到規則，並一併詢問家長陪同安排。'))
   ))+cta();
 patterns.coaches = intro('THE PEOPLE BEHIND YOUR PROGRESS','一起練習，一起進步。','不同的教學特色，同樣對桌球的熱情。認識 Let’s Play 教練團隊。')+section(group('lp-grid-3',coaches.map(c=>coachCard(c)).join('')))+cta();
-patterns.locations = intro('OUR LOCATIONS','找到你的上場地點。','查看據點資訊，透過 LINE 確認課程、體驗與租桌時段。')+section(locations()+p('各據點的營業、上課及租桌時段，請於到館前透過 LINE 確認。','lp-notice'))+cta();
+patterns.locations = intro('OUR LOCATIONS','找到你的上場地點。','查看據點資訊，透過 LINE 確認課程、體驗與租桌時段。')+section(locations(true)+p('臨時公休、課程及租桌時段，請於到館前向各分店確認。','lp-notice'))+cta();
 patterns.partner = intro('PARTNERSHIP & CAREERS','讓更多人，一起玩桌球。','學校、企業、運動場館與教練夥伴，一起創造更多接觸桌球的機會。')
   +section(head('LET’S BUILD SOMETHING','把桌球，帶進不同的生活。')+group('lp-grid-3',group('lp-course',p('01 / EDUCATION','lp-index')+h('學校與補習班合作',3)+p('學校社團、幼兒園與補習班課程，結合遊戲、球感與基礎技術，討論適合孩子的教案。'))+group('lp-course',p('02 / COMMUNITY','lp-index')+h('企業與運動場館',3)+p('公司社團、福委會活動、運動中心與趣味比賽，提供教練進駐及活動合作洽詢。'))+group('lp-course',p('03 / COACHES','lp-index')+h('教練夥伴招募',3)+p('歡迎喜歡教學、樂於交流的教練，一起討論課程合作與發展機會。'))))
   +section(group('lp-story-grid',group('lp-story-brand',p('SPORT × CREATIVITY','lp-eyebrow')+p('PLAY<br>TOGETHER.','lp-story-word'))+group('lp-story-copy',h('一起把想法，<br>變成新的可能。')+p('從同業聯盟、跨領域課程到桌球活動，我們樂於和不同領域的夥伴交流。')+p('透過 LINE 告訴我們單位名稱、合作構想、預計地點與時間，讓我們一起討論。')+actions(button('LINE 洽談合作 ↗',line)))),'lp-story');
+const learningData = JSON.parse(await readFile(path.join(root, 'content/learning.json'), 'utf8'));
+const learning = learningPatterns({group,p,h,img,button,actions,section,head,detail,list,intro,href,asset},learningData);
+patterns['winter-camp-2027'] = learning.camp;
+patterns.learning = learning.guide;
+patterns.home += learning.teaser;
+patterns.class += learning.teaser;
 const pages = [
+  {slug:'winter-camp-2027',pattern:'winter-camp-2027',title:'2027桌球寒假課程',excerpt:'2027寒假桌球特訓與個人班，2026/12/20前報名早鳥85折。查看三梯次、費用、北投會館／板橋捷運／南港展覽館上課場地及線上報名。'},
+  {slug:'learning',pattern:'learning',title:'課程流程、課綱與檢定',excerpt:'冬夏令營3小時流程、初階至菁英五日課綱，以及檢定考試與學員盃Q&A。'},
   {slug:'home',pattern:'home',title:'Let’s Play 桌球聯盟',excerpt:'Jo起來，玩一下！蘆洲與林口桌球課程、教練、場地租借與教育機構合作。'},
   {slug:'about',pattern:'about',title:'關於我們',excerpt:'認識 Let’s Play 桌球聯盟的品牌故事與教學理念。'},
   {slug:'class',pattern:'class',title:'課程資訊與洽詢',excerpt:'了解兒童與成人團體班、個人教學、包班、進階需求與上課流程，透過 LINE 確認課程、費用及體驗安排。'},
   {slug:'coaches',pattern:'coaches',title:'教練團隊',excerpt:'認識 Let’s Play 教練的經歷與教學特色，找到適合自己的學習方式。'},
-  {slug:'locations',pattern:'locations',title:'據點資訊',excerpt:'Let’s Play 蘆洲店與林口桌球的地址、聯絡電話與課程洽詢。'},
+  {slug:'locations',pattern:'locations',title:'據點資訊',excerpt:'Let’s Play 蘆洲店與林口桌球的地址、營業時間、大眾運輸、停車指引及分店 LINE 聯絡方式。'},
   {slug:'partner',pattern:'partner',title:'合作與招募',excerpt:'學校、企業、運動場館與教練夥伴，和 Let’s Play 一起推廣桌球。'},
 ];
 await mkdir(path.join(theme,'patterns'),{recursive:true});
