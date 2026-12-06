@@ -327,75 +327,72 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 <!-- wp:group {"className":"lp-coach-card","layout":{"type":"default"}} -->
 <div class="wp-block-group lp-coach-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-05.webp' ) ); ?>" alt="黃兆銨教練"/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-07.webp' ) ); ?>" alt="蔡鎮宇教練"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"lp-coach-body","layout":{"type":"default"}} -->
 <div class="wp-block-group lp-coach-body"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">小銨</p>
+<p class="lp-eyebrow">小蔡</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">黃兆銨</h3>
+<h3 class="wp-block-heading">蔡鎮宇</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>以小口訣、遊戲和耐心細心的引導，讓學員學得開心，對打球更有信心。</p>
+<p>從基礎技巧到戰術、心理素質與實戰演練，透過量身安排及即時回饋提升桌球實力。</p>
 <!-- /wp:paragraph -->
 <!-- wp:details -->
 <details class="wp-block-details"><summary>教練經歷與教學特色</summary><!-- wp:heading {"level":4} -->
 <h4 class="wp-block-heading">教學特色</h4>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>以小口訣、遊戲和耐心細心的引導，讓學員學得開心，對打球更有信心。</p>
+<p>從基礎技巧到戰術、心理素質與實戰演練，透過量身安排及即時回饋提升桌球實力。</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":4} -->
 <h4 class="wp-block-heading">教學年資</h4>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>2年</p>
+<p>10年</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":4} -->
 <h4 class="wp-block-heading">學習歷程</h4>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>桃園永豐高中桌球隊</p>
+<p>蘆洲國小</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>國立台北教育大學體育系師資生</p>
+<p>桃園國中</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>壽山高中</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>虎尾科技大學</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":4} -->
 <h4 class="wp-block-heading">教學與服務經歷</h4>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>文山國小桌球社團</p>
+<p>大埤國小</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>中正國小桌球社團</p>
+<p>文昌國小</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>桃園國中桌球社團</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>永豐高中桌球社團</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>一對一個別教學</p>
+<p>大埤國中</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":4} -->
 <h4 class="wp-block-heading">比賽成績</h4>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>全國國語日報盃高年級團體季軍</p>
+<p>15歲青少年國手</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>全國國小觀音盃殿軍</p>
+<p>全中運團體第三名</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>桃園市市長盃高中團體亞軍</p>
+<p>全大運團體第五名</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>桃園市市長盃社會團體季軍</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>全國中等學校運動會高中團體第五名</p>
+<p>帶隊成績：虎科盃國小組團體第五名</p>
 <!-- /wp:paragraph -->
 </details>
 <!-- /wp:details -->
@@ -531,96 +528,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 <!-- wp:group {"className":"lp-coach-card","layout":{"type":"default"}} -->
 <div class="wp-block-group lp-coach-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-10.webp' ) ); ?>" alt="王伯羽教練"/></figure>
-<!-- /wp:image -->
-<!-- wp:group {"className":"lp-coach-body","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-body"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">王</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">王伯羽</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>結合全面技能、戰術意識與個別指導，培養球技、運動精神與良好品行。</p>
-<!-- /wp:paragraph -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>教練經歷與教學特色</summary><!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學特色</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>結合全面技能、戰術意識與個別指導，培養球技、運動精神與良好品行。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學年資</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>10年</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">學習歷程</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>台北市立麗山國中體育班</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>台北市立松山家商體育班</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>台北市立大學體育學系</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學與服務經歷</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>Let’s Play 營運部兼蘆洲店長</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>選手、親子、學齡前、學齡孩童、成人與退休人員個別／團體教學</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>台北市立誠正國中個別教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>台北市立松山家商個別教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>新北市永和國小外聘教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>Let’s Play 東門館教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>台北市中正運動中心教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">證照</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>C級桌球教練證照</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">比賽成績</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>全國中正盃團體第二名</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>全國中等學校運動會國中團體亞軍</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>全國自由盃國中及高中組團體冠軍</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>台北市中正盃團體冠軍</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-coach-card","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-11.webp' ) ); ?>" alt="周長德教練"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"lp-coach-body","layout":{"type":"default"}} -->
@@ -678,75 +585,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>全國自由盃國小組雙打第五名</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-coach-card","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-12.webp' ) ); ?>" alt="黃韻玲教練"/></figure>
-<!-- /wp:image -->
-<!-- wp:group {"className":"lp-coach-body","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-body"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">Eda</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">黃韻玲</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>以同理心和正向鼓勵陪伴學習，結合親子、孩童教學與運動家精神，建立長期運動興趣。</p>
-<!-- /wp:paragraph -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>教練經歷與教學特色</summary><!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學特色</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>以同理心和正向鼓勵陪伴學習，結合親子、孩童教學與運動家精神，建立長期運動興趣。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學年資</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>4年</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">學習歷程</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>輔仁大學圖書資訊學系</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>虎林國小校隊</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學與服務經歷</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>Let’s Play 人資部／營運部組長</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>親子、學齡前、學齡孩童、成人與退休人員個別／團體教學</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>Let’s Play 東門店長</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">證照</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>C級桌球教練證照</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>NGH合格證書</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">比賽成績</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>大專盃北區團體殿軍</p>
 <!-- /wp:paragraph -->
 </details>
 <!-- /wp:details -->
@@ -849,123 +687,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 <!-- wp:group {"className":"lp-coach-card","layout":{"type":"default"}} -->
 <div class="wp-block-group lp-coach-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-14.webp' ) ); ?>" alt="呂昀教練"/></figure>
-<!-- /wp:image -->
-<!-- wp:group {"className":"lp-coach-body","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-body"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">Eva</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">呂昀</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>教學活潑易懂，重視耐心、細心與充分溝通，依照學員個性調整教學節奏與要求。</p>
-<!-- /wp:paragraph -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>教練經歷與教學特色</summary><!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學特色</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>教學活潑易懂，重視耐心、細心與充分溝通，依照學員個性調整教學節奏與要求。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學年資</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>4年</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">學習歷程</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>國小至大學校隊經歷</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>北科經管所校隊</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">證照</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>C級桌球教練證照</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">比賽成績</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>主委盃雙打冠軍</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-coach-card","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-15.webp' ) ); ?>" alt="王泳程教練"/></figure>
-<!-- /wp:image -->
-<!-- wp:group {"className":"lp-coach-body","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-body"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">程程</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">王泳程</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>重視基本功與正確姿勢，以耐心、細心的引導，陪伴學員扎實練習。</p>
-<!-- /wp:paragraph -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>教練經歷與教學特色</summary><!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學特色</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>重視基本功與正確姿勢，以耐心、細心的引導，陪伴學員扎實練習。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學年資</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>8年</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">學習歷程</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>桃園市立壽山高中</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>彰化師範大學</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學與服務經歷</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>新北市厚德國小教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">證照</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>C級桌球教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">比賽成績</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>大專盃團體第四名</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>全中運團體第六名</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-coach-card","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-16.webp' ) ); ?>" alt="許力仁教練"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"lp-coach-body","layout":{"type":"default"}} -->
@@ -1029,87 +750,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>106年全中運國中組第八名</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-coach-card","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-17.webp' ) ); ?>" alt="黃毓翔教練"/></figure>
-<!-- /wp:image -->
-<!-- wp:group {"className":"lp-coach-body","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-body"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">Andy</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">黃毓翔</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>細心觀察打球姿勢，用原理解釋調整方式，並依照學員程度安排練習內容。</p>
-<!-- /wp:paragraph -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>教練經歷與教學特色</summary><!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學特色</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>細心觀察打球姿勢，用原理解釋調整方式，並依照學員程度安排練習內容。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學年資</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>8年</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">學習歷程</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>新北市鄧公國小桌球隊</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>台北市麗山國中體育班</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>台北市松山家商體育班</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學與服務經歷</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>三重碧華國小桌球隊</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>新北鄧公國小桌球隊</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>國榮桌球正職教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>Let’s Play 善導寺館</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">證照</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>C級桌球教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>B級桌球教練</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">比賽成績</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>全中運國中團體第七名</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>全國自由盃國中團體第三名</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>布里斯班公開賽30歲男子組個人單打第二名</p>
 <!-- /wp:paragraph -->
 </details>
 <!-- /wp:details -->
@@ -1401,69 +1041,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>新北市中等學校運動會個人雙打第五名</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-coach-card","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/coach-20261126-22.webp' ) ); ?>" alt="呂碩恩教練"/></figure>
-<!-- /wp:image -->
-<!-- wp:group {"className":"lp-coach-body","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-coach-body"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">小碩</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">呂碩恩</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>依學員程度安排進度，適時加入遊戲與體能訓練，讓課程不只有反覆練習。</p>
-<!-- /wp:paragraph -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>教練經歷與教學特色</summary><!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學特色</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>依學員程度安排進度，適時加入遊戲與體能訓練，讓課程不只有反覆練習。</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學年資</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>2年</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">學習歷程</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>桃園壽山高中桌球隊</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>朝陽科技大學桌球隊</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">教學與服務經歷</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>熊I乒乓桌球館</p>
-<!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>巧巧桌球館</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">證照</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>中華桌協C級教練證</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":4} -->
-<h4 class="wp-block-heading">比賽成績</h4>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>114年大專盃乙組中區團體第六名</p>
 <!-- /wp:paragraph -->
 </details>
 <!-- /wp:details -->

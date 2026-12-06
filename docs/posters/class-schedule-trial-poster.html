@@ -3,26 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Let’s Play 全齡課程表與免費體驗海報（A3 橫式 CIS 版）</title>
+  <title>Let’s Play 全齡課程時間表與免費體驗海報（A3 橫式）</title>
   <style>
     :root {
       --lp-blue: #0071CE;
+      --lp-navy: #0B2545;
       --lp-green: #3AD531;
       --lp-yellow: #FFDA00;
       --lp-pink: #FF41B4;
       --lp-ink: #142B41;
-      --lp-paper: #F5F6F6;
+      --lp-paper: #EEF3F7;
       --lp-r-xl: 20px;
       --lp-r-lg: 14px;
       --lp-r-md: 10px;
       --lp-r-sm: 8px;
-      --lp-border: 1px solid rgba(15, 23, 42, 0.09);
-      --lp-shadow: 0 6px 24px rgba(0, 113, 206, 0.06);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: #e4eaef;
+      background: #dce4ec;
       color: var(--lp-ink);
       font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
       -webkit-print-color-adjust: exact;
@@ -37,335 +36,381 @@
       flex-direction: column;
       overflow: hidden;
     }
+    /* Hero Banner with Real Action Photography */
     .hdr {
-      background: linear-gradient(135deg, #0071CE 0%, #005AA6 100%);
+      position: relative;
+      height: 44mm;
+      background: var(--lp-navy);
       color: #ffffff;
-      padding: 14px 26px;
       border-bottom: 5px solid var(--lp-yellow);
+      display: grid;
+      grid-template-columns: 1fr 122mm;
+      overflow: hidden;
+      flex: 0 0 auto;
+    }
+    .hdr-left {
+      background: linear-gradient(108deg, var(--lp-navy) 0%, var(--lp-blue) 88%);
+      padding: 14px 26px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
       gap: 20px;
+      position: relative;
+      z-index: 2;
     }
-    .hdr-brand { display: flex; align-items: center; gap: 18px; }
     .logo-box {
       background: #ffffff;
-      padding: 7px 14px;
+      padding: 8px 15px;
       border-radius: var(--lp-r-md);
-      display: inline-flex;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+      flex: 0 0 auto;
     }
-    .logo-box img { height: 42px; width: auto; display: block; }
-    .hdr-title h1 {
-      margin: 0;
-      font-size: 27px;
+    .logo-box img { height: 48px; width: auto; display: block; }
+    .hdr-copy .kicker {
+      font-size: 12px;
       font-weight: 900;
-      letter-spacing: 0.04em;
-      line-height: 1.15;
+      letter-spacing: 0.14em;
+      color: var(--lp-green);
+      margin-bottom: 3px;
     }
-    .hdr-title p {
-      margin: 4px 0 0;
-      font-size: 13px;
+    .hdr-copy h1 {
+      margin: 0;
+      font-size: 34px;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      line-height: 1.12;
+    }
+    .hdr-copy p {
+      margin: 5px 0 0;
+      font-size: 14px;
       font-weight: 800;
       color: var(--lp-yellow);
-      letter-spacing: 0.06em;
     }
-    .hdr-right { display: flex; align-items: center; gap: 14px; }
-    .motifs {
-      display: grid;
-      grid-template-columns: repeat(6, 32px);
-      gap: 5px;
-      padding: 5px;
-      background: rgba(255, 255, 255, 0.14);
-      border-radius: var(--lp-r-md);
-    }
-    .motifs span {
-      width: 32px;
-      height: 44px;
-      border-radius: var(--lp-r-sm);
+    .hdr-photo {
+      position: relative;
       overflow: hidden;
+    }
+    .hdr-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 42%;
       display: block;
     }
-    .motifs img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .hdr-pill {
-      background: var(--lp-yellow);
-      color: var(--lp-ink);
-      padding: 8px 15px;
-      border-radius: var(--lp-r-sm);
-      font-size: 13px;
-      font-weight: 900;
-      white-space: nowrap;
+    .hdr-photo::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(0, 113, 206, 0.72) 0%, rgba(11, 37, 69, 0.15) 45%, rgba(11, 37, 69, 0.25) 100%);
     }
+    .hdr-motifs {
+      position: absolute;
+      right: 14px;
+      bottom: 10px;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: repeat(6, 28px);
+      gap: 4px;
+      padding: 4px;
+      background: rgba(11, 37, 69, 0.72);
+      border-radius: var(--lp-r-sm);
+    }
+    .hdr-motifs span { width: 28px; height: 38px; border-radius: 5px; overflow: hidden; display: block; }
+    .hdr-motifs img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
+    /* Main 2-Column Balanced Grid (Zero Voids!) */
     .main {
       flex: 1 1 auto;
-      padding: 14px 22px;
+      padding: 14px 20px;
       background: var(--lp-paper);
       display: grid;
-      grid-template-columns: 27% 48% 25%;
-      gap: 14px;
+      grid-template-columns: 36% 64%;
+      gap: 16px;
+      min-height: 0;
+    }
+    .col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 0;
     }
     .panel {
       background: #ffffff;
-      border: var(--lp-border);
+      border: 1px solid rgba(15, 23, 42, 0.09);
       border-top: 4px solid var(--lp-blue);
       border-radius: var(--lp-r-lg);
       padding: 14px 16px;
-      box-shadow: var(--lp-shadow);
+      box-shadow: 0 6px 20px rgba(0, 113, 206, 0.06);
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
-    .panel--green { border-top-color: var(--lp-green); }
-    .panel--yellow { border-top-color: var(--lp-yellow); }
-    .panel-kicker {
-      font-size: 11px;
-      font-weight: 900;
-      letter-spacing: 0.12em;
-      color: var(--lp-blue);
-      margin: 0;
+    .panel--green { border-top-color: var(--lp-green); flex: 1 1 auto; }
+    .panel--fill { flex: 1 1 auto; }
+    .sec-head {
       display: flex;
-      align-items: center;
-      gap: 6px;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
     }
-    .panel-kicker::before {
-      content: '';
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--lp-green);
-    }
-    .panel h2 {
-      margin: 2px 0 0;
-      font-size: 19px;
+    .sec-head h2 {
+      margin: 0;
+      font-size: 21px;
       font-weight: 900;
       color: var(--lp-ink);
     }
+    .sec-head span {
+      font-size: 11.5px;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      color: var(--lp-blue);
+    }
 
-    .age-list { display: grid; gap: 8px; flex: 1 1 auto; }
-    .age-item {
-      border: var(--lp-border);
+    /* Left Column: Photo Strip + 2x3 Age Grid + QR Booking */
+    .photo-duo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .photo-tile {
+      position: relative;
+      height: 35mm;
+      border-radius: var(--lp-r-md);
+      overflow: hidden;
+    }
+    .photo-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .photo-tile span {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 14px 9px 6px;
+      background: linear-gradient(180deg, transparent 0%, rgba(11, 37, 69, 0.9) 100%);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 900;
+    }
+    .age-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      flex: 1 1 auto;
+    }
+    .age-card {
+      background: #F7FAFD;
+      border: 1px solid rgba(15, 23, 42, 0.08);
       border-left: 4px solid var(--lp-blue);
       border-radius: var(--lp-r-md);
-      padding: 8px 10px;
-      background: #fafcfd;
-    }
-    .age-item:nth-child(1) { border-left-color: var(--lp-pink); }
-    .age-item:nth-child(2) { border-left-color: var(--lp-yellow); }
-    .age-item:nth-child(3) { border-left-color: var(--lp-green); }
-    .age-item:nth-child(5) { border-left-color: var(--lp-yellow); }
-    .age-item:nth-child(6) { border-left-color: var(--lp-pink); }
-    .age-top {
+      padding: 9px 11px;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      margin-bottom: 3px;
+      flex-direction: column;
+      justify-content: center;
     }
-    .age-top strong { font-size: 14px; font-weight: 900; color: var(--lp-ink); }
-    .age-tag {
-      font-size: 10.5px;
+    .age-card:nth-child(1) { border-left-color: var(--lp-pink); }
+    .age-card:nth-child(2) { border-left-color: var(--lp-yellow); }
+    .age-card:nth-child(3) { border-left-color: var(--lp-green); }
+    .age-card:nth-child(5) { border-left-color: var(--lp-yellow); }
+    .age-card:nth-child(6) { border-left-color: var(--lp-pink); }
+    .age-card strong { font-size: 14.5px; font-weight: 900; color: var(--lp-ink); }
+    .age-card em {
+      display: inline-block;
+      font-style: normal;
+      font-size: 11px;
       font-weight: 800;
-      padding: 2px 8px;
-      border-radius: var(--lp-r-sm);
-      background: #e8f3fc;
-      color: #0058a3;
-      white-space: nowrap;
+      color: var(--lp-blue);
+      margin: 2px 0 3px;
     }
-    .age-tag--pink { background: #ffe8f6; color: #b51378; }
-    .age-tag--yellow { background: #fff8cc; color: #6b5200; }
-    .age-tag--green { background: #e9fae8; color: #156611; }
-    .age-item p {
-      margin: 0;
-      font-size: 11.5px;
-      line-height: 1.45;
-      color: #4a5d6c;
+    .age-card p { margin: 0; font-size: 11.5px; line-height: 1.4; color: #435768; }
+    .age-wide {
+      grid-column: 1 / -1;
+      border-left-color: var(--lp-navy);
+      background: #EEF5FC;
     }
 
-    .mandatory-note {
-      background: #fff8cc;
-      border-left: 4px solid var(--lp-yellow);
-      color: #5c4600;
-      padding: 8px 12px;
-      border-radius: var(--lp-r-sm);
+    .qr-panel {
+      background: linear-gradient(135deg, var(--lp-navy) 0%, #123B6D 100%);
+      color: #ffffff;
+      border-radius: var(--lp-r-lg);
+      padding: 13px 15px;
+      border-bottom: 5px solid var(--lp-yellow);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .qr-panel h3 {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 900;
+      color: var(--lp-yellow);
+    }
+    .qr-panel > p {
+      margin: 0;
       font-size: 12px;
+      line-height: 1.45;
+      color: rgba(255, 255, 255, 0.94);
+      font-weight: 600;
+    }
+    .qr-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .qr-card {
+      background: #ffffff;
+      color: var(--lp-ink);
+      border-radius: var(--lp-r-md);
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .qr-card svg { flex: 0 0 auto; display: block; }
+    .qr-card strong { display: block; font-size: 13px; font-weight: 900; color: var(--lp-blue); }
+    .qr-card span { display: block; font-size: 10.5px; font-weight: 700; color: #364b5e; line-height: 1.35; }
+
+    /* Right Column: BIG Wall-Readable Weekly Schedule + 90m Flow + Perks */
+    .mandatory-bar {
+      background: #FFF6BF;
+      border: 1px solid #F0D24E;
+      border-left: 5px solid var(--lp-yellow);
+      color: #4D3A00;
+      padding: 9px 14px;
+      border-radius: var(--lp-r-sm);
+      font-size: 14px;
       font-weight: 900;
     }
     .sched-wrap {
-      border: var(--lp-border);
+      border: 1px solid rgba(15, 23, 42, 0.1);
       border-radius: var(--lp-r-lg);
       overflow: hidden;
+      flex: 1 1 auto;
+      display: flex;
     }
     table.sched {
       width: 100%;
+      height: 100%;
       border-collapse: collapse;
-      font-size: 11px;
       table-layout: fixed;
     }
     table.sched th, table.sched td {
-      border: 1px solid rgba(15, 23, 42, 0.08);
-      padding: 5px 4px;
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      padding: 7px 5px;
       text-align: center;
       vertical-align: middle;
     }
     table.sched thead th {
       background: var(--lp-blue);
       color: #ffffff;
-      font-size: 11.5px;
-      font-weight: 800;
-      padding: 7px 4px;
+      font-size: 14.5px;
+      font-weight: 900;
+      padding: 10px 4px;
     }
     table.sched tbody td:first-child {
-      background: #eef4f9;
+      background: #EDF4FA;
       font-weight: 900;
       color: var(--lp-ink);
-      font-size: 10.5px;
-      width: 14%;
+      font-size: 13px;
+      width: 14.5%;
     }
     .slot {
       display: block;
-      margin: 2px auto;
-      padding: 2px 5px;
+      margin: 3px auto;
+      padding: 4px 6px;
       border-radius: var(--lp-r-sm);
-      font-size: 10px;
-      font-weight: 800;
-      line-height: 1.25;
+      font-size: 12.5px;
+      font-weight: 900;
+      line-height: 1.2;
     }
-    .s-kids { background: #e6f9e5; color: #12610e; }
-    .s-toddler { background: #fff6bf; color: #6b5200; }
-    .s-super { background: #ffe6f5; color: #b51378; }
-    .s-adult { background: #e4f1fc; color: #0058a3; }
-    .s-teen { background: #ece8ff; color: #3d2899; }
-    .s-after { background: #ffeae8; color: #a3261b; }
-    .s-elite { background: #142B41; color: #FFDA00; }
-    .empty { color: #b5c0c9; }
+    .s-kids { background: #E3F9E2; color: #0F5C0C; }
+    .s-toddler { background: #FFF4B8; color: #614900; }
+    .s-super { background: #FFE2F4; color: #AD0E70; }
+    .s-adult { background: #E0F0FC; color: #005299; }
+    .s-teen { background: #EAE6FF; color: #392299; }
+    .s-after { background: #FFE6E3; color: #9E2116; }
+    .s-elite { background: var(--lp-navy); color: var(--lp-yellow); }
+    .empty { color: #BCC7D1; font-weight: 700; font-size: 14px; }
 
-    .flow-bar {
+    .bottom-strip {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 12px;
+    }
+    .flow-box {
+      background: #F5F8FB;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: var(--lp-r-md);
+      padding: 10px 12px;
+    }
+    .flow-box h3 {
+      margin: 0 0 7px;
+      font-size: 13.5px;
+      font-weight: 900;
+      color: var(--lp-blue);
+    }
+    .flow-steps {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
-      margin-top: auto;
+      gap: 6px;
     }
-    .flow-step {
-      background: #f5f8fb;
-      border: var(--lp-border);
-      border-radius: var(--lp-r-md);
-      padding: 7px 8px;
+    .f-step {
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-top: 3px solid var(--lp-blue);
+      border-radius: var(--lp-r-sm);
+      padding: 6px 5px;
       text-align: center;
     }
-    .flow-step strong {
-      display: block;
-      font-size: 11.5px;
-      color: var(--lp-blue);
-      font-weight: 900;
-    }
-    .flow-step span { font-size: 10.5px; color: #4a5d6c; font-weight: 700; }
-    .early-note {
-      font-size: 11px;
-      color: #4a5d6c;
-      font-weight: 700;
-      margin: 0;
-    }
+    .f-step:nth-child(2) { border-top-color: var(--lp-green); }
+    .f-step:nth-child(3) { border-top-color: var(--lp-yellow); }
+    .f-step:nth-child(4) { border-top-color: var(--lp-pink); }
+    .f-step strong { display: block; font-size: 12px; font-weight: 900; color: var(--lp-ink); }
+    .f-step span { font-size: 11px; font-weight: 800; color: var(--lp-blue); }
 
-    .trial-hero {
-      background: linear-gradient(135deg, #0071CE 0%, #005AA6 100%);
-      color: #ffffff;
-      border-radius: var(--lp-r-lg);
-      padding: 12px 14px;
-      border-bottom: 4px solid var(--lp-yellow);
-    }
-    .trial-hero strong {
-      display: block;
-      font-size: 15px;
-      font-weight: 900;
-      color: var(--lp-yellow);
-      margin-bottom: 4px;
-    }
-    .trial-hero p {
-      margin: 0;
-      font-size: 11.5px;
-      line-height: 1.5;
-      color: rgba(255, 255, 255, 0.94);
-    }
-    .trial-box {
-      border: var(--lp-border);
+    .perks-box {
+      background: #E8FAE7;
+      border: 1px solid #B5EAB2;
+      border-left: 5px solid var(--lp-green);
       border-radius: var(--lp-r-md);
-      padding: 9px 12px;
-      background: #fafcfd;
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
     }
-    .trial-box h3 {
-      margin: 0 0 5px;
-      font-size: 13px;
-      font-weight: 900;
-      color: var(--lp-blue);
-    }
-    .trial-box ul {
-      margin: 0;
-      padding-left: 16px;
-      font-size: 11.5px;
-      line-height: 1.55;
-      color: var(--lp-ink);
-    }
-    .promo-strip {
-      background: #e9fae8;
-      border: 1px solid #b8ebb5;
-      border-radius: var(--lp-r-md);
-      padding: 9px 11px;
-      font-size: 11.5px;
-      line-height: 1.5;
-      color: #135c10;
-      font-weight: 800;
-    }
-    .branch-box {
-      background: #142B41;
-      color: #ffffff;
-      border-radius: var(--lp-r-lg);
-      padding: 11px 13px;
-      margin-top: auto;
-      display: grid;
-      gap: 8px;
-    }
-    .branch-item {
-      border-left: 3px solid var(--lp-yellow);
-      padding-left: 9px;
-    }
-    .branch-item:nth-child(2) { border-left-color: var(--lp-green); }
-    .branch-item strong { display: block; font-size: 12.5px; color: var(--lp-yellow); }
-    .branch-item span { display: block; font-size: 11px; color: rgba(255, 255, 255, 0.92); line-height: 1.4; }
+    .perks-box strong { font-size: 14px; font-weight: 900; color: #11570E; }
+    .perks-box p { margin: 0; font-size: 12px; font-weight: 700; line-height: 1.5; color: #1C4B19; }
 
     .ftr {
-      background: var(--lp-ink);
+      background: var(--lp-navy);
       color: #ffffff;
-      padding: 9px 26px;
+      padding: 8px 24px;
       border-top: 4px solid var(--lp-green);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 700;
+      flex: 0 0 auto;
     }
     .ftr strong { color: var(--lp-yellow); }
 
     @page { size: A3 landscape; margin: 0; }
-    @media print {
-      body { background: #ffffff; }
-      .sheet { width: 420mm; height: 297mm; }
-    }
+    @media print { body { background: #ffffff; } }
   </style>
 </head>
 <body>
   <div class="sheet">
     <header class="hdr">
-      <div class="hdr-brand">
+      <div class="hdr-left">
         <div class="logo-box">
           <img src="../../wordpress/lets-play/assets/images/brand-logo.svg" alt="Let’s Play 桌球聯盟" />
         </div>
-        <div class="hdr-title">
-          <h1>全齡課程時間表與免費體驗</h1>
-          <p>全台最會玩的桌球聯盟 · 原來，桌球一點也不難！感受發自內心的快樂，一起來玩吧！</p>
+        <div class="hdr-copy">
+          <div class="kicker">ALL-AGE CLASSES &amp; SCHEDULE · 全台最會玩的桌球聯盟</div>
+          <h1>全齡分級課程表・預約免費體驗</h1>
+          <p>Jo起來，玩一下！原來，桌球一點也不難！一球一球再一球，感受身體節奏感！</p>
         </div>
       </div>
-      <div class="hdr-right">
-        <div class="motifs" aria-hidden="true">
+      <div class="hdr-photo">
+        <img src="../../cloudflare/public/wp-content/uploads/2026/12/venue-linkou-action.webp" alt="Let’s Play 球館實戰教學" />
+        <div class="hdr-motifs" aria-hidden="true">
           <span><img src="../../wordpress/lets-play/assets/images/brand-dong.svg" alt="" /></span>
           <span><img src="../../wordpress/lets-play/assets/images/brand-kii.svg" alt="" /></span>
           <span><img src="../../wordpress/lets-play/assets/images/brand-pa.svg" alt="" /></span>
@@ -373,198 +418,210 @@
           <span><img src="../../wordpress/lets-play/assets/images/brand-ko.svg" alt="" /></span>
           <span><img src="../../wordpress/lets-play/assets/images/brand-siou.svg" alt="" /></span>
         </div>
-        <div class="hdr-pill">直接加入官方 LINE 預約免費體驗！</div>
       </div>
     </header>
 
     <main class="main">
-      <section class="panel">
-        <div>
-          <p class="panel-kicker">ALL-AGE PROGRAMS</p>
-          <h2>全齡分班一覽</h2>
-        </div>
-        <div class="age-list">
-          <div class="age-item">
-            <div class="age-top"><strong>超級幼幼班</strong><span class="age-tag age-tag--pink">3–4 歲・附增高墊</span></div>
-            <p>現場備有安全增高墊與趣味球感器材，建立身體協調與運動興趣，家長可全程陪同。</p>
+      <!-- Left Column -->
+      <div class="col">
+        <section class="panel panel--fill">
+          <div class="sec-head">
+            <h2>全齡分班一覽</h2>
+            <span>3–90 歲皆可上手</span>
           </div>
-          <div class="age-item">
-            <div class="age-top"><strong>幼幼班</strong><span class="age-tag age-tag--yellow">幼稚園 4–6 歲</span></div>
-            <p>以口訣與遊戲引導握拍、拋球與回擊，輕鬆培養專注力、反應速度與自信心。</p>
+          <div class="photo-duo">
+            <div class="photo-tile">
+              <img src="../../cloudflare/public/wp-content/uploads/2026/12/class-toddler-parent.webp" alt="超級幼幼班與幼幼班" />
+              <span>3–6 歲幼兒啟蒙・附安全增高墊</span>
+            </div>
+            <div class="photo-tile">
+              <img src="../../cloudflare/public/wp-content/uploads/2026/12/class-adult-social.webp" alt="成人與銀髮樂活班" />
+              <span>18–90 歲成人紓壓・樂齡樂活</span>
+            </div>
           </div>
-          <div class="age-item">
-            <div class="age-top"><strong>兒童・國高中團體班</strong><span class="age-tag age-tag--green">3–6 人小班分級</span></div>
-            <p>正反手基本功、步法與實戰對打，搭配檢定評級與學員盃讓孩子看見階段進步。</p>
+          <div class="age-grid">
+            <div class="age-card">
+              <strong>超級幼幼班</strong>
+              <em>3–4 歲・提供增高墊</em>
+              <p>趣味球感與肢體協調啟蒙，家長可全程陪同。</p>
+            </div>
+            <div class="age-card">
+              <strong>幼幼班</strong>
+              <em>幼稚園 4–6 歲</em>
+              <p>簡單口訣與互動遊戲，輕鬆建立專注力與信心。</p>
+            </div>
+            <div class="age-card">
+              <strong>兒童・國高中團體班</strong>
+              <em>3–6 人小班分級</em>
+              <p>基本功、步法與實戰對打，銜接檢定與學員盃。</p>
+            </div>
+            <div class="age-card">
+              <strong>成人團體班</strong>
+              <em>18–50 歲</em>
+              <p>零基礎與球友皆宜，下班流汗紓壓找回雀躍。</p>
+            </div>
+            <div class="age-card">
+              <strong>親子班・媽媽班</strong>
+              <em>不限年齡</em>
+              <p>同桌共享歡笑，下雨天不能去公園就來打桌球。</p>
+            </div>
+            <div class="age-card">
+              <strong>銀髮樂活班</strong>
+              <em>50–90 歲</em>
+              <p>低衝擊室內全齡運動與「爺孫練」，快樂健腦。</p>
+            </div>
+            <div class="age-card age-wide">
+              <strong>個人客製（1對1～1對3）・菁英選手班・場地租借與寒暑假營隊</strong>
+              <p>依個人目標量身規劃訓練節奏；另提供場地租桌、自動發球機練習與寒暑假分級營隊。</p>
+            </div>
           </div>
-          <div class="age-item">
-            <div class="age-top"><strong>成人團體班</strong><span class="age-tag">18–50 歲</span></div>
-            <p>零基礎與球友皆適合！下班流汗紓壓、調整動作與穩定對打，找回單純雀躍。</p>
-          </div>
-          <div class="age-item">
-            <div class="age-top"><strong>親子班・媽媽班</strong><span class="age-tag age-tag--yellow">不限年齡</span></div>
-            <p>親子同桌共玩、媽媽專屬友善運動聚會，下雨天不能去公園，就一起來打桌球！</p>
-          </div>
-          <div class="age-item">
-            <div class="age-top"><strong>銀髮樂活班</strong><span class="age-tag age-tag--pink">50–90 歲</span></div>
-            <p>低衝擊室內全齡運動與「爺孫練」，在明亮冷氣空間裡健康揮拍、以球會友。</p>
-          </div>
-          <div class="age-item">
-            <div class="age-top"><strong>個人客製・選手菁英・營隊</strong><span class="age-tag">1對1～1對3</span></div>
-            <p>量身課表、3 小時高強度菁英訓練、場地租借與寒暑假營隊，歡迎 LINE 洽詢。</p>
-          </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="panel panel--green">
-        <div>
-          <p class="panel-kicker">CURRENT WEEKLY SCHEDULE</p>
-          <h2>現行團體課程時間表（蘆洲館參考）</h2>
-        </div>
-        <div class="mandatory-note">※ 每學期會調整，實際時間參考當學期開課班級。最新開班與剩餘名額請洽各店官方 LINE。</div>
-        <div class="sched-wrap">
-          <table class="sched">
-            <thead>
-              <tr>
-                <th>時段</th>
-                <th>週一</th>
-                <th>週二</th>
-                <th>週三</th>
-                <th>週四</th>
-                <th>週五</th>
-                <th>週六</th>
-                <th>週日</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>09:00–10:30</td>
-                <td class="empty">—</td>
-                <td class="empty">—</td>
-                <td class="empty">—</td>
-                <td class="empty">—</td>
-                <td class="empty">—</td>
-                <td><span class="slot s-kids">兒童班</span><span class="slot s-toddler">幼幼班</span></td>
-                <td><span class="slot s-kids">兒童班</span></td>
-              </tr>
-              <tr>
-                <td>10:30–12:00</td>
-                <td><span class="slot s-adult">成人班</span></td>
-                <td class="empty">—</td>
-                <td class="empty">—</td>
-                <td><span class="slot s-adult">成人班</span></td>
-                <td><span class="slot s-adult">成人班</span></td>
-                <td><span class="slot s-teen">國高中班</span><span class="slot s-kids">兒童班</span><span class="slot s-toddler">幼幼班</span></td>
-                <td><span class="slot s-teen">國高中班</span><span class="slot s-kids">兒童班</span></td>
-              </tr>
-              <tr>
-                <td>13:30–15:00</td>
-                <td><span class="slot s-after">課後安親</span></td>
-                <td class="empty">—</td>
-                <td><span class="slot s-kids">兒童班</span><span class="slot s-after">課後安親</span></td>
-                <td><span class="slot s-after">課後安親</span></td>
-                <td><span class="slot s-adult">成人班</span><span class="slot s-kids">兒童班</span><span class="slot s-after">課後安親</span></td>
-                <td><span class="slot s-teen">國高中班</span><span class="slot s-kids">兒童班</span><span class="slot s-adult">成人班</span></td>
-                <td><span class="slot s-elite">菁英班</span><span class="slot s-kids">兒童班</span></td>
-              </tr>
-              <tr>
-                <td>15:00–16:30</td>
-                <td><span class="slot s-after">課後安親</span></td>
-                <td class="empty">—</td>
-                <td><span class="slot s-after">課後安親</span></td>
-                <td><span class="slot s-after">課後安親</span></td>
-                <td><span class="slot s-after">課後安親</span></td>
-                <td><span class="slot s-kids">兒童班</span></td>
-                <td><span class="slot s-elite">菁英班</span></td>
-              </tr>
-              <tr>
-                <td>16:30–18:00</td>
-                <td><span class="slot s-toddler">幼幼班</span><span class="slot s-kids">兒童班</span><span class="slot s-super">超級幼幼</span></td>
-                <td class="empty">—</td>
-                <td><span class="slot s-kids">兒童班</span></td>
-                <td class="empty">—</td>
-                <td><span class="slot s-kids">兒童班</span></td>
-                <td><span class="slot s-kids">兒童班</span></td>
-                <td class="empty">—</td>
-              </tr>
-              <tr>
-                <td>18:00–19:30</td>
-                <td><span class="slot s-kids">兒童班</span></td>
-                <td><span class="slot s-kids">兒童班</span></td>
-                <td class="empty">—</td>
-                <td><span class="slot s-kids">兒童班</span></td>
-                <td><span class="slot s-kids">兒童班</span></td>
-                <td class="empty">—</td>
-                <td class="empty">—</td>
-              </tr>
-              <tr>
-                <td>19:30–21:00</td>
-                <td><span class="slot s-adult">成人班</span></td>
-                <td><span class="slot s-adult">成人班</span></td>
-                <td><span class="slot s-kids">兒童班</span><span class="slot s-adult">成人班</span></td>
-                <td><span class="slot s-kids">兒童班</span></td>
-                <td><span class="slot s-kids">兒童班</span><span class="slot s-teen">國高中班</span></td>
-                <td class="empty">—</td>
-                <td class="empty">—</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="flow-bar">
-          <div class="flow-step"><strong>01 暖身運動</strong><span>10 分鐘</span></div>
-          <div class="flow-step"><strong>02 桌球專業訓練</strong><span>50 分鐘</span></div>
-          <div class="flow-step"><strong>03 休息與整理</strong><span>10 分鐘</span></div>
-          <div class="flow-step"><strong>04 比賽／遊戲體能</strong><span>20 分鐘</span></div>
-        </div>
-        <p class="early-note">早鳥優惠：平日中午 12:00 前上課享專屬折抵；營業時間：週一至週五 13:00–21:00｜週六、週日 09:00–18:00（寒暑假週一至週五 08:30–21:30）。</p>
-      </section>
+        <section class="qr-panel">
+          <h3>掃碼加入官方 LINE，立即預約免費體驗！</h3>
+          <p>課程與體驗費用、當學期開課與否，歡迎現場洽詢或直接加入各分店官方 LINE，由專人為您安排。</p>
+          <div class="qr-row">
+            <div class="qr-card">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" width="88" height="88" shape-rendering="crispEdges" role="img" aria-label="LINE QR Code"><rect width="29" height="29" fill="#FFFFFF"/><g fill="#142B41"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="15" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="21" y="2" width="1" height="1"/><rect x="22" y="2" width="1" height="1"/><rect x="23" y="2" width="1" height="1"/><rect x="24" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="26" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="26" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="15" y="4" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="22" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="26" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="13" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/><rect x="16" y="5" width="1" height="1"/><rect x="18" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="22" y="5" width="1" height="1"/><rect x="23" y="5" width="1" height="1"/><rect x="24" y="5" width="1" height="1"/><rect x="26" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="13" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/><rect x="23" y="6" width="1" height="1"/><rect x="24" y="6" width="1" height="1"/><rect x="26" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="14" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="26" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="21" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="23" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="25" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="13" y="9" width="1" height="1"/><rect x="14" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="9" y="10" width="1" height="1"/><rect x="12" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="21" y="10" width="1" height="1"/><rect x="24" y="10" width="1" height="1"/><rect x="26" y="10" width="1" height="1"/><rect x="2" y="11" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="9" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="14" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="20" y="11" width="1" height="1"/><rect x="21" y="11" width="1" height="1"/><rect x="23" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="26" y="11" width="1" height="1"/><rect x="5" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="11" y="12" width="1" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="16" y="12" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="21" y="12" width="1" height="1"/><rect x="22" y="12" width="1" height="1"/><rect x="23" y="12" width="1" height="1"/><rect x="24" y="12" width="1" height="1"/><rect x="26" y="12" width="1" height="1"/><rect x="4" y="13" width="1" height="1"/><rect x="5" y="13" width="1" height="1"/><rect x="7" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="13" y="13" width="1" height="1"/><rect x="17" y="13" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="21" y="13" width="1" height="1"/><rect x="22" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="10" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="18" y="14" width="1" height="1"/><rect x="20" y="14" width="1" height="1"/><rect x="21" y="14" width="1" height="1"/><rect x="26" y="14" width="1" height="1"/><rect x="3" y="15" width="1" height="1"/><rect x="4" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="7" y="15" width="1" height="1"/><rect x="9" y="15" width="1" height="1"/><rect x="10" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="20" y="15" width="1" height="1"/><rect x="21" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="26" y="15" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="10" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="23" y="16" width="1" height="1"/><rect x="24" y="16" width="1" height="1"/><rect x="26" y="16" width="1" height="1"/><rect x="5" y="17" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="10" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="21" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="23" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="5" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="9" y="18" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="13" y="18" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="15" y="18" width="1" height="1"/><rect x="17" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="19" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="22" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="18" y="19" width="1" height="1"/><rect x="22" y="19" width="1" height="1"/><rect x="26" y="19" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="7" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="14" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="20" y="20" width="1" height="1"/><rect x="22" y="20" width="1" height="1"/><rect x="26" y="20" width="1" height="1"/><rect x="2" y="21" width="1" height="1"/><rect x="8" y="21" width="1" height="1"/><rect x="11" y="21" width="1" height="1"/><rect x="13" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="17" y="21" width="1" height="1"/><rect x="18" y="21" width="1" height="1"/><rect x="22" y="21" width="1" height="1"/><rect x="26" y="21" width="1" height="1"/><rect x="2" y="22" width="1" height="1"/><rect x="4" y="22" width="1" height="1"/><rect x="5" y="22" width="1" height="1"/><rect x="6" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="12" y="22" width="1" height="1"/><rect x="15" y="22" width="1" height="1"/><rect x="16" y="22" width="1" height="1"/><rect x="17" y="22" width="1" height="1"/><rect x="18" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="20" y="22" width="1" height="1"/><rect x="21" y="22" width="1" height="1"/><rect x="22" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="4" y="23" width="1" height="1"/><rect x="5" y="23" width="1" height="1"/><rect x="6" y="23" width="1" height="1"/><rect x="8" y="23" width="1" height="1"/><rect x="15" y="23" width="1" height="1"/><rect x="17" y="23" width="1" height="1"/><rect x="22" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="2" y="24" width="1" height="1"/><rect x="4" y="24" width="1" height="1"/><rect x="5" y="24" width="1" height="1"/><rect x="6" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="10" y="24" width="1" height="1"/><rect x="11" y="24" width="1" height="1"/><rect x="13" y="24" width="1" height="1"/><rect x="18" y="24" width="1" height="1"/><rect x="19" y="24" width="1" height="1"/><rect x="21" y="24" width="1" height="1"/><rect x="22" y="24" width="1" height="1"/><rect x="23" y="24" width="1" height="1"/><rect x="25" y="24" width="1" height="1"/><rect x="26" y="24" width="1" height="1"/><rect x="2" y="25" width="1" height="1"/><rect x="8" y="25" width="1" height="1"/><rect x="11" y="25" width="1" height="1"/><rect x="15" y="25" width="1" height="1"/><rect x="18" y="25" width="1" height="1"/><rect x="19" y="25" width="1" height="1"/><rect x="20" y="25" width="1" height="1"/><rect x="21" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="2" y="26" width="1" height="1"/><rect x="3" y="26" width="1" height="1"/><rect x="4" y="26" width="1" height="1"/><rect x="5" y="26" width="1" height="1"/><rect x="6" y="26" width="1" height="1"/><rect x="7" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="10" y="26" width="1" height="1"/><rect x="11" y="26" width="1" height="1"/><rect x="13" y="26" width="1" height="1"/><rect x="14" y="26" width="1" height="1"/><rect x="15" y="26" width="1" height="1"/><rect x="18" y="26" width="1" height="1"/><rect x="19" y="26" width="1" height="1"/><rect x="23" y="26" width="1" height="1"/><rect x="26" y="26" width="1" height="1"/></g></svg>
+              <div>
+                <strong>蘆洲店－捷運蘆洲</strong>
+                <span>@869usyqy</span>
+                <span>蘆洲區長樂路106號3樓</span>
+                <span>02-8286-1011</span>
+              </div>
+            </div>
+            <div class="qr-card">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" width="88" height="88" shape-rendering="crispEdges" role="img" aria-label="LINE QR Code"><rect width="29" height="29" fill="#FFFFFF"/><g fill="#142B41"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="15" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="21" y="2" width="1" height="1"/><rect x="22" y="2" width="1" height="1"/><rect x="23" y="2" width="1" height="1"/><rect x="24" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="26" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="26" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="13" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="22" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="26" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="11" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="13" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/><rect x="16" y="5" width="1" height="1"/><rect x="17" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="22" y="5" width="1" height="1"/><rect x="23" y="5" width="1" height="1"/><rect x="24" y="5" width="1" height="1"/><rect x="26" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/><rect x="23" y="6" width="1" height="1"/><rect x="24" y="6" width="1" height="1"/><rect x="26" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="15" y="7" width="1" height="1"/><rect x="16" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="26" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="21" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="23" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="25" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="13" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="9" y="10" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="19" y="10" width="1" height="1"/><rect x="20" y="10" width="1" height="1"/><rect x="21" y="10" width="1" height="1"/><rect x="22" y="10" width="1" height="1"/><rect x="23" y="10" width="1" height="1"/><rect x="26" y="10" width="1" height="1"/><rect x="3" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="12" y="11" width="1" height="1"/><rect x="15" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="18" y="11" width="1" height="1"/><rect x="22" y="11" width="1" height="1"/><rect x="23" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="5" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="9" y="12" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="13" y="12" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="23" y="12" width="1" height="1"/><rect x="24" y="12" width="1" height="1"/><rect x="2" y="13" width="1" height="1"/><rect x="3" y="13" width="1" height="1"/><rect x="4" y="13" width="1" height="1"/><rect x="5" y="13" width="1" height="1"/><rect x="7" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="21" y="13" width="1" height="1"/><rect x="22" y="13" width="1" height="1"/><rect x="24" y="13" width="1" height="1"/><rect x="25" y="13" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="17" y="14" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="20" y="14" width="1" height="1"/><rect x="21" y="14" width="1" height="1"/><rect x="23" y="14" width="1" height="1"/><rect x="24" y="14" width="1" height="1"/><rect x="25" y="14" width="1" height="1"/><rect x="26" y="14" width="1" height="1"/><rect x="2" y="15" width="1" height="1"/><rect x="4" y="15" width="1" height="1"/><rect x="5" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="7" y="15" width="1" height="1"/><rect x="9" y="15" width="1" height="1"/><rect x="10" y="15" width="1" height="1"/><rect x="12" y="15" width="1" height="1"/><rect x="14" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="22" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="7" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="9" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="14" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="21" y="16" width="1" height="1"/><rect x="22" y="16" width="1" height="1"/><rect x="23" y="16" width="1" height="1"/><rect x="24" y="16" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="7" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="13" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="21" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="24" y="17" width="1" height="1"/><rect x="25" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="9" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="19" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="22" y="18" width="1" height="1"/><rect x="23" y="18" width="1" height="1"/><rect x="24" y="18" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="18" y="19" width="1" height="1"/><rect x="22" y="19" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="7" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="20" y="20" width="1" height="1"/><rect x="22" y="20" width="1" height="1"/><rect x="2" y="21" width="1" height="1"/><rect x="8" y="21" width="1" height="1"/><rect x="11" y="21" width="1" height="1"/><rect x="12" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="18" y="21" width="1" height="1"/><rect x="22" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="24" y="21" width="1" height="1"/><rect x="25" y="21" width="1" height="1"/><rect x="26" y="21" width="1" height="1"/><rect x="2" y="22" width="1" height="1"/><rect x="4" y="22" width="1" height="1"/><rect x="5" y="22" width="1" height="1"/><rect x="6" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="10" y="22" width="1" height="1"/><rect x="11" y="22" width="1" height="1"/><rect x="13" y="22" width="1" height="1"/><rect x="15" y="22" width="1" height="1"/><rect x="16" y="22" width="1" height="1"/><rect x="18" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="20" y="22" width="1" height="1"/><rect x="21" y="22" width="1" height="1"/><rect x="22" y="22" width="1" height="1"/><rect x="23" y="22" width="1" height="1"/><rect x="24" y="22" width="1" height="1"/><rect x="25" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="4" y="23" width="1" height="1"/><rect x="5" y="23" width="1" height="1"/><rect x="6" y="23" width="1" height="1"/><rect x="8" y="23" width="1" height="1"/><rect x="14" y="23" width="1" height="1"/><rect x="16" y="23" width="1" height="1"/><rect x="17" y="23" width="1" height="1"/><rect x="20" y="23" width="1" height="1"/><rect x="21" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="26" y="23" width="1" height="1"/><rect x="2" y="24" width="1" height="1"/><rect x="4" y="24" width="1" height="1"/><rect x="5" y="24" width="1" height="1"/><rect x="6" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="11" y="24" width="1" height="1"/><rect x="13" y="24" width="1" height="1"/><rect x="14" y="24" width="1" height="1"/><rect x="15" y="24" width="1" height="1"/><rect x="16" y="24" width="1" height="1"/><rect x="18" y="24" width="1" height="1"/><rect x="19" y="24" width="1" height="1"/><rect x="20" y="24" width="1" height="1"/><rect x="23" y="24" width="1" height="1"/><rect x="25" y="24" width="1" height="1"/><rect x="2" y="25" width="1" height="1"/><rect x="8" y="25" width="1" height="1"/><rect x="11" y="25" width="1" height="1"/><rect x="13" y="25" width="1" height="1"/><rect x="15" y="25" width="1" height="1"/><rect x="17" y="25" width="1" height="1"/><rect x="20" y="25" width="1" height="1"/><rect x="21" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="23" y="25" width="1" height="1"/><rect x="24" y="25" width="1" height="1"/><rect x="25" y="25" width="1" height="1"/><rect x="2" y="26" width="1" height="1"/><rect x="3" y="26" width="1" height="1"/><rect x="4" y="26" width="1" height="1"/><rect x="5" y="26" width="1" height="1"/><rect x="6" y="26" width="1" height="1"/><rect x="7" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="10" y="26" width="1" height="1"/><rect x="12" y="26" width="1" height="1"/><rect x="14" y="26" width="1" height="1"/><rect x="15" y="26" width="1" height="1"/><rect x="17" y="26" width="1" height="1"/><rect x="24" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="26" y="26" width="1" height="1"/></g></svg>
+              <div>
+                <strong>林口桌球&amp;Let’s Play</strong>
+                <span>@932epyan</span>
+                <span>林口區中山路248號B1</span>
+                <span>特力屋 B1 免費停車</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
 
-      <section class="panel panel--yellow">
-        <div>
-          <p class="panel-kicker">FREE TRIAL &amp; BOOKING</p>
-          <h2>體驗方案與預約</h2>
-        </div>
-        <div class="trial-hero">
-          <strong>常態課程價目不公開</strong>
-          <p>直接加入各分店官方 LINE，由專人依年齡與程度提供最新方案並立即預約免費體驗！</p>
-        </div>
-        <div class="trial-box">
-          <h3>團體班試上方案</h3>
-          <ul>
-            <li><strong>A 方案：免費試上 20–30 分鐘</strong></li>
-            <li><strong>B 方案：$600 體驗整堂（90 分鐘）</strong></li>
-          </ul>
-        </div>
-        <div class="trial-box">
-          <h3>個人班試上（整堂 60 分鐘）</h3>
-          <ul>
-            <li>非指定教練：$1,100</li>
-            <li>指定教練（非甲級）：$1,300</li>
-            <li>指定教練（甲級）：$1,600</li>
-          </ul>
-        </div>
-        <div class="promo-strip">
-          ★ 首報優惠：試上當天即報名享 97 折（課程 &amp; 球具）<br />
-          ★ 舊生介紹新生成功報名，贈團體課乙堂！<br />
-          ★ 體驗提供免費借用球拍，家長可全程陪同！
-        </div>
-        <div class="branch-box">
-          <div class="branch-item">
-            <strong>Let’s Play 蘆洲店－捷運蘆洲</strong>
-            <span>新北市蘆洲區長樂路106號3樓｜02-8286-1011</span>
-            <span>LINE：@869usyqy ｜ lin.ee/330apKT</span>
+      <!-- Right Column -->
+      <div class="col">
+        <section class="panel panel--green">
+          <div class="sec-head">
+            <h2>現行團體課程時間表（蘆洲館參考）</h2>
+            <span>週一至週五 13:00–21:00｜週六、日 09:00–18:00</span>
           </div>
-          <div class="branch-item">
-            <strong>林口桌球 &amp; Let’s Play</strong>
-            <span>新北市林口區中山路248號B1（特力屋 B1 免費停車）</span>
-            <span>LINE：@932epyan ｜ lin.ee/oS2hbAb</span>
+          <div class="mandatory-bar">※ 每學期會調整，實際時間參考當學期開課班級｜最新開課與費用詳情請洽現場櫃檯或官方 LINE</div>
+          <div class="sched-wrap">
+            <table class="sched">
+              <thead>
+                <tr>
+                  <th>時段</th>
+                  <th>週一</th>
+                  <th>週二</th>
+                  <th>週三</th>
+                  <th>週四</th>
+                  <th>週五</th>
+                  <th>週六</th>
+                  <th>週日</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>09:00–10:30</td>
+                  <td class="empty">—</td>
+                  <td class="empty">—</td>
+                  <td class="empty">—</td>
+                  <td class="empty">—</td>
+                  <td class="empty">—</td>
+                  <td><span class="slot s-kids">兒童班</span><span class="slot s-toddler">幼幼班</span></td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                </tr>
+                <tr>
+                  <td>10:30–12:00</td>
+                  <td><span class="slot s-adult">成人班</span></td>
+                  <td class="empty">—</td>
+                  <td class="empty">—</td>
+                  <td><span class="slot s-adult">成人班</span></td>
+                  <td><span class="slot s-adult">成人班</span></td>
+                  <td><span class="slot s-teen">國高中班</span><span class="slot s-kids">兒童班</span><span class="slot s-toddler">幼幼班</span></td>
+                  <td><span class="slot s-teen">國高中班</span><span class="slot s-kids">兒童班</span></td>
+                </tr>
+                <tr>
+                  <td>13:30–15:00</td>
+                  <td><span class="slot s-after">課後安親</span></td>
+                  <td class="empty">—</td>
+                  <td><span class="slot s-kids">兒童班</span><span class="slot s-after">課後安親</span></td>
+                  <td><span class="slot s-after">課後安親</span></td>
+                  <td><span class="slot s-adult">成人班</span><span class="slot s-kids">兒童班</span><span class="slot s-after">課後安親</span></td>
+                  <td><span class="slot s-teen">國高中班</span><span class="slot s-kids">兒童班</span><span class="slot s-adult">成人班</span></td>
+                  <td><span class="slot s-elite">菁英班</span><span class="slot s-kids">兒童班</span></td>
+                </tr>
+                <tr>
+                  <td>15:00–16:30</td>
+                  <td><span class="slot s-after">課後安親</span></td>
+                  <td class="empty">—</td>
+                  <td><span class="slot s-after">課後安親</span></td>
+                  <td><span class="slot s-after">課後安親</span></td>
+                  <td><span class="slot s-after">課後安親</span></td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                  <td><span class="slot s-elite">菁英班</span></td>
+                </tr>
+                <tr>
+                  <td>16:30–18:00</td>
+                  <td><span class="slot s-toddler">幼幼班</span><span class="slot s-kids">兒童班</span><span class="slot s-super">超級幼幼</span></td>
+                  <td class="empty">—</td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                  <td class="empty">—</td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                  <td class="empty">—</td>
+                </tr>
+                <tr>
+                  <td>18:00–19:30</td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                  <td class="empty">—</td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                  <td class="empty">—</td>
+                  <td class="empty">—</td>
+                </tr>
+                <tr>
+                  <td>19:30–21:00</td>
+                  <td><span class="slot s-adult">成人班</span></td>
+                  <td><span class="slot s-adult">成人班</span></td>
+                  <td><span class="slot s-kids">兒童班</span><span class="slot s-adult">成人班</span></td>
+                  <td><span class="slot s-kids">兒童班</span></td>
+                  <td><span class="slot s-kids">兒童班</span><span class="slot s-teen">國高中班</span></td>
+                  <td class="empty">—</td>
+                  <td class="empty">—</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
-        </div>
-      </section>
+
+          <div class="bottom-strip">
+            <div class="flow-box">
+              <h3>團體課 90 分鐘四段式上課節奏</h3>
+              <div class="flow-steps">
+                <div class="f-step"><strong>01 暖身</strong><span>10 分鐘</span></div>
+                <div class="f-step"><strong>02 專業訓練</strong><span>50 分鐘</span></div>
+                <div class="f-step"><strong>03 休息整理</strong><span>10 分鐘</span></div>
+                <div class="f-step"><strong>04 比賽體能</strong><span>20 分鐘</span></div>
+              </div>
+            </div>
+            <div class="perks-box">
+              <strong>新手友善三大貼心服務</strong>
+              <p>✓ 預約免費體驗，輕鬆跨出第一拍　✓ 現場免費借用球拍（可自備請教練評估，館內亦有販售）　✓ 歡迎家長於場邊全程安心陪同觀課</p>
+            </div>
+          </div>
+        </section>
+      </div>
     </main>
 
     <footer class="ftr">
       <div><strong>Let’s Play 桌球聯盟</strong> · playtt.tw · 運動 × 創新</div>
-      <div>一球一球再一球，感受身體節奏感！</div>
+      <div>寒暑假營業時間調整為週一至週五 08:30–21:30｜早鳥時段優惠請洽官方 LINE</div>
       <div><strong>※ 每學期會調整，實際時間參考當學期開課班級</strong></div>
     </footer>
   </div>

@@ -3,26 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Let’s Play 會員制度、學員規章與場館須知海報（A3 橫式 CIS 版）</title>
+  <title>Let’s Play 會員福利、學員規章與場館須知海報（A3 橫式）</title>
   <style>
     :root {
       --lp-blue: #0071CE;
+      --lp-navy: #0B2545;
       --lp-green: #3AD531;
       --lp-yellow: #FFDA00;
       --lp-pink: #FF41B4;
       --lp-ink: #142B41;
-      --lp-paper: #F5F6F6;
+      --lp-paper: #EEF3F7;
       --lp-r-xl: 20px;
       --lp-r-lg: 14px;
       --lp-r-md: 10px;
       --lp-r-sm: 8px;
-      --lp-border: 1px solid rgba(15, 23, 42, 0.09);
-      --lp-shadow: 0 6px 24px rgba(0, 113, 206, 0.06);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: #e4eaef;
+      background: #dce4ec;
       color: var(--lp-ink);
       font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
       -webkit-print-color-adjust: exact;
@@ -38,240 +37,286 @@
       overflow: hidden;
     }
     .hdr {
-      background: linear-gradient(135deg, #0071CE 0%, #005AA6 100%);
+      background: linear-gradient(112deg, var(--lp-navy) 0%, var(--lp-blue) 70%, #0082E6 100%);
       color: #ffffff;
-      padding: 14px 26px;
+      padding: 15px 26px;
       border-bottom: 5px solid var(--lp-yellow);
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 20px;
+      flex: 0 0 auto;
     }
     .hdr-brand { display: flex; align-items: center; gap: 18px; }
     .logo-box {
       background: #ffffff;
       padding: 7px 14px;
       border-radius: var(--lp-r-md);
-      display: inline-flex;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
     }
-    .logo-box img { height: 42px; width: auto; display: block; }
+    .logo-box img { height: 44px; width: auto; display: block; }
+    .hdr-title .kicker {
+      font-size: 11.5px;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      color: var(--lp-green);
+      margin-bottom: 2px;
+    }
     .hdr-title h1 {
       margin: 0;
-      font-size: 27px;
+      font-size: 30px;
       font-weight: 900;
       letter-spacing: 0.04em;
       line-height: 1.15;
     }
     .hdr-title p {
       margin: 4px 0 0;
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 800;
       color: var(--lp-yellow);
-      letter-spacing: 0.06em;
     }
     .hdr-right { display: flex; align-items: center; gap: 14px; }
     .motifs {
       display: grid;
-      grid-template-columns: repeat(6, 32px);
-      gap: 5px;
-      padding: 5px;
+      grid-template-columns: repeat(6, 34px);
+      gap: 4px;
+      padding: 4px;
       background: rgba(255, 255, 255, 0.14);
       border-radius: var(--lp-r-md);
     }
-    .motifs span {
-      width: 32px;
-      height: 44px;
-      border-radius: var(--lp-r-sm);
-      overflow: hidden;
-      display: block;
-    }
+    .motifs span { width: 34px; height: 46px; border-radius: 6px; overflow: hidden; display: block; }
     .motifs img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .hdr-pill {
       background: var(--lp-yellow);
       color: var(--lp-ink);
-      padding: 8px 15px;
+      padding: 9px 16px;
       border-radius: var(--lp-r-sm);
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 900;
       white-space: nowrap;
     }
 
+    /* Balanced 3-Column Sports-Club Board */
     .main {
       flex: 1 1 auto;
-      padding: 16px 22px;
+      padding: 15px 20px;
       background: var(--lp-paper);
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
+      min-height: 0;
     }
     .col {
       background: #ffffff;
-      border: var(--lp-border);
-      border-top: 4px solid var(--lp-blue);
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      border-top: 5px solid var(--lp-blue);
       border-radius: var(--lp-r-lg);
-      padding: 16px 18px;
-      box-shadow: var(--lp-shadow);
+      padding: 15px 17px;
+      box-shadow: 0 6px 22px rgba(0, 113, 206, 0.06);
       display: flex;
       flex-direction: column;
       gap: 11px;
+      min-height: 0;
     }
     .col--green { border-top-color: var(--lp-green); }
     .col--pink { border-top-color: var(--lp-pink); }
-    .kicker {
+    .col-photo {
+      position: relative;
+      height: 36mm;
+      border-radius: var(--lp-r-md);
+      overflow: hidden;
+      flex: 0 0 auto;
+    }
+    .col-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .col-photo span {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 16px 12px 7px;
+      background: linear-gradient(180deg, transparent 0%, rgba(11, 37, 69, 0.92) 100%);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 900;
+    }
+    .col-head h2 {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 900;
+      color: var(--lp-ink);
+    }
+    .col-head span {
+      display: block;
       font-size: 11px;
       font-weight: 900;
       letter-spacing: 0.12em;
       color: var(--lp-blue);
-      margin: 0;
-      display: flex;
-      align-items: center;
-      gap: 6px;
+      margin-bottom: 2px;
     }
-    .kicker::before {
-      content: '';
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--lp-green);
-    }
-    .col h2 {
-      margin: 2px 0 0;
-      font-size: 20px;
-      font-weight: 900;
-      color: var(--lp-ink);
-    }
-    .box {
-      border: var(--lp-border);
+    .card-box {
+      background: #F7FAFD;
+      border: 1px solid rgba(15, 23, 42, 0.08);
       border-radius: var(--lp-r-md);
-      padding: 11px 13px;
-      background: #fafcfd;
+      padding: 12px 14px;
     }
-    .box h3 {
-      margin: 0 0 6px;
-      font-size: 14px;
+    .card-box--grow { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; }
+    .card-box h3 {
+      margin: 0 0 8px;
+      font-size: 15.5px;
       font-weight: 900;
       color: var(--lp-blue);
     }
-    .box ul, .box ol {
+    .card-box ol, .card-box ul {
       margin: 0;
-      padding-left: 18px;
-      font-size: 12.2px;
+      padding-left: 20px;
+      font-size: 13.3px;
       line-height: 1.62;
-      color: #2c4154;
+      color: #24384B;
     }
-    .box li + li { margin-top: 3px; }
-    .fee-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-    .fee-card {
-      background: #ffffff;
-      border: var(--lp-border);
-      border-left: 4px solid var(--lp-blue);
-      border-radius: var(--lp-r-md);
-      padding: 8px 10px;
-    }
-    .fee-card--alt { border-left-color: var(--lp-green); }
-    .fee-card strong { display: block; font-size: 13px; color: var(--lp-ink); margin-bottom: 3px; }
-    .fee-card p { margin: 0; font-size: 11.5px; line-height: 1.5; color: #475968; }
+    .card-box li + li { margin-top: 5px; }
 
     .tier-wrap {
-      border: var(--lp-border);
+      border: 1px solid rgba(15, 23, 42, 0.1);
       border-radius: var(--lp-r-md);
       overflow: hidden;
     }
     table.tier {
       width: 100%;
       border-collapse: collapse;
-      font-size: 12px;
+      font-size: 13px;
     }
     table.tier th, table.tier td {
       border: 1px solid rgba(15, 23, 42, 0.08);
-      padding: 6px 8px;
+      padding: 8px 6px;
       text-align: center;
+      font-weight: 700;
     }
     table.tier thead th {
       background: var(--lp-blue);
       color: #ffffff;
-      font-weight: 800;
+      font-weight: 900;
     }
-    table.tier tbody tr:nth-child(2) td { background: #fffbe0; }
-    table.tier tbody tr:nth-child(3) td { background: #e8f4fd; font-weight: 800; }
-    .note-sm {
-      margin: 6px 0 0;
-      font-size: 11px;
-      color: #52636d;
+    table.tier tbody tr:nth-child(2) td { background: #FFFBE0; }
+    table.tier tbody tr:nth-child(3) td { background: #E6F3FD; font-weight: 900; color: var(--lp-blue); }
+    .note-box {
+      margin-top: 8px;
+      background: #FFF7CC;
+      border-left: 4px solid var(--lp-yellow);
+      border-radius: var(--lp-r-sm);
+      padding: 7px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #544000;
       line-height: 1.45;
     }
 
-    .highlight-card {
-      background: #e9fae8;
-      border: 1px solid #b8ebb5;
-      border-left: 4px solid var(--lp-green);
-      border-radius: var(--lp-r-md);
-      padding: 10px 12px;
+    .friendly-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 9px;
     }
-    .highlight-card h3 {
+    .f-callout {
+      background: #E8FAE7;
+      border: 1px solid #B5EAB2;
+      border-left: 5px solid var(--lp-green);
+      border-radius: var(--lp-r-md);
+      padding: 10px 13px;
+    }
+    .f-callout--yellow {
+      background: #FFF8CC;
+      border-color: #EFE081;
+      border-left-color: var(--lp-yellow);
+    }
+    .f-callout h3 {
       margin: 0 0 4px;
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 900;
-      color: #135c10;
+      color: #11570E;
     }
-    .highlight-card p {
+    .f-callout--yellow h3 { color: #544000; }
+    .f-callout p {
       margin: 0;
-      font-size: 12px;
-      line-height: 1.55;
-      color: #1c4d19;
+      font-size: 12.6px;
+      line-height: 1.5;
+      color: #1E461C;
+      font-weight: 600;
     }
-    .parent-card {
-      background: #fff8cc;
-      border: 1px solid #f0dd75;
-      border-left: 4px solid var(--lp-yellow);
+    .f-callout--yellow p { color: #544000; }
+
+    .venue-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 7px;
+      flex: 1 1 auto;
+    }
+    .venue-list li {
+      display: grid;
+      grid-template-columns: 26px 1fr;
+      gap: 9px;
+      align-items: start;
+      background: #F7FAFD;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: var(--lp-r-sm);
+      padding: 7px 10px;
+      font-size: 13px;
+      line-height: 1.48;
+      color: #24384B;
+      font-weight: 600;
+    }
+    .v-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--lp-blue);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+    .venue-list li:nth-child(even) .v-num { background: var(--lp-navy); }
+
+    .qr-footer-card {
+      background: linear-gradient(135deg, var(--lp-navy) 0%, #123B6D 100%);
+      color: #ffffff;
       border-radius: var(--lp-r-md);
       padding: 10px 12px;
+      border-bottom: 4px solid var(--lp-yellow);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
     }
-    .parent-card h3 {
-      margin: 0 0 4px;
-      font-size: 14px;
-      font-weight: 900;
-      color: #5c4600;
+    .qr-sm-box {
+      background: #ffffff;
+      color: var(--lp-ink);
+      border-radius: var(--lp-r-sm);
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
-    .parent-card p {
-      margin: 0;
-      font-size: 12px;
-      line-height: 1.55;
-      color: #5c4600;
-    }
-    .leave-card {
-      background: #eef6fd;
-      border: 1px solid #c5dff6;
-      border-left: 4px solid var(--lp-blue);
-      border-radius: var(--lp-r-md);
-      padding: 10px 12px;
-      margin-top: auto;
-    }
-    .leave-card h3 { margin: 0 0 4px; font-size: 13.5px; font-weight: 900; color: var(--lp-blue); }
-    .leave-card p { margin: 0; font-size: 12px; line-height: 1.55; color: #2c4154; }
+    .qr-sm-box svg { flex: 0 0 auto; display: block; }
+    .qr-sm-box strong { display: block; font-size: 12px; font-weight: 900; color: var(--lp-blue); }
+    .qr-sm-box span { display: block; font-size: 10px; font-weight: 700; color: #364b5e; line-height: 1.3; }
 
     .ftr {
-      background: var(--lp-ink);
+      background: var(--lp-navy);
       color: #ffffff;
-      padding: 9px 26px;
+      padding: 8px 24px;
       border-top: 4px solid var(--lp-green);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 11.5px;
+      font-size: 12px;
       font-weight: 700;
+      flex: 0 0 auto;
     }
     .ftr strong { color: var(--lp-yellow); }
 
     @page { size: A3 landscape; margin: 0; }
-    @media print {
-      body { background: #ffffff; }
-      .sheet { width: 420mm; height: 297mm; }
-    }
+    @media print { body { background: #ffffff; } }
   </style>
 </head>
 <body>
@@ -282,8 +327,9 @@
           <img src="../../wordpress/lets-play/assets/images/brand-logo.svg" alt="Let’s Play 桌球聯盟" />
         </div>
         <div class="hdr-title">
-          <h1>會員制度・學員規章與場館須知</h1>
-          <p>全台最會玩的桌球聯盟 · 2026.01.01 現行版本 · 像回到家一樣親切的練球空間</p>
+          <div class="kicker">MEMBERSHIP &amp; VENUE ETIQUETTE · 2026.01.01 現行版本</div>
+          <h1>會員福利・學員規章與場館須知</h1>
+          <p>全台最會玩的桌球聯盟 · 像回到家一樣親切，共同維護安全舒適的練球空間</p>
         </div>
       </div>
       <div class="hdr-right">
@@ -295,113 +341,123 @@
           <span><img src="../../wordpress/lets-play/assets/images/brand-ko.svg" alt="" /></span>
           <span><img src="../../wordpress/lets-play/assets/images/brand-siou.svg" alt="" /></span>
         </div>
-        <div class="hdr-pill">2026 最新版公告</div>
+        <div class="hdr-pill">2026 館內公告</div>
       </div>
     </header>
 
     <main class="main">
+      <!-- Column 1: Membership Benefits & Tiers (ZERO Dollar Amounts) -->
       <section class="col">
-        <div>
-          <p class="kicker">MEMBERSHIP SYSTEM · 2026.01.01</p>
-          <h2>會員制度與階級優惠</h2>
+        <div class="col-photo">
+          <img src="../../cloudflare/public/wp-content/uploads/2026/12/venue-luzhou-kids.webp" alt="Let’s Play 學員大合照" />
+          <span>Let’s Play 2026 會員專屬福利與階級制度</span>
         </div>
-        <div class="fee-grid">
-          <div class="fee-card">
-            <strong>學員會員費用</strong>
-            <p>半年 $1,000<br />一年 $1,500</p>
-          </div>
-          <div class="fee-card fee-card--alt">
-            <strong>非學員會員費用</strong>
-            <p>月 $1,000｜季 $2,400<br />半年 $3,000（享免費打球與周邊服務）</p>
-          </div>
+        <div class="col-head">
+          <span>MEMBERSHIP BENEFITS · 2026.01.01</span>
+          <h2>會員五大福利與階級資格</h2>
         </div>
-        <div class="box">
+        <div class="card-box">
           <h3>五大會員專屬福利</h3>
           <ol>
-            <li><strong>課程階級優惠</strong>：依會員年資或累計堂數享專屬折扣。</li>
-            <li><strong>免費租桌與臨打</strong>：提前預約即可免費進場練球。</li>
-            <li><strong>智能發球機免費使用</strong>：自主加強多球穩定度。</li>
-            <li><strong>專屬活動與集點</strong>：好寶寶集點換購球具、學員盃、檢定考試、冬夏令營與續約優惠。</li>
-            <li><strong>貼心周邊服務</strong>：飲料吧、生日禮品及球具優惠等。</li>
+            <li><strong>課程階級專屬優惠</strong>：依會員累計年資或堂數享有對應階級禮遇。</li>
+            <li><strong>免費租桌與臨打</strong>：提前向行政預約，即可免費進場自主練球。</li>
+            <li><strong>智能發球機免費使用</strong>：自主加強多球穩定度與腳步節奏。</li>
+            <li><strong>豐富活動與集點回饋</strong>：好寶寶集點換購球具、學員盃、檢定考試、冬夏令營與續約禮遇。</li>
+            <li><strong>貼心周邊服務</strong>：館內飲料吧、生日禮品及球具選購優惠等。</li>
           </ol>
         </div>
-        <div class="box" style="margin-top:auto;">
-          <h3>會員階級表公告</h3>
+        <div class="card-box card-box--grow">
+          <h3>會員階級資格一覽</h3>
           <div class="tier-wrap">
             <table class="tier">
               <thead>
-                <tr><th>會員等級</th><th>累計年份</th><th>累計堂數</th><th>課程優惠</th></tr>
+                <tr><th>會員等級</th><th>累計年份</th><th>累計堂數</th><th>專屬禮遇</th></tr>
               </thead>
               <tbody>
-                <tr><td>白銀會員</td><td>1 年以上</td><td>40 堂</td><td>97 折</td></tr>
-                <tr><td>黃金會員</td><td>2 年以上</td><td>80 堂</td><td>95 折</td></tr>
-                <tr><td>鑽石會員</td><td>4 年以上</td><td>160 堂</td><td>9 折</td></tr>
+                <tr><td>白銀會員</td><td>1 年以上</td><td>40 堂</td><td>白銀階級優惠</td></tr>
+                <tr><td>黃金會員</td><td>2 年以上</td><td>80 堂</td><td>黃金階級優惠</td></tr>
+                <tr><td>鑽石會員</td><td>4 年以上</td><td>160 堂</td><td>鑽石階級優惠</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="note-sm">※ 不得與其他優惠重複使用；年份與堂數中斷超過兩個月不得累積；本公司保有最終解釋權。</p>
+          <div class="note-box">※ 會員方案、費用與階級優惠詳情，歡迎現場洽詢櫃檯或加入官方 LINE。不得與其他優惠併用；年份或堂數中斷逾兩個月不得累積。</div>
         </div>
       </section>
 
+      <!-- Column 2: Member Rules + Equipment + Parents -->
       <section class="col col--green">
-        <div>
-          <p class="kicker">MEMBER REGULATIONS · 2026.01.01</p>
-          <h2>會員規章與課程異動說明</h2>
+        <div class="col-photo">
+          <img src="../../cloudflare/public/wp-content/uploads/2026/12/brand-equipment.webp" alt="Let’s Play 專業球具裝備" />
+          <span>免費借用球拍・可自備帶來評估・現場亦有販售</span>
         </div>
-        <div class="box">
+        <div class="col-head">
+          <span>MEMBER REGULATIONS · 2026.01.01</span>
+          <h2>《會員規章》與貼心服務說明</h2>
+        </div>
+        <div class="card-box card-box--grow">
           <h3>《會員規章》七大條款</h3>
           <ol>
             <li>會員權益<strong>限本人使用、不得轉讓</strong>；如欲取消會員資格，恕不退換現金。</li>
-            <li>持有會員可依本期公告享有特定資格及優惠。每年 <strong>6/1、12/1</strong> 為新會期開放報名與續報期限；會員權益期間為每年 <strong>1/1–6/30</strong>、<strong>7/1–12/31</strong>，請留意有效期限。</li>
-            <li>非會員身分擅自享用會員福利者，將依照會員費用標準收取費用。</li>
+            <li>每年 <strong>6/1、12/1</strong> 為新會期開放報名與續報期限；會員權益期間為每年 <strong>1/1–6/30</strong> 及 <strong>7/1–12/31</strong>，請留意有效期限。</li>
+            <li>非會員身分擅自享用會員福利者，將依照會員規定標準收取費用。</li>
             <li>會員卡資料存於本館雲端，如需查詢資格請洽官方 LINE 或櫃檯人員。</li>
-            <li>請準確填寫會員資料，如有變更請及時與本館聯繫更新。</li>
-            <li>使用各項會員權益時，須遵守球館相關場館與預約規定。</li>
+            <li>請準確填寫會員資料，如有變更請及時聯繫本館更新。</li>
+            <li>使用各項會員權益時，須遵守球館相關場館與提前預約規定。</li>
             <li>會員權益請於有效期間內使用完畢，最終修改及解釋權歸本球館所有。</li>
           </ol>
         </div>
-        <div class="leave-card">
-          <h3>請假、補課、退費與預約提醒</h3>
-          <p>
-            • 一般課程如需異動，或會員租桌／臨打，請務必<strong>提早透過官方 LINE 告知行政人員</strong>，切勿未預約直接到場。<br />
-            • 課程一律先繳費才享有上課資格；寒暑假方案如未用完可採補課方式或與行政人員協調。<br />
-            • 常態課程之詳細請假、補課及退費規定，依各報名方案辦理，請洽各分店官方 LINE 或櫃檯確認。
-          </p>
+        <div class="friendly-grid">
+          <div class="f-callout">
+            <h3>球拍免費借用・專業評估與現場販售</h3>
+            <p>體驗與初學課程皆<strong>免費借用球拍</strong>！後續如需自備球拍，歡迎帶來請教練評估手感與配置，館內現場亦有販售各階段專業球具。</p>
+          </div>
+          <div class="f-callout f-callout--yellow">
+            <h3>家長可全程陪同・課程異動提前告知</h3>
+            <p>上課期間<strong>歡迎家長於場邊安心陪同觀課</strong>。一般課程請假、補課、異動及租桌臨打，請提早透過官方 LINE 告知行政人員（常態退費／補課細則請洽現場或 LINE 確認）。</p>
+          </div>
         </div>
       </section>
 
+      <!-- Column 3: Venue Etiquette 8 Rules + QR Contact Card -->
       <section class="col col--pink">
-        <div>
-          <p class="kicker">EQUIPMENT &amp; VENUE ETIQUETTE</p>
-          <h2>裝備、家長陪同與場館須知</h2>
+        <div class="col-head">
+          <span>VENUE ETIQUETTE · 8 RULES</span>
+          <h2>《乒乓球館場館須知》</h2>
         </div>
-        <div class="highlight-card">
-          <h3>球拍免費借用・評估與選購</h3>
-          <p>體驗與初學課程皆<strong>提供免費借用球拍</strong>！後續如需自備球拍，歡迎將既有球拍帶來請教練協助評估，館內現場亦有販售適合各年齡與程度的專業球拍與球具。</p>
-        </div>
-        <div class="parent-card">
-          <h3>歡迎家長全程陪同</h3>
-          <p>上課期間<strong>家長可於場邊安心陪同觀課</strong>，一起感受孩子的專注與進步。請學員自備毛巾、水壺與換洗衣物。</p>
-        </div>
-        <div class="box" style="margin-top:auto;">
-          <h3>《乒乓球館場館須知》八項規範</h3>
-          <ol>
-            <li>愛惜場地與器材：<strong>不得踩破球，不得坐、靠球桌</strong>，請勿惡意拍打或敲打球桌，損壞器材需照價賠償。</li>
-            <li>禁止壓靠圍布架、回收網與球桌球網，共同愛惜公物。</li>
-            <li>運動時請穿著<strong>乾淨的室內運動鞋</strong>，嚴禁穿拖鞋、高跟鞋進入場館。</li>
-            <li>場館內禁止奔跑、追逐、嬉戲與大聲喧嘩，確保打球安全。</li>
-            <li>保持球場整潔，<strong>場內不可飲食</strong>，球具使用完畢請歸還原位並隨手關燈。</li>
-            <li>非本場館教練，<strong>嚴禁私人教學</strong>。</li>
-            <li>未經教練許可，不得自行操作或使用發球機。</li>
-            <li>進入球場請穿著合適運動服裝，保護自身安全。</li>
-          </ol>
+        <ul class="venue-list">
+          <li><span class="v-num">1</span><span>愛惜場地與器材：<strong>不得踩破球，不得坐、靠球桌</strong>，請勿惡意拍打或敲打球桌，破壞場館器材需照價賠償。</span></li>
+          <li><span class="v-num">2</span><span>禁止壓靠圍布架、回收網及球桌球網，共同愛惜公物。</span></li>
+          <li><span class="v-num">3</span><span>運動時請穿著<strong>乾淨的室內運動鞋</strong>，嚴禁穿著拖鞋、高跟鞋進入場館。</span></li>
+          <li><span class="v-num">4</span><span>場館內禁止奔跑、追逐、嬉戲與大聲喧嘩，維護練球安全。</span></li>
+          <li><span class="v-num">5</span><span>保持球場整潔，<strong>場內不可飲食</strong>，球具使用完畢請歸還原位並隨手關燈。</span></li>
+          <li><span class="v-num">6</span><span>非本場館駐館教練，<strong>嚴禁於館內進行私人教學</strong>。</span></li>
+          <li><span class="v-num">7</span><span>未經教練許可，不得自行操作或使用發球機。</span></li>
+          <li><span class="v-num">8</span><span>進入球場請穿著合適運動服裝，自備毛巾、水壺與換洗衣物。</span></li>
+        </ul>
+        <div class="qr-footer-card">
+          <div class="qr-sm-box">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" width="68" height="68" shape-rendering="crispEdges" role="img" aria-label="LINE QR Code"><rect width="29" height="29" fill="#FFFFFF"/><g fill="#142B41"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="15" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="21" y="2" width="1" height="1"/><rect x="22" y="2" width="1" height="1"/><rect x="23" y="2" width="1" height="1"/><rect x="24" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="26" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="26" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="15" y="4" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="22" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="26" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="13" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/><rect x="16" y="5" width="1" height="1"/><rect x="18" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="22" y="5" width="1" height="1"/><rect x="23" y="5" width="1" height="1"/><rect x="24" y="5" width="1" height="1"/><rect x="26" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="13" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/><rect x="23" y="6" width="1" height="1"/><rect x="24" y="6" width="1" height="1"/><rect x="26" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="14" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="26" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="21" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="23" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="25" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="13" y="9" width="1" height="1"/><rect x="14" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="9" y="10" width="1" height="1"/><rect x="12" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="21" y="10" width="1" height="1"/><rect x="24" y="10" width="1" height="1"/><rect x="26" y="10" width="1" height="1"/><rect x="2" y="11" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="9" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="14" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="20" y="11" width="1" height="1"/><rect x="21" y="11" width="1" height="1"/><rect x="23" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="26" y="11" width="1" height="1"/><rect x="5" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="11" y="12" width="1" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="16" y="12" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="21" y="12" width="1" height="1"/><rect x="22" y="12" width="1" height="1"/><rect x="23" y="12" width="1" height="1"/><rect x="24" y="12" width="1" height="1"/><rect x="26" y="12" width="1" height="1"/><rect x="4" y="13" width="1" height="1"/><rect x="5" y="13" width="1" height="1"/><rect x="7" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="13" y="13" width="1" height="1"/><rect x="17" y="13" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="21" y="13" width="1" height="1"/><rect x="22" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="10" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="18" y="14" width="1" height="1"/><rect x="20" y="14" width="1" height="1"/><rect x="21" y="14" width="1" height="1"/><rect x="26" y="14" width="1" height="1"/><rect x="3" y="15" width="1" height="1"/><rect x="4" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="7" y="15" width="1" height="1"/><rect x="9" y="15" width="1" height="1"/><rect x="10" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="20" y="15" width="1" height="1"/><rect x="21" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="26" y="15" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="10" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="23" y="16" width="1" height="1"/><rect x="24" y="16" width="1" height="1"/><rect x="26" y="16" width="1" height="1"/><rect x="5" y="17" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="10" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="21" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="23" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="5" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="9" y="18" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="13" y="18" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="15" y="18" width="1" height="1"/><rect x="17" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="19" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="22" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="18" y="19" width="1" height="1"/><rect x="22" y="19" width="1" height="1"/><rect x="26" y="19" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="7" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="14" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="20" y="20" width="1" height="1"/><rect x="22" y="20" width="1" height="1"/><rect x="26" y="20" width="1" height="1"/><rect x="2" y="21" width="1" height="1"/><rect x="8" y="21" width="1" height="1"/><rect x="11" y="21" width="1" height="1"/><rect x="13" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="17" y="21" width="1" height="1"/><rect x="18" y="21" width="1" height="1"/><rect x="22" y="21" width="1" height="1"/><rect x="26" y="21" width="1" height="1"/><rect x="2" y="22" width="1" height="1"/><rect x="4" y="22" width="1" height="1"/><rect x="5" y="22" width="1" height="1"/><rect x="6" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="12" y="22" width="1" height="1"/><rect x="15" y="22" width="1" height="1"/><rect x="16" y="22" width="1" height="1"/><rect x="17" y="22" width="1" height="1"/><rect x="18" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="20" y="22" width="1" height="1"/><rect x="21" y="22" width="1" height="1"/><rect x="22" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="4" y="23" width="1" height="1"/><rect x="5" y="23" width="1" height="1"/><rect x="6" y="23" width="1" height="1"/><rect x="8" y="23" width="1" height="1"/><rect x="15" y="23" width="1" height="1"/><rect x="17" y="23" width="1" height="1"/><rect x="22" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="2" y="24" width="1" height="1"/><rect x="4" y="24" width="1" height="1"/><rect x="5" y="24" width="1" height="1"/><rect x="6" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="10" y="24" width="1" height="1"/><rect x="11" y="24" width="1" height="1"/><rect x="13" y="24" width="1" height="1"/><rect x="18" y="24" width="1" height="1"/><rect x="19" y="24" width="1" height="1"/><rect x="21" y="24" width="1" height="1"/><rect x="22" y="24" width="1" height="1"/><rect x="23" y="24" width="1" height="1"/><rect x="25" y="24" width="1" height="1"/><rect x="26" y="24" width="1" height="1"/><rect x="2" y="25" width="1" height="1"/><rect x="8" y="25" width="1" height="1"/><rect x="11" y="25" width="1" height="1"/><rect x="15" y="25" width="1" height="1"/><rect x="18" y="25" width="1" height="1"/><rect x="19" y="25" width="1" height="1"/><rect x="20" y="25" width="1" height="1"/><rect x="21" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="2" y="26" width="1" height="1"/><rect x="3" y="26" width="1" height="1"/><rect x="4" y="26" width="1" height="1"/><rect x="5" y="26" width="1" height="1"/><rect x="6" y="26" width="1" height="1"/><rect x="7" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="10" y="26" width="1" height="1"/><rect x="11" y="26" width="1" height="1"/><rect x="13" y="26" width="1" height="1"/><rect x="14" y="26" width="1" height="1"/><rect x="15" y="26" width="1" height="1"/><rect x="18" y="26" width="1" height="1"/><rect x="19" y="26" width="1" height="1"/><rect x="23" y="26" width="1" height="1"/><rect x="26" y="26" width="1" height="1"/></g></svg>
+            <div>
+              <strong>蘆洲店官方 LINE</strong>
+              <span>@869usyqy</span>
+              <span>長樂路106號3樓</span>
+            </div>
+          </div>
+          <div class="qr-sm-box">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" width="68" height="68" shape-rendering="crispEdges" role="img" aria-label="LINE QR Code"><rect width="29" height="29" fill="#FFFFFF"/><g fill="#142B41"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="15" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="21" y="2" width="1" height="1"/><rect x="22" y="2" width="1" height="1"/><rect x="23" y="2" width="1" height="1"/><rect x="24" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="26" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="26" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="13" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="22" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="26" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="11" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="13" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/><rect x="16" y="5" width="1" height="1"/><rect x="17" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="22" y="5" width="1" height="1"/><rect x="23" y="5" width="1" height="1"/><rect x="24" y="5" width="1" height="1"/><rect x="26" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/><rect x="23" y="6" width="1" height="1"/><rect x="24" y="6" width="1" height="1"/><rect x="26" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="15" y="7" width="1" height="1"/><rect x="16" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="26" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="21" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="23" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="25" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="13" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="9" y="10" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="19" y="10" width="1" height="1"/><rect x="20" y="10" width="1" height="1"/><rect x="21" y="10" width="1" height="1"/><rect x="22" y="10" width="1" height="1"/><rect x="23" y="10" width="1" height="1"/><rect x="26" y="10" width="1" height="1"/><rect x="3" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="12" y="11" width="1" height="1"/><rect x="15" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="18" y="11" width="1" height="1"/><rect x="22" y="11" width="1" height="1"/><rect x="23" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="5" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="9" y="12" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="13" y="12" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="23" y="12" width="1" height="1"/><rect x="24" y="12" width="1" height="1"/><rect x="2" y="13" width="1" height="1"/><rect x="3" y="13" width="1" height="1"/><rect x="4" y="13" width="1" height="1"/><rect x="5" y="13" width="1" height="1"/><rect x="7" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="21" y="13" width="1" height="1"/><rect x="22" y="13" width="1" height="1"/><rect x="24" y="13" width="1" height="1"/><rect x="25" y="13" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="17" y="14" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="20" y="14" width="1" height="1"/><rect x="21" y="14" width="1" height="1"/><rect x="23" y="14" width="1" height="1"/><rect x="24" y="14" width="1" height="1"/><rect x="25" y="14" width="1" height="1"/><rect x="26" y="14" width="1" height="1"/><rect x="2" y="15" width="1" height="1"/><rect x="4" y="15" width="1" height="1"/><rect x="5" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="7" y="15" width="1" height="1"/><rect x="9" y="15" width="1" height="1"/><rect x="10" y="15" width="1" height="1"/><rect x="12" y="15" width="1" height="1"/><rect x="14" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="22" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="7" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="9" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="14" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="21" y="16" width="1" height="1"/><rect x="22" y="16" width="1" height="1"/><rect x="23" y="16" width="1" height="1"/><rect x="24" y="16" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="7" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="13" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="21" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="24" y="17" width="1" height="1"/><rect x="25" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="9" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="19" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="22" y="18" width="1" height="1"/><rect x="23" y="18" width="1" height="1"/><rect x="24" y="18" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="18" y="19" width="1" height="1"/><rect x="22" y="19" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="7" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="20" y="20" width="1" height="1"/><rect x="22" y="20" width="1" height="1"/><rect x="2" y="21" width="1" height="1"/><rect x="8" y="21" width="1" height="1"/><rect x="11" y="21" width="1" height="1"/><rect x="12" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="18" y="21" width="1" height="1"/><rect x="22" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="24" y="21" width="1" height="1"/><rect x="25" y="21" width="1" height="1"/><rect x="26" y="21" width="1" height="1"/><rect x="2" y="22" width="1" height="1"/><rect x="4" y="22" width="1" height="1"/><rect x="5" y="22" width="1" height="1"/><rect x="6" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="10" y="22" width="1" height="1"/><rect x="11" y="22" width="1" height="1"/><rect x="13" y="22" width="1" height="1"/><rect x="15" y="22" width="1" height="1"/><rect x="16" y="22" width="1" height="1"/><rect x="18" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="20" y="22" width="1" height="1"/><rect x="21" y="22" width="1" height="1"/><rect x="22" y="22" width="1" height="1"/><rect x="23" y="22" width="1" height="1"/><rect x="24" y="22" width="1" height="1"/><rect x="25" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="4" y="23" width="1" height="1"/><rect x="5" y="23" width="1" height="1"/><rect x="6" y="23" width="1" height="1"/><rect x="8" y="23" width="1" height="1"/><rect x="14" y="23" width="1" height="1"/><rect x="16" y="23" width="1" height="1"/><rect x="17" y="23" width="1" height="1"/><rect x="20" y="23" width="1" height="1"/><rect x="21" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="26" y="23" width="1" height="1"/><rect x="2" y="24" width="1" height="1"/><rect x="4" y="24" width="1" height="1"/><rect x="5" y="24" width="1" height="1"/><rect x="6" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="11" y="24" width="1" height="1"/><rect x="13" y="24" width="1" height="1"/><rect x="14" y="24" width="1" height="1"/><rect x="15" y="24" width="1" height="1"/><rect x="16" y="24" width="1" height="1"/><rect x="18" y="24" width="1" height="1"/><rect x="19" y="24" width="1" height="1"/><rect x="20" y="24" width="1" height="1"/><rect x="23" y="24" width="1" height="1"/><rect x="25" y="24" width="1" height="1"/><rect x="2" y="25" width="1" height="1"/><rect x="8" y="25" width="1" height="1"/><rect x="11" y="25" width="1" height="1"/><rect x="13" y="25" width="1" height="1"/><rect x="15" y="25" width="1" height="1"/><rect x="17" y="25" width="1" height="1"/><rect x="20" y="25" width="1" height="1"/><rect x="21" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="23" y="25" width="1" height="1"/><rect x="24" y="25" width="1" height="1"/><rect x="25" y="25" width="1" height="1"/><rect x="2" y="26" width="1" height="1"/><rect x="3" y="26" width="1" height="1"/><rect x="4" y="26" width="1" height="1"/><rect x="5" y="26" width="1" height="1"/><rect x="6" y="26" width="1" height="1"/><rect x="7" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="10" y="26" width="1" height="1"/><rect x="12" y="26" width="1" height="1"/><rect x="14" y="26" width="1" height="1"/><rect x="15" y="26" width="1" height="1"/><rect x="17" y="26" width="1" height="1"/><rect x="24" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="26" y="26" width="1" height="1"/></g></svg>
+            <div>
+              <strong>林口店官方 LINE</strong>
+              <span>@932epyan</span>
+              <span>中山路248號B1</span>
+            </div>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="ftr">
       <div><strong>Let’s Play 桌球聯盟</strong> · playtt.tw · 運動 × 創新</div>
-      <div>蘆洲店：新北市蘆洲區長樂路106號3樓（LINE @869usyqy）｜ 林口桌球：新北市林口區中山路248號B1（LINE @932epyan）</div>
+      <div>蘆洲店：新北市蘆洲區長樂路106號3樓（02-8286-1011）｜ 林口桌球：新北市林口區中山路248號B1（特力屋 B1 免費停車）</div>
       <div><strong>感受發自內心的快樂，一起來玩吧！</strong></div>
     </footer>
   </div>
