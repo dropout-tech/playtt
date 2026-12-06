@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Let’s Play 會員制度、學員規章與場館須知海報（A3 橫式 CIS 版）</title>
+  <style>
+    :root {
+      --lp-blue: #0071CE;
+      --lp-green: #3AD531;
+      --lp-yellow: #FFDA00;
+      --lp-pink: #FF41B4;
+      --lp-ink: #142B41;
+      --lp-paper: #F5F6F6;
+      --lp-rule: #D7DDD9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #e4eaef;
+      color: var(--lp-ink);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .sheet {
+      width: 420mm;
+      height: 297mm;
+      margin: 0 auto;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .hdr {
+      background: var(--lp-blue);
+      color: #ffffff;
+      padding: 14px 26px;
+      border-bottom: 6px solid var(--lp-yellow);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .hdr-brand { display: flex; align-items: center; gap: 18px; }
+    .logo-box {
+      background: #ffffff;
+      padding: 7px 14px;
+      border-radius: 8px;
+      display: inline-flex;
+    }
+    .logo-box img { height: 42px; width: auto; display: block; }
+    .hdr-title h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      line-height: 1.15;
+    }
+    .hdr-title p {
+      margin: 4px 0 0;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--lp-yellow);
+      letter-spacing: 0.08em;
+    }
+    .hdr-right { display: flex; align-items: center; gap: 14px; }
+    .motifs {
+      display: grid;
+      grid-template-columns: repeat(6, 32px);
+      gap: 4px;
+      padding: 4px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 6px;
+    }
+    .motifs span {
+      width: 32px;
+      height: 46px;
+      border-radius: 3px;
+      overflow: hidden;
+      display: block;
+    }
+    .motifs img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hdr-pill {
+      background: var(--lp-yellow);
+      color: var(--lp-ink);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .main {
+      flex: 1 1 auto;
+      padding: 16px 22px;
+      background: var(--lp-paper);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .col {
+      background: #ffffff;
+      border: 1px solid var(--lp-rule);
+      border-top: 5px solid var(--lp-blue);
+      border-radius: 10px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .col--green { border-top-color: var(--lp-green); }
+    .col--pink { border-top-color: var(--lp-pink); }
+    .kicker {
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      color: var(--lp-blue);
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .kicker::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--lp-green);
+    }
+    .col h2 {
+      margin: 2px 0 0;
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--lp-ink);
+    }
+    .box {
+      border: 1px solid #e1e8ed;
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #fafcfd;
+    }
+    .box h3 {
+      margin: 0 0 6px;
+      font-size: 14px;
+      font-weight: 900;
+      color: var(--lp-blue);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .box ul, .box ol {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 12.2px;
+      line-height: 1.62;
+      color: #2c4154;
+    }
+    .box li + li { margin-top: 3px; }
+    .fee-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .fee-card {
+      background: #ffffff;
+      border: 1px solid #d7e2eb;
+      border-left: 4px solid var(--lp-blue);
+      border-radius: 6px;
+      padding: 8px 10px;
+    }
+    .fee-card--alt { border-left-color: var(--lp-green); }
+    .fee-card strong { display: block; font-size: 13px; color: var(--lp-ink); margin-bottom: 3px; }
+    .fee-card p { margin: 0; font-size: 11.5px; line-height: 1.5; color: #475968; }
+
+    table.tier {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    table.tier th, table.tier td {
+      border: 1px solid #d7e0e6;
+      padding: 6px 8px;
+      text-align: center;
+    }
+    table.tier thead th {
+      background: var(--lp-blue);
+      color: #ffffff;
+      font-weight: 800;
+    }
+    table.tier tbody tr:nth-child(2) td { background: #fffbe0; }
+    table.tier tbody tr:nth-child(3) td { background: #e8f4fd; font-weight: 800; }
+    .note-sm {
+      margin: 5px 0 0;
+      font-size: 11px;
+      color: #52636d;
+      line-height: 1.45;
+    }
+
+    .highlight-card {
+      background: #e9fae8;
+      border: 1px solid #b8ebb5;
+      border-left: 4px solid var(--lp-green);
+      border-radius: 7px;
+      padding: 10px 12px;
+    }
+    .highlight-card h3 {
+      margin: 0 0 4px;
+      font-size: 14px;
+      font-weight: 900;
+      color: #135c10;
+    }
+    .highlight-card p {
+      margin: 0;
+      font-size: 12px;
+      line-height: 1.55;
+      color: #1c4d19;
+    }
+    .parent-card {
+      background: #fff8cc;
+      border: 1px solid #f0dd75;
+      border-left: 4px solid var(--lp-yellow);
+      border-radius: 7px;
+      padding: 10px 12px;
+    }
+    .parent-card h3 {
+      margin: 0 0 4px;
+      font-size: 14px;
+      font-weight: 900;
+      color: #5c4600;
+    }
+    .parent-card p {
+      margin: 0;
+      font-size: 12px;
+      line-height: 1.55;
+      color: #5c4600;
+    }
+    .leave-card {
+      background: #eef6fd;
+      border: 1px solid #c5dff6;
+      border-left: 4px solid var(--lp-blue);
+      border-radius: 7px;
+      padding: 10px 12px;
+      margin-top: auto;
+    }
+    .leave-card h3 { margin: 0 0 4px; font-size: 13.5px; font-weight: 900; color: var(--lp-blue); }
+    .leave-card p { margin: 0; font-size: 12px; line-height: 1.55; color: #2c4154; }
+
+    .ftr {
+      background: var(--lp-ink);
+      color: #ffffff;
+      padding: 9px 26px;
+      border-top: 4px solid var(--lp-green);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .ftr strong { color: var(--lp-yellow); }
+
+    @page { size: A3 landscape; margin: 0; }
+    @media print {
+      body { background: #ffffff; }
+      .sheet { width: 420mm; height: 297mm; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header class="hdr">
+      <div class="hdr-brand">
+        <div class="logo-box">
+          <img src="../../wordpress/lets-play/assets/images/brand-logo.svg" alt="Let’s Play 桌球聯盟" />
+        </div>
+        <div class="hdr-title">
+          <h1>會員制度・學員規章與場館須知</h1>
+          <p>JOOOOO! WITH US. · 2026.01.01 現行版本 · 共同維護安全舒適的練球空間</p>
+        </div>
+      </div>
+      <div class="hdr-right">
+        <div class="motifs" aria-hidden="true">
+          <span><img src="../../wordpress/lets-play/assets/images/brand-dong.svg" alt="" /></span>
+          <span><img src="../../wordpress/lets-play/assets/images/brand-kii.svg" alt="" /></span>
+          <span><img src="../../wordpress/lets-play/assets/images/brand-pa.svg" alt="" /></span>
+          <span><img src="../../wordpress/lets-play/assets/images/brand-ka.svg" alt="" /></span>
+          <span><img src="../../wordpress/lets-play/assets/images/brand-ko.svg" alt="" /></span>
+          <span><img src="../../wordpress/lets-play/assets/images/brand-siou.svg" alt="" /></span>
+        </div>
+        <div class="hdr-pill">2026 最新版公告</div>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Column 1: Membership System & Tiers -->
+      <section class="col">
+        <div>
+          <p class="kicker">MEMBERSHIP SYSTEM · 2026.01.01</p>
+          <h2>會員制度與階級優惠</h2>
+        </div>
+        <div class="fee-grid">
+          <div class="fee-card">
+            <strong>學員會員費用</strong>
+            <p>半年 $1,000<br />一年 $1,500</p>
+          </div>
+          <div class="fee-card fee-card--alt">
+            <strong>非學員會員費用</strong>
+            <p>月 $1,000｜季 $2,400<br />半年 $3,000（享免費打球與周邊服務）</p>
+          </div>
+        </div>
+        <div class="box">
+          <h3>五大會員專屬福利</h3>
+          <ol>
+            <li><strong>課程階級優惠</strong>：依會員年資或累計堂數享專屬折扣。</li>
+            <li><strong>免費租桌與臨打</strong>：提前預約即可免費進場練球。</li>
+            <li><strong>智能發球機免費使用</strong>：自主加強多球穩定度。</li>
+            <li><strong>專屬活動與集點</strong>：好寶寶集點換購球具、學員盃、檢定考試、冬夏令營與續約優惠。</li>
+            <li><strong>貼心周邊服務</strong>：飲料吧、生日禮品及球具優惠等。</li>
+          </ol>
+        </div>
+        <div class="box" style="margin-top:auto;">
+          <h3>會員階級表公告</h3>
+          <table class="tier">
+            <thead>
+              <tr><th>會員等級</th><th>累計年份</th><th>累計堂數</th><th>課程優惠</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>白銀會員</td><td>1 年以上</td><td>40 堂</td><td>97 折</td></tr>
+              <tr><td>黃金會員</td><td>2 年以上</td><td>80 堂</td><td>95 折</td></tr>
+              <tr><td>鑽石會員</td><td>4 年以上</td><td>160 堂</td><td>9 折</td></tr>
+            </tbody>
+          </table>
+          <p class="note-sm">※ 不得與其他優惠重複使用；年份與堂數中斷超過兩個月不得累積；本公司保有最終解釋權。</p>
+        </div>
+      </section>
+
+      <!-- Column 2: Member Rules & Leave/Makeup -->
+      <section class="col col--green">
+        <div>
+          <p class="kicker">MEMBER REGULATIONS · 2026.01.01</p>
+          <h2>會員規章與課程異動說明</h2>
+        </div>
+        <div class="box">
+          <h3>《會員規章》七大條款</h3>
+          <ol>
+            <li>會員權益<strong>限本人使用、不得轉讓</strong>；如欲取消會員資格，恕不退換現金。</li>
+            <li>持有會員可依本期公告享有特定資格及優惠。每年 <strong>6/1、12/1</strong> 為新會期開放報名與續報期限；會員權益期間為每年 <strong>1/1–6/30</strong>、<strong>7/1–12/31</strong>，請留意有效期限。</li>
+            <li>非會員身分擅自享用會員福利者，將依照會員費用標準收取費用。</li>
+            <li>會員卡資料存於本館雲端，如需查詢資格請洽官方 LINE 或櫃檯人員。</li>
+            <li>請準確填寫會員資料，如有變更請及時與本館聯繫更新。</li>
+            <li>使用各項會員權益時，須遵守球館相關場館與預約規定。</li>
+            <li>會員權益請於有效期間內使用完畢，最終修改及解釋權歸本球館所有。</li>
+          </ol>
+        </div>
+        <div class="leave-card">
+          <h3>請假、補課、退費與預約提醒</h3>
+          <p>
+            • 一般課程如需異動，或會員租桌／臨打，請務必<strong>提早透過官方 LINE 告知行政人員</strong>，切勿未預約直接到場。<br />
+            • 課程一律先繳費才享有上課資格；寒暑假方案如未用完可採補課方式或與行政人員協調。<br />
+            • 常態課程之詳細請假、補課及退費規定，依各報名方案辦理，請洽各分店官方 LINE 或櫃檯確認。
+          </p>
+        </div>
+      </section>
+
+      <!-- Column 3: Equipment, Parents & Venue Rules -->
+      <section class="col col--pink">
+        <div>
+          <p class="kicker">EQUIPMENT &amp; VENUE ETIQUETTE</p>
+          <h2>裝備、家長陪同與場館須知</h2>
+        </div>
+        <div class="highlight-card">
+          <h3>球拍免費借用・評估與選購</h3>
+          <p>體驗與初學課程皆<strong>提供免費借用球拍</strong>！後續如需自備球拍，歡迎將既有球拍帶來請教練協助評估，館內現場亦有販售適合各年齡與程度的專業球拍與球具。</p>
+        </div>
+        <div class="parent-card">
+          <h3>歡迎家長全程陪同</h3>
+          <p>上課期間<strong>家長可於場邊安心陪同觀課</strong>，一起感受孩子的專注與進步。請學員自備毛巾、水壺與換洗衣物。</p>
+        </div>
+        <div class="box" style="margin-top:auto;">
+          <h3>《乒乓球館場館須知》八項規範</h3>
+          <ol>
+            <li>愛惜場地與器材：<strong>不得踩破球，不得坐、靠球桌</strong>，請勿惡意拍打或敲打球桌，損壞器材需照價賠償。</li>
+            <li>禁止壓靠圍布架、回收網與球桌球網，共同愛惜公物。</li>
+            <li>運動時請穿著<strong>乾淨的室內運動鞋</strong>，嚴禁穿拖鞋、高跟鞋進入場館。</li>
+            <li>場館內禁止奔跑、追逐、嬉戲與大聲喧嘩，確保打球安全。</li>
+            <li>保持球場整潔，<strong>場內不可飲食</strong>，球具使用完畢請歸還原位並隨手關燈。</li>
+            <li>非本場館教練，<strong>嚴禁私人教學</strong>。</li>
+            <li>未經教練許可，不得自行操作或使用發球機。</li>
+            <li>進入球場請穿著合適運動服裝，保護自身安全。</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ftr">
+      <div><strong>Let’s Play 桌球聯盟</strong> · playtt.tw</div>
+      <div>蘆洲店：新北市蘆洲區長樂路106號3樓（LINE @869usyqy）｜ 林口桌球：新北市林口區中山路248號B1（LINE @932epyan）</div>
+      <div><strong>Jo起來，玩一下！祝您練球愉快！</strong></div>
+    </footer>
+  </div>
+</body>
+</html>

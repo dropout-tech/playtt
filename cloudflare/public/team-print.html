@@ -4,17 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex" />
-  <title>Let’s Play 專業教練團隊｜教室海報列印版</title>
+  <title>Let’s Play 專業教練團隊｜CIS 教室海報列印版</title>
   <style>
     :root {
-      --lp-blue: #005cb9;
-      --lp-blue-dark: #073874;
-      --lp-yellow: #ffd900;
-      --lp-green: #38d430;
-      --lp-pink: #ff32ad;
-      --lp-ink: #142b41;
-      --lp-paper: #f3f6f8;
-      --lp-rule: #d5dde3;
+      --lp-blue: #0071CE;
+      --lp-blue-deep: #004E92;
+      --lp-green: #3AD531;
+      --lp-yellow: #FFDA00;
+      --lp-pink: #FF41B4;
+      --lp-ink: #142B41;
+      --lp-paper: #F5F6F6;
+      --lp-rule: #D7DDD9;
     }
     * { box-sizing: border-box; }
     body {
@@ -25,12 +25,11 @@
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
-    /* Screen-only control bar */
     .toolbar {
       position: sticky;
       top: 0;
       z-index: 20;
-      background: #142b41;
+      background: #142B41;
       color: #ffffff;
       padding: 12px 24px;
       display: flex;
@@ -58,7 +57,7 @@
     .toolbar a:hover { background: rgba(255, 255, 255, 0.22); }
     .toolbar-tip {
       font-size: 12.5px;
-      color: rgba(255, 255, 255, 0.8);
+      color: rgba(255, 255, 255, 0.84);
     }
     .tb-btn {
       appearance: none;
@@ -81,17 +80,16 @@
       border-color: var(--lp-yellow);
       color: var(--lp-ink);
     }
-    .tb-btn--print:hover { background: #ffe44d; }
 
-    /* Classroom Wall Poster (Single-sheet A3 / A4 Landscape 5x3) */
+    /* === Wall Poster Mode (A3 Landscape 5x3) === */
     .poster-wrap {
-      padding: 20px;
+      padding: 18px;
       display: flex;
       justify-content: center;
     }
     .poster-sheet {
       width: 100%;
-      max-width: 1480px;
+      max-width: 1520px;
       background: #ffffff;
       border-radius: 12px;
       overflow: hidden;
@@ -100,9 +98,9 @@
       flex-direction: column;
     }
     .poster-header {
-      background: linear-gradient(105deg, var(--lp-blue) 0%, var(--lp-blue-dark) 100%);
+      background: var(--lp-blue);
       color: #ffffff;
-      padding: 18px 28px;
+      padding: 16px 26px;
       border-bottom: 6px solid var(--lp-yellow);
       display: flex;
       align-items: center;
@@ -122,13 +120,13 @@
       align-items: center;
     }
     .poster-logo-box img {
-      width: 148px;
-      height: auto;
+      height: 44px;
+      width: auto;
       display: block;
     }
     .poster-heading h1 {
       margin: 0;
-      font-size: 26px;
+      font-size: 27px;
       font-weight: 900;
       letter-spacing: 0.04em;
       line-height: 1.15;
@@ -137,54 +135,70 @@
       margin: 4px 0 0;
       font-size: 13px;
       color: var(--lp-yellow);
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 0.08em;
     }
-    .poster-motifs {
+    .poster-right {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 14px;
     }
-    .poster-dot {
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      display: inline-block;
+    .poster-motifs-strip {
+      display: grid;
+      grid-template-columns: repeat(6, 36px);
+      gap: 4px;
+      padding: 4px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 6px;
+    }
+    .poster-motif-tile {
+      width: 36px;
+      height: 50px;
+      border-radius: 4px;
+      overflow: hidden;
+      display: block;
+    }
+    .poster-motif-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
     .poster-badge {
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      padding: 7px 14px;
+      background: var(--lp-yellow);
+      color: var(--lp-ink);
+      padding: 8px 14px;
       border-radius: 999px;
       font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 0.05em;
+      font-weight: 900;
+      letter-spacing: 0.04em;
       white-space: nowrap;
     }
     .poster-grid {
-      padding: 16px 20px;
+      padding: 14px 18px;
       background: var(--lp-paper);
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 12px;
+      gap: 11px;
       flex: 1 1 auto;
     }
     .poster-card {
       background: #ffffff;
       border: 1px solid var(--lp-rule);
-      border-top: 3px solid var(--lp-blue);
+      border-top: 4px solid var(--lp-blue);
       border-radius: 8px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       break-inside: avoid;
     }
-    .poster-card:nth-child(3n+2) { border-top-color: var(--lp-green); }
-    .poster-card:nth-child(3n) { border-top-color: var(--lp-yellow); }
+    .poster-card:nth-child(4n+2) { border-top-color: var(--lp-green); }
+    .poster-card:nth-child(4n+3) { border-top-color: var(--lp-yellow); }
+    .poster-card:nth-child(4n) { border-top-color: var(--lp-pink); }
     .poster-photo {
       position: relative;
       background: #e4eaef;
-      aspect-ratio: 4 / 3.9;
+      aspect-ratio: 4 / 3.7;
       overflow: hidden;
     }
     .poster-photo img {
@@ -197,7 +211,7 @@
       position: absolute;
       left: 7px;
       top: 7px;
-      background: rgba(20, 43, 65, 0.84);
+      background: rgba(20, 43, 65, 0.86);
       color: #ffffff;
       font-size: 10px;
       font-weight: 800;
@@ -217,10 +231,10 @@
       border-radius: 999px;
     }
     .poster-body {
-      padding: 9px 10px 10px;
+      padding: 8px 10px 9px;
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 4px;
       flex: 1 1 auto;
     }
     .poster-title {
@@ -231,7 +245,7 @@
     }
     .poster-title h2 {
       margin: 0;
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 900;
       color: var(--lp-ink);
       line-height: 1.2;
@@ -247,28 +261,29 @@
       gap: 4px;
     }
     .poster-chips span {
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 700;
-      background: #edf5fc;
-      color: #004c99;
+      background: #e8f3fc;
+      color: #0058a3;
       padding: 2px 6px;
       border-radius: 3px;
       line-height: 1.3;
     }
     .poster-chips span:nth-child(2) {
-      background: #fff7d1;
+      background: #fff8cc;
       color: #6b5200;
     }
     .poster-desc {
       margin: 0;
-      font-size: 11px;
-      line-height: 1.45;
+      font-size: 10.5px;
+      line-height: 1.42;
       color: #4a5d6c;
     }
     .poster-footer {
       background: var(--lp-ink);
       color: #ffffff;
-      padding: 11px 28px;
+      padding: 10px 26px;
+      border-top: 4px solid var(--lp-green);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -279,7 +294,7 @@
     }
     .poster-footer strong { color: var(--lp-yellow); }
 
-    /* Individual Cards Mode (A4 per coach) */
+    /* === Individual A4 Cards Mode === */
     .cards-wrap {
       display: none;
       max-width: 960px;
@@ -292,15 +307,17 @@
     body.mode-cards .cards-wrap { display: flex; }
     .sheet-card {
       display: grid;
-      grid-template-columns: 38% 1fr;
+      grid-template-columns: 40% 1fr;
       background: #ffffff;
       border-radius: 12px;
       overflow: hidden;
       border-top: 8px solid var(--lp-yellow);
+      border-bottom: 6px solid var(--lp-green);
       box-shadow: 0 10px 28px rgba(20, 43, 65, 0.12);
       break-inside: avoid;
     }
     .sheet-photo {
+      position: relative;
       background: var(--lp-blue);
       display: flex;
       align-items: stretch;
@@ -312,24 +329,53 @@
       object-fit: cover;
       display: block;
     }
+    .sheet-photo-badge {
+      position: absolute;
+      left: 16px;
+      top: 16px;
+      background: var(--lp-yellow);
+      color: var(--lp-ink);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
     .sheet-body {
-      background: var(--lp-blue-dark);
+      background: var(--lp-blue);
       color: #ffffff;
       padding: 32px 36px;
       display: flex;
       flex-direction: column;
-      justify-content: center;
+      justify-content: space-between;
+    }
+    .sheet-brand-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sheet-logo-pill {
+      background: #ffffff;
+      padding: 6px 12px;
+      border-radius: 6px;
+      display: inline-flex;
+    }
+    .sheet-logo-pill img {
+      height: 28px;
+      width: auto;
+      display: block;
     }
     .sheet-kicker {
       color: var(--lp-green);
       font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      margin-bottom: 8px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
     }
     .sheet-body h2 {
       margin: 0 0 18px;
-      font-size: 34px;
+      font-size: 36px;
       font-weight: 900;
       line-height: 1.2;
     }
@@ -341,19 +387,29 @@
     .sheet-secs {
       display: grid;
       gap: 12px;
+      flex: 1 1 auto;
     }
     .sheet-sec h3 {
       margin: 0 0 3px;
       font-size: 13px;
-      font-weight: 800;
+      font-weight: 900;
       color: var(--lp-yellow);
       letter-spacing: 0.06em;
     }
     .sheet-sec p {
       margin: 0;
-      font-size: 14px;
+      font-size: 14.5px;
       line-height: 1.6;
-      color: rgba(255, 255, 255, 0.92);
+      color: #ffffff;
+    }
+    .sheet-foot {
+      margin-top: 20px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 12px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.85);
+      letter-spacing: 0.06em;
     }
 
     @media screen and (max-width: 1120px) {
@@ -367,7 +423,11 @@
 
     @page {
       size: A3 landscape;
-      margin: 6mm;
+      margin: 5mm;
+    }
+    @page cardpage {
+      size: A4 landscape;
+      margin: 0;
     }
     @media print {
       body { background: #ffffff; }
@@ -377,19 +437,22 @@
         max-width: none;
         border-radius: 0;
         box-shadow: none;
-        height: 100vh;
+        height: 287mm;
       }
       .poster-header { padding: 10px 18px; border-bottom-width: 4px; }
       .poster-logo-box { padding: 5px 10px; }
-      .poster-logo-box img { width: 116px; }
-      .poster-heading h1 { font-size: 20px; }
+      .poster-logo-box img { height: 34px; }
+      .poster-heading h1 { font-size: 21px; }
       .poster-heading p { font-size: 11px; }
+      .poster-motifs-strip { grid-template-columns: repeat(6, 26px); gap: 3px; }
+      .poster-motif-tile { width: 26px; height: 36px; }
+      .poster-badge { font-size: 11px; padding: 6px 11px; }
       .poster-grid {
         padding: 10px 14px;
         gap: 8px;
         grid-template-columns: repeat(5, minmax(0, 1fr));
       }
-      .poster-photo { aspect-ratio: 4 / 3.4; }
+      .poster-photo { aspect-ratio: 4 / 3.25; }
       .poster-body { padding: 6px 8px 7px; gap: 3px; }
       .poster-title h2 { font-size: 13.5px; }
       .poster-title small { font-size: 10.5px; }
@@ -404,10 +467,15 @@
         gap: 0;
       }
       body.mode-cards .sheet-card {
+        page: cardpage;
         border-radius: 0;
         box-shadow: none;
-        height: 100vh;
+        height: 210mm;
+        width: 297mm;
         break-after: page;
+      }
+      body.mode-cards .sheet-card:last-child {
+        break-after: auto;
       }
     }
   </style>
@@ -416,8 +484,8 @@
   <div class="toolbar no-print">
     <div class="toolbar-left">
       <a href="/coaches/">← 返回教練團隊</a>
-      <button type="button" id="btn-poster" class="tb-btn is-active">全體教練牆海報（5×3 單張）</button>
-      <button type="button" id="btn-cards" class="tb-btn">個人簡介卡（逐頁列印）</button>
+      <button type="button" id="btn-poster" class="tb-btn is-active">全體教練牆海報（A3 單張 5×3）</button>
+      <button type="button" id="btn-cards" class="tb-btn">個人簡介卡（A4 逐頁 15 張）</button>
     </div>
     <div class="toolbar-right">
       <span class="toolbar-tip">列印建議：橫向（Landscape）＋ 開啟「背景圖形」，適用 A3 / A4</span>
@@ -430,17 +498,17 @@
       <header class="poster-header">
         <div class="poster-brand">
           <div class="poster-logo-box">
-            <img width="453" height="74" src="/wp-content/themes/lets-play/assets/images/logo.webp" alt="Let’s Play 桌球聯盟" />
+            <img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play 桌球聯盟" />
           </div>
           <div class="poster-heading">
             <h1>Let’s Play 專業教練團隊</h1>
-            <p>COACHING TEAM · Jo起來，玩一下！從喜歡開始，一起玩桌球</p>
+            <p>JOOOOO! WITH US. · Jo起來，玩一下！從喜歡開始，一起玩桌球</p>
           </div>
         </div>
-        <div class="poster-motifs">
-          <span class="poster-dot" style="background:var(--lp-yellow)"></span>
-          <span class="poster-dot" style="background:var(--lp-green)"></span>
-          <span class="poster-dot" style="background:var(--lp-pink)"></span>
+        <div class="poster-right">
+          <div class="poster-motifs-strip" aria-hidden="true">
+            <span class="poster-motif-tile"><img src="/wp-content/themes/lets-play/assets/images/brand-dong.svg" alt="" /></span><span class="poster-motif-tile"><img src="/wp-content/themes/lets-play/assets/images/brand-kii.svg" alt="" /></span><span class="poster-motif-tile"><img src="/wp-content/themes/lets-play/assets/images/brand-pa.svg" alt="" /></span><span class="poster-motif-tile"><img src="/wp-content/themes/lets-play/assets/images/brand-ka.svg" alt="" /></span><span class="poster-motif-tile"><img src="/wp-content/themes/lets-play/assets/images/brand-ko.svg" alt="" /></span><span class="poster-motif-tile"><img src="/wp-content/themes/lets-play/assets/images/brand-siou.svg" alt="" /></span>
+          </div>
           <span class="poster-badge">15 位專業教練 · 全齡教學</span>
         </div>
       </header>
@@ -675,8 +743,8 @@
 
       <footer class="poster-footer">
         <div><strong>Let’s Play 桌球聯盟</strong> · playtt.tw</div>
-        <div>蘆洲店：新北市蘆洲區長樂路106號3樓 ｜ 林口桌球：新北市林口區中山路248號</div>
-        <div><strong>歡迎加入官方 LINE 預約免費體驗！</strong></div>
+        <div>蘆洲店：新北市蘆洲區長樂路106號3樓（LINE @869usyqy）｜ 林口桌球：新北市林口區中山路248號B1（LINE @932epyan）</div>
+        <div><strong>直接加入官方 LINE 預約免費體驗！</strong></div>
       </footer>
     </main>
   </div>
@@ -685,151 +753,226 @@
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="734" height="1100" src="/wp-content/uploads/2026/11/coach-20261126-01.webp" alt="郭則寬教練" style="object-position:50% 18%" />
+        <div class="sheet-photo-badge">COACH 01</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 01</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 01</div>
+        </div>
         <h2>郭則寬 <span>阿寬</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>透過引導式教學，陪伴不同年齡的學員認識桌球，輕鬆建立基本動作與打球信心。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>12年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>麗山國中體育班 · 松山家商體育班 · 宜蘭大學休閒產業與健康促進學系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>Let’s Play 執行長 · 華江高中運動中心 · 台北市民權國小</p></div><div class="sheet-sec"><h3>證照</h3><p>B級桌球教練證照 · C級桌球教練證照 · C級桌球裁判證照 · 中華民國體適能協會C級健身指導員</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>全國自由盃錦標賽高中團體第五名 · 中港澳臺兩岸四地交流賽單打第三名 · 全國大專院校公開組團體第八名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="776" height="1100" src="/wp-content/uploads/2026/11/coach-20261126-02.webp" alt="楊秉翰教練" style="object-position:50% 18%" />
+        <div class="sheet-photo-badge">COACH 02</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 02</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 02</div>
+        </div>
         <h2>楊秉翰 <span>羊羊</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>用遊戲培養學習興趣，依照學員需求調整內容，讓技術練習也能充滿樂趣。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>3年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新莊國中體育班 · 長榮中學體育班 · 國立體育大學球類系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>台南小霸王乒乓世界 · 台南崇學國小 · 台北雨農國小 · 新北路亞實驗小學社團 · Let’s Play 善導寺店</p></div><div class="sheet-sec"><h3>證照</h3><p>中華桌協C級教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>自由盃高中團體第五名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="800" height="600" src="/wp-content/uploads/2026/11/coach-20261126-03.webp" alt="賴佩圻教練" style="object-position:54% 42%" />
+        <div class="sheet-photo-badge">COACH 03</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 03</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 03</div>
+        </div>
         <h2>賴佩圻 <span>Peggy</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>依學員需求調整教學方式，耐心建立基本功，也能進一步要求技術品質，讓學員保持對桌球的熱情。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新北市新興國小桌球隊 · 淡江國高中 · 淡江大學桌球隊</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>Let’s Play 蘆洲店 · 新興國小桌球校隊 · 學齡前、學齡孩童、成人與退休人員個別／團體教學 · 淡江國中112學年舞蹈社團老師</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>110年全國中等學校運動會團體第三名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="800" height="534" src="/wp-content/uploads/2026/11/coach-20261126-04.webp" alt="王韻涵教練" style="object-position:50% 25%" />
+        <div class="sheet-photo-badge">COACH 04</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 04</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 04</div>
+        </div>
         <h2>王韻涵 <span>Amber</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>用簡單易懂的方式帶領學員學習基本技巧與桌球知識，培養對運動的熱情，開心享受練習。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新北市新興國小桌球隊 · 苗栗縣維真國中體育班 · 大同高中體育班 · 國立體育大學球類系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>Let’s Play 蘆洲店 · 雲林大埤國小桌球隊 · 桃園大業國小桌球隊 · 新北厚德國小桌球隊</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>110年全國中等學校運動會團體冠軍 · 111年全國中等學校運動會團體亞軍 · 112年全國中等學校運動會女雙亞軍</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="800" height="1067" src="/wp-content/uploads/2026/11/coach-20261126-07.webp" alt="蔡鎮宇教練" style="object-position:50% 28%" />
+        <div class="sheet-photo-badge">COACH 05</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 05</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 05</div>
+        </div>
         <h2>蔡鎮宇 <span>小蔡</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>從基礎技巧到戰術、心理素質與實戰演練，透過量身安排及即時回饋提升桌球實力。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>10年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>蘆洲國小 · 桃園國中 · 壽山高中 · 虎尾科技大學</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>大埤國小 · 文昌國小 · 大埤國中</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>15歲青少年國手 · 全中運團體第三名 · 全大運團體第五名 · 帶隊成績：虎科盃國小組團體第五名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="734" height="1100" src="/wp-content/uploads/2026/11/coach-20261126-08.webp" alt="林培中教練" style="object-position:50% 18%" />
+        <div class="sheet-photo-badge">COACH 06</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 06</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 06</div>
+        </div>
         <h2>林培中 <span>派派</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>教學生動活潑、親和力十足，依照學員程度安排合適的課程，在練習中逐步進步。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>10年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>台北市麗山國中 · 臺北市立松山高商 · 國立宜蘭大學休閒系學士</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>雨農國小桌球校隊培訓員 · 華江高中校隊培訓員</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練證照</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>全國自由盃社男甲組團體第二名 · 宜蘭縣桌球錦標賽團體冠軍 · 全國大專院校運動會甲組團體第八名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="734" height="1100" src="/wp-content/uploads/2026/11/coach-20261126-09.webp" alt="温達威教練" style="object-position:50% 18%" />
+        <div class="sheet-photo-badge">COACH 07</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 07</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 07</div>
+        </div>
         <h2>温達威 <span>威廉</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>耐心帶領基本動作練習，以明確目標累積成就感，引發學員主動學習的動機。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>4年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>元生國小體育班 · 內壢國中體育班 · 臺灣師範大學體育系</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>桃園市市長盃團體亞軍 · 積分賽2200分以下組曾獲冠軍、亞軍及季軍</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="800" height="1000" src="/wp-content/uploads/2026/11/coach-20261126-11.webp" alt="周長德教練" style="object-position:50% 18%" />
+        <div class="sheet-photo-badge">COACH 08</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 08</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 08</div>
+        </div>
         <h2>周長德 <span>小周</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>尊重每位學員，重視技術與創新，透過示範培養桌球能力與運動精神。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>8年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>台北市天母國中 · 國立台北商業大學五專 · 國立台北商業大學二技</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練證照</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>大專盃團體第五名 · 全國中等學校運動會團體第五名 · 全國自由盃國小組單打第五名 · 全國自由盃國小組雙打第五名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="800" height="800" src="/wp-content/uploads/2026/11/coach-20261126-13.webp" alt="周益民教練" style="object-position:50% 18%" />
+        <div class="sheet-photo-badge">COACH 09</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 09</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 09</div>
+        </div>
         <h2>周益民 <span>益民</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>引導學員快速掌握桌球基礎，並將體態調整的觀念融入練習。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>11年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新北市修德國小桌球隊 · 新北市新莊國中桌球隊 · 新北市泰山高中桌球隊 · 臺北市立體育學院桌球選手專長</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>修德國小男子桌球隊 · 永和國小桌球隊教練 · 板橋國小女子桌球隊教練 · 新莊國中女子桌球隊教練 · 泰山高中女子桌球隊教練 · 蘆洲國民聯盟球館店長 · 善導寺乒乓世界教練 · 新莊卓越乒乓球館教練</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練證照 · B級桌球教練證照</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>全國自由盃高中組第三名 · 全中運高中組團體第五名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="665" height="1100" src="/wp-content/uploads/2026/11/coach-20261126-16.webp" alt="許力仁教練" style="object-position:50% 18%" />
+        <div class="sheet-photo-badge">COACH 10</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 10</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 10</div>
+        </div>
         <h2>許力仁 <span>小許</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>以耐心陪伴幫助學員建立自信與成就感，在輕鬆愉快的氣氛中培養對桌球的熱情。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>8年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新莊國中體育班 · 泰山高中體育班 · 臺北市立大學球類系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>新北市正義國小 · 台北市新和國小 · 台北市幸安國小 · 板橋永信乒乓</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>106年全中運國中組第八名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="583" height="786" src="/wp-content/uploads/2026/11/coach-20261126-18.webp" alt="周秉澄教練" style="object-position:50% 18%" />
+        <div class="sheet-photo-badge">COACH 11</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 11</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 11</div>
+        </div>
         <h2>周秉澄 <span>Bingo</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>以情境式引導幫助學員理解球路，並帶領進階學員練習技術與戰術的運用。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>3年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>台北市雨農國小桌球隊 · 台北市誠正國中體育班 · 台北市松山家商體育班 · 台北市立大學體育學系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>台北市吉林國小 · 台北市誠正國中 · 台北市南門國中 · 台北市華江高中</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>109年15歲青少年國手第一名 · 110年全中運團體第一名 · 110年全中運個人雙打第一名 · 111年斯洛維尼亞公開賽U19第二名 · 111年約旦公開賽U19第三名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="800" height="555" src="/wp-content/uploads/2026/11/coach-20261126-19.webp" alt="柳俊佑教練" style="object-position:50% 24%" />
+        <div class="sheet-photo-badge">COACH 12</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 12</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 12</div>
+        </div>
         <h2>柳俊佑 <span>小佑</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>依照學員程度調整教學內容，透過耐心引導，建立學習自信與成就感。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>台北市民權國小 · 台北市麗山國中體育班</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>萬華社區大學 · 全民桌訓教練 · 羅東陳教師乒乓</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="800" height="878" src="/wp-content/uploads/2026/11/coach-20261126-20.webp" alt="陳予晴教練" style="object-position:50% 18%" />
+        <div class="sheet-photo-badge">COACH 13</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 13</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 13</div>
+        </div>
         <h2>陳予晴 <span>Jessie</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>以耐心陪伴營造快樂、輕鬆的學習氣氛，讓學員享受每一次練習。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>大同高中國中部體育班 · 大同高中體育班 · 國立體育大學體育系</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>新竹巨城乒乓 · 桃園大業國小 · 長庚科技大學系隊 · Live互動美語育群文理語文補習班社團</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>全中運國中團體第五名 · 全中運高中個人女雙第五名 · 全中運高中團體第五名 · 自由盃高中團體第五名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="800" height="534" src="/wp-content/uploads/2026/11/coach-20261126-21.webp" alt="邱昱衽教練" style="object-position:50% 24%" />
+        <div class="sheet-photo-badge">COACH 14</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 14</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 14</div>
+        </div>
         <h2>邱昱衽 <span>阿邱</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>從正確姿勢與基本動作開始，依照學習狀況調整教學方式，讓每次練習更有效率。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>新北市三和國中 · 新北市泰山高中體育班</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>新北市民安國小</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>新北市中等學校運動會團體第二名 · 新北市中等學校運動會個人雙打第五名</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
     <article class="sheet-card">
       <div class="sheet-photo">
         <img width="800" height="534" src="/wp-content/uploads/2026/11/coach-20261126-23.webp" alt="陳品勳教練" style="object-position:50% 24%" />
+        <div class="sheet-photo-badge">COACH 15</div>
       </div>
       <div class="sheet-body">
-        <div class="sheet-kicker">LET’S PLAY 桌球聯盟 · COACH 15</div>
+        <div class="sheet-brand-top">
+          <div class="sheet-logo-pill"><img src="/wp-content/themes/lets-play/assets/images/brand-logo.svg" alt="Let’s Play" /></div>
+          <div class="sheet-kicker">JOOOOO! WITH US. · COACH 15</div>
+        </div>
         <h2>陳品勳 <span>小勳</span></h2>
         <div class="sheet-secs"><div class="sheet-sec"><h3>教學特色</h3><p>依照程度調整課程進度，結合遊戲與體能訓練，讓學員在多元練習中進步。</p></div><div class="sheet-sec"><h3>教學年資</h3><p>2年</p></div><div class="sheet-sec"><h3>學習歷程</h3><p>大業國小桌球隊 · 桃園壽山高中體育班 · 明志科大桌球隊</p></div><div class="sheet-sec"><h3>教學與服務經歷</h3><p>壽山高中桌球隊 · 大有國中桌球社</p></div><div class="sheet-sec"><h3>證照</h3><p>C級桌球教練證照</p></div><div class="sheet-sec"><h3>比賽成績</h3><p>北區北港媽祖盃U18男單優勝 · 112年桃園市市長盃高中組亞軍 · 113年桃園市市長盃高中組季軍</p></div></div>
+        <div class="sheet-foot">Let’s Play 桌球聯盟 · playtt.tw · Jo起來，玩一下！</div>
       </div>
     </article>
   </section>
@@ -837,16 +980,17 @@
   <script>
     const btnPoster = document.getElementById('btn-poster');
     const btnCards = document.getElementById('btn-cards');
-    btnPoster.addEventListener('click', () => {
-      document.body.classList.remove('mode-cards');
-      btnPoster.classList.add('is-active');
-      btnCards.classList.remove('is-active');
-    });
-    btnCards.addEventListener('click', () => {
-      document.body.classList.add('mode-cards');
-      btnCards.classList.add('is-active');
-      btnPoster.classList.remove('is-active');
-    });
+    function setMode(mode) {
+      const isCards = mode === 'cards';
+      document.body.classList.toggle('mode-cards', isCards);
+      btnCards.classList.toggle('is-active', isCards);
+      btnPoster.classList.toggle('is-active', !isCards);
+    }
+    btnPoster.addEventListener('click', () => setMode('poster'));
+    btnCards.addEventListener('click', () => setMode('cards'));
+    if (new URLSearchParams(window.location.search).get('mode') === 'cards') {
+      setMode('cards');
+    }
   </script>
 </body>
 </html>
