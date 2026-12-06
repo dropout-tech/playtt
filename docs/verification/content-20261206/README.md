@@ -1,5 +1,7 @@
 # 據點、2027寒假招生與學習資訊
 
+**已正式發布：** 內容提交 `945247191167d0def0c31c735cd2d10b1fb6132b` 的GitHub validate及Cloudflare Pages均成功，部署 `54b387ff-465a-499b-8f98-69bbc4c3e365`。[正式站77個公開檔案](production-http.json)逐檔SHA-256比對通過，404與/home/ 301正常。正式網址：[據點](https://playtt.tw/locations/)、[2027寒假](https://playtt.tw/winter-camp-2027/)、[學習資訊](https://playtt.tw/learning/)。
+
 原始10張圖、QR網址、來源指紋已於 `35ca1df` 推到 GitHub，見[來源目錄](../../content-sources/20261206/README.md)。使用者另外明確確認2027年1–2月與2026/12/20早鳥期限，並要求目前所有資訊推上雲端。
 
 ## 本輪內容
