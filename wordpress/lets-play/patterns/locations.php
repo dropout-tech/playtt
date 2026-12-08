@@ -96,10 +96,10 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <h3 class="wp-block-heading">林口桌球&Let's Play</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>新北市林口區中山路248號（B1-2）</p>
+<p>新北市林口區菁湖里中山路248號B1-2</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p><a href="tel:+886912322382">0912-322-382 余教練</a></p>
+<p><a href="tel:+886226026300">02-2602-6300</a></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>LINE ID：@932epyan</p>
@@ -132,11 +132,11 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p>③ 下坡後靠左，尋找「林口桌球」指標。</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>由特力屋入口進入，到館前可先聯繫余教練。</p>
+<p>由特力屋入口進入，到館前可先透過官方 LINE 或致電 02-2602-6300 聯繫。</p>
 <!-- /wp:paragraph -->
 <!-- wp:buttons {"className":"lp-actions"} -->
 <div class="wp-block-buttons lp-actions"><!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF248%E8%99%9F%EF%BC%88B1-2%EF%BC%89">林口店地圖 ↗</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E8%8F%81%E6%B9%96%E9%87%8C%E4%B8%AD%E5%B1%B1%E8%B7%AF248%E8%99%9FB1-2">林口店地圖 ↗</a></div>
 <!-- /wp:button -->
 <!-- wp:button -->
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/oS2hbAb">林口 LINE 洽詢 ↗</a></div>

@@ -163,9 +163,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- wp:paragraph -->
 <p>新北路亞實驗小學社團</p>
 <!-- /wp:paragraph -->
-<!-- wp:paragraph -->
-<p>Let’s Play 善導寺店</p>
-<!-- /wp:paragraph -->
 <!-- wp:heading {"level":4} -->
 <h4 class="wp-block-heading">證照</h4>
 <!-- /wp:heading -->
@@ -226,9 +223,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- wp:heading {"level":4} -->
 <h4 class="wp-block-heading">教學與服務經歷</h4>
 <!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>Let’s Play 蘆洲店</p>
-<!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>新興國小桌球校隊</p>
 <!-- /wp:paragraph -->
@@ -295,9 +289,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- wp:heading {"level":4} -->
 <h4 class="wp-block-heading">教學與服務經歷</h4>
 <!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>Let’s Play 蘆洲店</p>
-<!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>雲林大埤國小桌球隊</p>
 <!-- /wp:paragraph -->
