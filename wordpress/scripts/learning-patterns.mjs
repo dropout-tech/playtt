@@ -2,9 +2,9 @@
 export function learningPatterns({group,p,h,img,button,actions,section,head,detail,list,intro,href,asset}, learning) {
   const campLine='https://lin.ee/ZUA3xsj';
   const signup='https://www.surveycake.com/s/Qlr36';
-  const teaser=section(head('WINTER 2027','2027 寒假，一起打桌球。','2026/12/20 前報名享早鳥85折。特訓班與個人班，北投會館、板橋捷運、南港展覽館桌球場。')+actions(button('查看梯次與報名 ↗',href('/winter-camp-2027/')),button('課程流程與四階段課綱 ↗',href('/learning/'),true)));
+  const teaser=section(head('WINTER 2027','2027 寒假，一起打桌球。','費用與名額請洽活動 LINE。特訓班與個人班，北投會館、板橋捷運、南港展覽館桌球場。')+actions(button('查看梯次與報名 ↗',href('/winter-camp-2027/')),button('課程流程與四階段課綱 ↗',href('/learning/'),true)));
   const camp=intro('WINTER CAMP / 2027','2027 桌球寒假課程','從特訓到個人練習，安排一段充滿活動與進步的寒假。')
-    +section(p('2026/12/20 前報名享早鳥85折。','lp-notice')+actions(button('前往線上報名 ↗',signup),button('本活動 LINE 洽詢 ↗',campLine,true))+group('lp-grid-2',group('lp-course',h('特訓班',2)+p('3小時／堂，NT$1,000；3人成班。')+p('時段：上午09:00–12:00、下午14:00–17:00。請於報名時選擇場地及時段。'))+group('lp-course',h('個人班',2)+p('1小時／堂，NT$1,000。')+p('個人班日期、教練及可約時段，請透過本活動LINE確認。'))))
+    +section(p('費用與名額請洽活動 LINE。','lp-notice')+actions(button('前往線上報名 ↗',signup),button('本活動 LINE 洽詢 ↗',campLine,true))+group('lp-grid-2',group('lp-course',h('特訓班',2)+p('3小時／堂，NT$1,000；3人成班。')+p('時段：上午09:00–12:00、下午14:00–17:00。請於報名時選擇場地及時段。'))+group('lp-course',h('個人班',2)+p('1小時／堂，NT$1,000。')+p('個人班日期、教練及可約時段，請透過本活動LINE確認。'))))
     +section(head('DATES & FEES','選擇你的梯次。','以下為海報列示原價；早鳥優惠適用條件及實付金額於報名時確認。')+group('lp-grid-3',group('lp-course',h('第一梯次',3)+p('2027/1/21、1/22（共2天）')+p('原價 NT$2,000'))+group('lp-course',h('第二梯次',3)+p('2027/1/25–1/29（共5天）')+p('原價 NT$5,000'))+group('lp-course',h('第三梯次',3)+p('2027/2/1–2/4（共4天）')+p('原價 NT$4,000'))))
     +section(head('VENUES','上課地點')+list(['北投會館桌球場','板橋捷運桌球場','南港展覽館桌球場'])+p('各場地開班、適合年齡與程度、剩餘名額及集合位置，請透過報名表或活動LINE確認。')+actions(button('選擇場地與梯次 ↗',signup),button('了解課程流程 ↗',href('/learning/'),true)))
     +section(head('COURSE POSTER','招生海報')+img('winter-camp-2027.jpg','2027桌球寒假課程海報：三梯次、特訓班、個人班及早鳥85折資訊')+p('海報年份補充：課程為2027年1–2月；早鳥截止為2026年12月20日。')+actions(button('前往線上報名 ↗',signup),button('活動 LINE @233raawc ↗',campLine,true)));

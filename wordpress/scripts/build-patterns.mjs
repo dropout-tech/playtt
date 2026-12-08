@@ -91,7 +91,7 @@ patterns.learning = learning.guide;
 patterns.home += learning.teaser;
 patterns.class += learning.teaser;
 const pages = [
-  {slug:'winter-camp-2027',pattern:'winter-camp-2027',title:'2027桌球寒假課程',excerpt:'2027寒假桌球特訓與個人班，2026/12/20前報名早鳥85折。查看三梯次、費用、北投會館／板橋捷運／南港展覽館上課場地及線上報名。'},
+  {slug:'winter-camp-2027',pattern:'winter-camp-2027',title:'2027桌球寒假課程',excerpt:'2027寒假桌球特訓與個人班，費用請洽活動 LINE。查看三梯次、北投會館／板橋捷運／南港展覽館上課場地及線上報名。'},
   {slug:'learning',pattern:'learning',title:'課程流程、課綱與檢定',excerpt:'冬夏令營3小時流程、初階至菁英五日課綱，以及檢定考試與學員盃Q&A。'},
   {slug:'home',pattern:'home',title:'Let’s Play 桌球聯盟',excerpt:'Jo起來，玩一下！蘆洲與林口桌球課程、教練、場地租借與教育機構合作。'},
   {slug:'about',pattern:'about',title:'關於我們',excerpt:'認識 Let’s Play 桌球聯盟的品牌故事與教學理念。'},
@@ -100,6 +100,27 @@ const pages = [
   {slug:'locations',pattern:'locations',title:'據點資訊',excerpt:'Let’s Play 蘆洲店與林口桌球的地址、營業時間、大眾運輸、停車指引及分店 LINE 聯絡方式。'},
   {slug:'partner',pattern:'partner',title:'合作與招募',excerpt:'學校、企業、運動場館與教練夥伴，和 Let’s Play 一起推廣桌球。'},
 ];
+// Keep the published course timetable and assessment criteria in sync with the installable theme.
+for (const slug of ['class', 'learning', 'winter-camp-2027']) {
+  const publicDir = path.resolve(root, '../cloudflare/public');
+  const page = await readFile(path.join(publicDir, slug, 'index.html'), 'utf8');
+  const sections = page.match(/<section\b[^>]*>[\s\S]*?<\/section>/g);
+  if (!sections?.length) throw new Error('Missing course sections in ' + slug);
+  const blocks = [];
+  for (let section of sections) {
+    for (const [, url, name] of section.matchAll(/["'](\/wp-content\/(?:uploads\/\d+\/\d+|themes\/lets-play\/assets\/images)\/([\w.-]+))["']/g)) {
+      if (url.includes('/uploads/')) {
+        await writeFile(path.join(theme, 'assets/images', name), await readFile(path.join(publicDir, url)));
+      }
+      section = section.replaceAll(url, asset(name));
+    }
+    section = section.replace(/href="(\/[a-z0-9-]+\/(?:#[a-z-]+)?)"/g, (_, url) => 'href="' + href(url) + '"');
+    blocks.push(block('html', {}, section));
+  }
+  patterns[slug] = blocks.join('\n');
+}
+patterns.footer += p('<a href="https://www.instagram.com/lets.play2018">蘆洲 Instagram</a> · <a href="https://www.instagram.com/linkoutabletennis">林口 Instagram</a>', 'lp-shell');
+
 await mkdir(path.join(theme,'patterns'),{recursive:true});
 for (const [slug,html] of Object.entries(patterns)) {
   const title = pages.find(p=>p.pattern===slug)?.title || (slug==='header'?'品牌頁首':'品牌頁尾');

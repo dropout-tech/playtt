@@ -7,468 +7,449 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 ?>
-<!-- wp:group {"tagName":"section","className":"lp-page-intro","layout":{"type":"default"}} -->
-<section class="wp-block-group lp-page-intro"><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-shell"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">CLASSES & LEARNING</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading">你的第一拍，從這裡開始。</h1>
-<!-- /wp:heading -->
-<!-- wp:paragraph {"className":"lp-lead"} -->
-<p class="lp-lead">兒童與成人團體班、個人訓練、包班與進階需求。透過 LINE，和我們聊聊你的程度、目標與可上課時段。</p>
-<!-- /wp:paragraph -->
+<!-- wp:html -->
+<section class="wp-block-group lp-page-intro is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-shell is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-eyebrow wp-block-paragraph">CLASSES &#038; SCHEDULE · 原來，桌球一點也不難！</p>
+
+
+<h1 class="wp-block-heading">一球一球再一球，<br>感受身體節奏感。</h1>
+
+
+<p class="lp-lead wp-block-paragraph">從 3 歲超級幼幼班到 90 歲銀髮「爺孫練」，下雨天不能去公園就來打桌球！教練像鄰居大哥哥般用簡單口訣引導，直接加入官方 LINE 即可預約免費體驗！</p>
+
+
+<div class="wp-block-buttons lp-actions is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/330apKT">蘆洲店 LINE 預約免費體驗 ↗</a></div>
+
+
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/oS2hbAb">林口店 LINE 預約免費體驗 ↗</a></div>
+
+
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#schedule">查看現行課表 ↓</a></div>
+
 </div>
-<!-- /wp:group -->
+
+</div>
+
 </section>
-<!-- /wp:group -->
-<!-- wp:group {"tagName":"section","className":"lp-section ","layout":{"type":"default"}} -->
-<section class="wp-block-group lp-section "><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-shell"><!-- wp:group {"className":"lp-section-head","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-section-head"><!-- wp:group {"className":"lp-heading-group","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-heading-group"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">CHOOSE YOUR PACE</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":2} -->
-<h2 class="wp-block-heading">找到適合你的練習節奏。</h2>
-<!-- /wp:heading -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-grid-3","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-grid-3"><!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:paragraph {"className":"lp-index"} -->
-<p class="lp-index">01 / GROUP</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">兒童／成人小班</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>和程度相近的夥伴，在互動練習中一起進步。</p>
-<!-- /wp:paragraph -->
-<!-- wp:list {"className":"lp-price-list"} -->
-<ul class="wp-block-list lp-price-list"><!-- wp:list-item -->
-<li>小班團體教學</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>暖身、球感、動作練習與趣味競賽</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>洽詢適合的年齡分班與時段</li>
-<!-- /wp:list-item -->
-</ul>
-<!-- /wp:list -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">洽詢課程 ↗</a></div>
-<!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:paragraph {"className":"lp-index"} -->
-<p class="lp-index">02 / PERSONAL</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">個人教學</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>依照你的經驗與目標，討論適合的練習安排。</p>
-<!-- /wp:paragraph -->
-<!-- wp:list {"className":"lp-price-list"} -->
-<ul class="wp-block-list lp-price-list"><!-- wp:list-item -->
-<li>一對一教學</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>可洽詢一對二、一對三安排</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>確認教練、上課時長與費用</li>
-<!-- /wp:list-item -->
-</ul>
-<!-- /wp:list -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">洽詢課程 ↗</a></div>
-<!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:paragraph {"className":"lp-index"} -->
-<p class="lp-index">03 / TRAINING</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">菁英培訓洽詢</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>想進一步訓練，或為比賽做準備，先聊聊目前程度。</p>
-<!-- /wp:paragraph -->
-<!-- wp:list {"className":"lp-price-list"} -->
-<ul class="wp-block-list lp-price-list"><!-- wp:list-item -->
-<li>說明練習與參賽經驗</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>洽詢現行進階班型與入班條件</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>確認訓練時段及內容</li>
-<!-- /wp:list-item -->
-</ul>
-<!-- /wp:list -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">洽詢課程 ↗</a></div>
-<!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:paragraph {"className":"lp-notice"} -->
-<p class="lp-notice">各據點的開班、人數、時長、費用及體驗條件，請於報名前透過 LINE 確認。</p>
-<!-- /wp:paragraph -->
-</div>
-<!-- /wp:group -->
-</section>
-<!-- /wp:group -->
-<!-- wp:group {"tagName":"section","className":"lp-section ","layout":{"type":"default"}} -->
-<section class="wp-block-group lp-section "><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-shell"><!-- wp:group {"className":"lp-section-head","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-section-head"><!-- wp:group {"className":"lp-heading-group","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-heading-group"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">MORE WAYS TO PLAY</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":2} -->
-<h2 class="wp-block-heading">把桌球，排進生活裡。</h2>
-<!-- /wp:heading -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-grid-3","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-grid-3"><!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:paragraph {"className":"lp-index"} -->
-<p class="lp-index">04 / PRACTICE</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">場地租借</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>揪朋友一起來，維持練習手感。</p>
-<!-- /wp:paragraph -->
-<!-- wp:list {"className":"lp-price-list"} -->
-<ul class="wp-block-list lp-price-list"><!-- wp:list-item -->
-<li>提供希望到館的據點與時段</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>確認空桌、球具及發球機需求</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>洽詢本次租借費用</li>
-<!-- /wp:list-item -->
-</ul>
-<!-- /wp:list -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">洽詢租桌 ↗</a></div>
-<!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:paragraph {"className":"lp-index"} -->
-<p class="lp-index">05 / CAMP</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">寒暑假桌球營</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>桌球教學、互動遊戲與體適能練習，讓假期多一點活動與交流。</p>
-<!-- /wp:paragraph -->
-<!-- wp:list {"className":"lp-price-list"} -->
-<ul class="wp-block-list lp-price-list"><!-- wp:list-item -->
-<li>詢問本期營隊日期</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>確認適合年齡與可報名名額</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>了解報名方案與活動安排</li>
-<!-- /wp:list-item -->
-</ul>
-<!-- /wp:list -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">洽詢營隊 ↗</a></div>
-<!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:paragraph {"className":"lp-index"} -->
-<p class="lp-index">06 / PRIVATE GROUP</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">包班洽詢</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>和固定夥伴一起練習，討論適合你們的上課方式。</p>
-<!-- /wp:paragraph -->
-<!-- wp:list {"className":"lp-price-list"} -->
-<ul class="wp-block-list lp-price-list"><!-- wp:list-item -->
-<li>提供人數、年齡與桌球經驗</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>選擇希望上課的據點與時段</li>
-<!-- /wp:list-item -->
-<!-- wp:list-item -->
-<li>確認教學安排、時長及費用</li>
-<!-- /wp:list-item -->
-</ul>
-<!-- /wp:list -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">洽詢包班 ↗</a></div>
-<!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-</section>
-<!-- /wp:group -->
-<!-- wp:group {"tagName":"section","className":"lp-section ","layout":{"type":"default"}} -->
-<section class="wp-block-group lp-section "><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-shell"><!-- wp:group {"className":"lp-section-head","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-section-head"><!-- wp:group {"className":"lp-heading-group","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-heading-group"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">YOUR FIRST RALLY</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":2} -->
-<h2 class="wp-block-heading">一堂課，從暖身到對打。</h2>
-<!-- /wp:heading -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-grid-3","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-grid-3"><!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:paragraph {"className":"lp-index"} -->
-<p class="lp-index">01 / WARM UP</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">暖身與球感</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>從活動身體、熟悉球拍與球開始，準備進入練習。</p>
-<!-- /wp:paragraph -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:paragraph {"className":"lp-index"} -->
-<p class="lp-index">02 / PRACTICE</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">動作與技術</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>透過正反手練習與教練指導，依照程度調整學習內容。</p>
-<!-- /wp:paragraph -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:paragraph {"className":"lp-index"} -->
-<p class="lp-index">03 / PLAY</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">互動與挑戰</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>結合趣味練習與對打，把學到的動作運用在來回中。</p>
-<!-- /wp:paragraph -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://www.facebook.com/playpp2018/reels_tab">看品牌短片 ↗</a></div>
-<!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
-</div>
-<!-- /wp:group -->
-</section>
-<!-- /wp:group -->
-<!-- wp:group {"tagName":"section","className":"lp-section ","layout":{"type":"default"}} -->
-<section class="wp-block-group lp-section "><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-shell"><!-- wp:group {"className":"lp-section-head","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-section-head"><!-- wp:group {"className":"lp-heading-group","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-heading-group"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">YOUR LEARNING PLAN</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":2} -->
-<h2 class="wp-block-heading">下一個目標，先聊聊。</h2>
-<!-- /wp:heading -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-grid-2","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-grid-2"><!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">課程與進度安排</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>帶著你的年齡、經驗與學習目標來洽詢。報名前，可請團隊說明適合的班型、課程內容與階段安排，找到自己的練習節奏。</p>
-<!-- /wp:paragraph -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-course","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-course"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">檢定與進階準備</h3>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>想參加桌球檢定或比賽，請先確認目前的項目、參加條件、費用與準備方向，再討論適合的訓練。</p>
-<!-- /wp:paragraph -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">洽詢檢定與學習安排 ↗</a></div>
-<!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-</section>
-<!-- /wp:group -->
-<!-- wp:group {"tagName":"section","className":"lp-section ","layout":{"type":"default"}} -->
-<section class="wp-block-group lp-section "><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-shell"><!-- wp:group {"className":"lp-section-head","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-section-head"><!-- wp:group {"className":"lp-heading-group","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-heading-group"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">BEFORE YOUR FIRST CLASS</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":2} -->
-<h2 class="wp-block-heading">第一次來，先了解。</h2>
-<!-- /wp:heading -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"lp-faq","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-faq"><!-- wp:details -->
-<details class="wp-block-details"><summary>完全沒有打過桌球，也可以參加嗎？</summary><!-- wp:paragraph -->
-<p>可以先透過 LINE 說明年齡與經驗，讓我們協助安排合適的體驗或入門課程。</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>如何預約課程或租桌？</summary><!-- wp:paragraph -->
-<p>加入 LINE @869usyqy，提供想上課的據點、可安排時段與需求，由我們確認課程或空桌。</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>團體課會做哪些練習？</summary><!-- wp:paragraph -->
-<p>包含暖身、球感訓練、正反手練習、動作指導、體適能與趣味競賽，依學員程度調整。</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>有親子或特定年齡的課程嗎？</summary><!-- wp:paragraph -->
-<p>若有親子、幼幼、國高中、銀髮或媽媽早鳥時段需求，請提供年齡、人數與可上課時間，讓團隊確認目前是否有合適班型，或可討論的包班安排。</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>體驗課需要費用嗎？</summary><!-- wp:paragraph -->
-<p>預約時請確認該據點與班型的體驗費用、適用對象及次數；各期活動方案請以團隊回覆為準。</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>需要自備球拍或其他裝備嗎？</summary><!-- wp:paragraph -->
-<p>預約時請說明是否自備球拍，並確認球具借用、穿著與到館準備事項。</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-<!-- wp:details -->
-<details class="wp-block-details"><summary>請假、補課或退費如何處理？</summary><!-- wp:paragraph -->
-<p>報名前請透過 LINE 確認所選方案的請假、補課、退費及遲到規則，並一併詢問家長陪同安排。</p>
-<!-- /wp:paragraph -->
-</details>
-<!-- /wp:details -->
-</div>
-<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
-</section>
-<!-- /wp:group -->
-<!-- wp:group {"tagName":"section","className":"lp-cta","layout":{"type":"default"}} -->
-<section class="wp-block-group lp-cta"><!-- wp:group {"className":"lp-shell lp-cta-row","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-shell lp-cta-row"><!-- wp:group {"className":"lp-cta-copy","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-cta-copy"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">YOUR NEXT RALLY STARTS HERE</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":2} -->
-<h2 class="wp-block-heading">下一球，<br>一起玩。</h2>
-<!-- /wp:heading -->
-<!-- wp:paragraph -->
-<p>加入 LINE，聊聊適合你的第一堂課。</p>
-<!-- /wp:paragraph -->
-</div>
-<!-- /wp:group -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">LINE 預約體驗 ↗</a></div>
-<!-- /wp:button -->
-</div>
-<!-- /wp:buttons -->
-</div>
-<!-- /wp:group -->
-</section>
-<!-- /wp:group -->
-<!-- wp:group {"tagName":"section","className":"lp-section ","layout":{"type":"default"}} -->
-<section class="wp-block-group lp-section "><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-shell"><!-- wp:group {"className":"lp-section-head","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-section-head"><!-- wp:group {"className":"lp-heading-group","layout":{"type":"default"}} -->
-<div class="wp-block-group lp-heading-group"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
-<p class="lp-eyebrow">WINTER 2027</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level":2} -->
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="wp-block-group lp-section is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-shell is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-section-head is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-heading-group is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-eyebrow wp-block-paragraph">WINTER 2027</p>
+
+
 <h2 class="wp-block-heading">2027 寒假，一起打桌球。</h2>
-<!-- /wp:heading -->
+
 </div>
-<!-- /wp:group -->
-<!-- wp:paragraph -->
-<p>2026/12/20 前報名享早鳥85折。特訓班與個人班，北投會館、板橋捷運、南港展覽館桌球場。</p>
-<!-- /wp:paragraph -->
+
+
+<p class="wp-block-paragraph">特訓班與個人班，北投會館、板橋捷運、南港展覽館桌球場；最新梯次與費用歡迎現場或透過官方 LINE 洽詢。</p>
+
 </div>
-<!-- /wp:group -->
-<!-- wp:buttons {"className":"lp-actions"} -->
-<div class="wp-block-buttons lp-actions"><!-- wp:button -->
+
+
+<div class="wp-block-buttons lp-actions is-layout-flex wp-block-buttons-is-layout-flex">
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/winter-camp-2027/' ) ); ?>">查看梯次與報名 ↗</a></div>
-<!-- /wp:button -->
-<!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/learning/' ) ); ?>">課程流程與四階段課綱 ↗</a></div>
-<!-- /wp:button -->
+
+
+<div class="wp-block-button is-style-outline is-style-outline--8"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/learning/' ) ); ?>">課程流程與四階段課綱 ↗</a></div>
+
 </div>
-<!-- /wp:buttons -->
+
 </div>
-<!-- /wp:group -->
+
 </section>
-<!-- /wp:group -->
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="wp-block-group lp-section is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-shell is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-section-head is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-heading-group is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-eyebrow wp-block-paragraph">ALL-AGE PROGRAMS</p>
+
+
+<h2 class="wp-block-heading">全齡分齡課程，找到最適合的班級。</h2>
+
+</div>
+
+
+<p class="wp-block-paragraph">採 3–6 人小班制分齡分級，兼顧球感趣味與系統化基本功。課程價目不公開於網路，歡迎直接加入官方 LINE 洽詢最新方案與名額。</p>
+
+</div>
+
+
+<div class="wp-block-group lp-grid-3 is-layout-flow wp-block-group-is-layout-flow">
+<div class="lp-photo-card">
+<figure class="lp-photo-frame"><img loading="lazy" decoding="async" width="1200" height="900" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/class-toddler-parent.webp' ) ); ?>" alt="超級幼幼班與幼幼班學員專注練習球感平衡，家長可在場邊陪同"/></figure>
+<div class="lp-photo-card-body">
+<div class="lp-badge-row"><span class="lp-badge lp-badge--pink">3–4 歲</span><span class="lp-badge lp-badge--yellow">提供增高墊</span></div>
+<h3 class="wp-block-heading">超級幼幼班</h3>
+<p>專為 3–4 歲學齡前幼兒設計，現場備有安全<strong>增高墊</strong>與趣味器材，從握拍、球感平衡與肢體協調開始愛上運動，家長可全程安心陪同。</p>
+</div>
+</div>
+
+
+<div class="lp-photo-card">
+<figure class="lp-photo-frame"><img loading="lazy" decoding="async" width="1200" height="900" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/class-multi-age.webp' ) ); ?>" alt="幼幼班與兒童學員在寬敞球館分組練球"/></figure>
+<div class="lp-photo-card-body">
+<div class="lp-badge-row"><span class="lp-badge lp-badge--yellow">幼稚園 4–6 歲</span><span class="lp-badge lp-badge--soft">小班啟蒙</span></div>
+<h3 class="wp-block-heading">幼幼班</h3>
+<p>針對幼稚園 4–6 歲設計，透過口訣、互動遊戲與循序漸進的發球／回球練習，培養專注力、反應速度與運動信心。</p>
+</div>
+</div>
+
+
+<div class="lp-photo-card">
+<figure class="lp-photo-frame"><img loading="lazy" decoding="async" width="1200" height="900" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/class-kids-training.webp' ) ); ?>" alt="教練於專業球館帶領兒童與青少年進行分組對打訓練"/></figure>
+<div class="lp-photo-card-body">
+<div class="lp-badge-row"><span class="lp-badge lp-badge--green">國小／國高中</span><span class="lp-badge lp-badge--soft">師生比 1:6</span></div>
+<h3 class="wp-block-heading">兒童・國高中團體班</h3>
+<p>3 人以上開班、基本師生比 <strong>1:6</strong>（每堂 90 分鐘），依程度分組涵蓋正反手攻球、步法、發接球與實戰比賽，並搭配 C/B/A/S 檢定與學員盃看見每一階段的進步。</p>
+</div>
+</div>
+
+
+<div class="lp-photo-card">
+<figure class="lp-photo-frame"><img loading="lazy" decoding="async" width="1200" height="900" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/class-adult-social.webp' ) ); ?>" alt="成人團體班與樂活學員在舒適木地板球場微笑對打"/></figure>
+<div class="lp-photo-card-body">
+<div class="lp-badge-row"><span class="lp-badge">18–50 歲</span><span class="lp-badge lp-badge--soft">紓壓・交友・實戰</span></div>
+<h3 class="wp-block-heading">成人團體班</h3>
+<p>適合 18–50 歲零基礎或有球齡的上班族與球友。下班來流汗紓壓、矯正動作與提升對打穩定度，在輕鬆氣氛中建立長期運動習慣。</p>
+</div>
+</div>
+
+
+<div class="lp-photo-card">
+<figure class="lp-photo-frame"><img loading="lazy" decoding="async" width="1280" height="720" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/venue-luzhou-kids.webp' ) ); ?>" alt="親子班與全齡學員在蘆洲館開心合照"/></figure>
+<div class="lp-photo-card-body">
+<div class="lp-badge-row"><span class="lp-badge lp-badge--green">不限年齡</span><span class="lp-badge lp-badge--soft">親子／媽媽專屬</span></div>
+<h3 class="wp-block-heading">親子班・媽媽班</h3>
+<p><strong>親子班（不限年齡）</strong>讓爸媽與孩子同桌揮拍共享時光；<strong>媽媽班（不限年齡）</strong>提供友善無壓力的專屬運動聚會，兼顧伸展、有氧與球技互動。</p>
+</div>
+</div>
+
+
+<div class="lp-photo-card">
+<figure class="lp-photo-frame"><img loading="lazy" decoding="async" width="1280" height="720" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/venue-linkou-adult.webp' ) ); ?>" alt="銀髮樂活班與成人學員於林口桌球專注對打"/></figure>
+<div class="lp-photo-card-body">
+<div class="lp-badge-row"><span class="lp-badge lp-badge--yellow">50–90 歲</span><span class="lp-badge lp-badge--soft">樂活健腦</span></div>
+<h3 class="wp-block-heading">銀髮樂活班</h3>
+<p>專為 50–90 歲打造的低衝擊有氧桌球課，活絡手眼協調、專注力與下肢肌力，在舒適明亮的室內冷氣空間裡健康打球、結交球友。</p>
+</div>
+</div>
+
+</div>
+
+
+<div class="wp-block-group lp-grid-3 is-layout-flow wp-block-group-is-layout-flow" style="margin-top:28px;">
+<div class="wp-block-group lp-course is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-index wp-block-paragraph">01 / PERSONAL</p>
+
+
+<h3 class="wp-block-heading">一對一／個人客製班</h3>
+
+
+<p class="wp-block-paragraph">每堂 60 分鐘，依個人程度、目標與作息量身安排；支援 1 對 1 至 1 對 3 親友合上，快速突破動作瓶頸。</p>
+
+
+<p class="lp-notice wp-block-paragraph">費用與指定教練方案不公開，請洽各分店官方 LINE。</p>
+
+</div>
+
+
+<div class="wp-block-group lp-course is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-index wp-block-paragraph">02 / ELITE</p>
+
+
+<h3 class="wp-block-heading">菁英／選手班</h3>
+
+
+<p class="wp-block-paragraph">每堂 3 小時高密度多球、旋轉變化、發球搶攻與實戰技戰術訓練，銜接校隊與全國賽事目標。</p>
+
+
+<p class="lp-notice wp-block-paragraph">依學員程度由教練評估安排，詳情請洽官方 LINE。</p>
+
+</div>
+
+
+<div class="wp-block-group lp-course is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-index wp-block-paragraph">03 / PRACTICE &#038; CAMP</p>
+
+
+<h3 class="wp-block-heading">場地租借・寒暑假營隊</h3>
+
+
+<p class="wp-block-paragraph">提供純租桌、含球拍球具租桌、自動發球機練習，以及寒暑假分級營隊與課後桌球安親班。</p>
+
+
+<p class="lp-notice wp-block-paragraph">租桌請提前透過 LINE 確認空桌時段與方案。</p>
+
+</div>
+
+</div>
+
+
+<div class="lp-trial-banner">
+<div>
+<h3>課程與體驗費用、當學期開課狀況，歡迎現場洽詢或加入官方 LINE 預約免費體驗！</h3>
+<p>價目不公開於網路，告訴我們上課年齡、程度與方便時段，由分店專人於現場或官方 LINE 為您說明最新課程方案、當學期開課名額與預約免費體驗。</p>
+</div>
+<div class="wp-block-buttons lp-actions is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/330apKT">蘆洲店 LINE 洽詢 ↗</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/oS2hbAb">林口店 LINE 洽詢 ↗</a></div>
+</div>
+</div>
+
+</div>
+
+</section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section id="schedule" class="wp-block-group lp-section is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-shell is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-section-head is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-heading-group is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-eyebrow wp-block-paragraph">CURRENT SCHEDULE</p>
+
+
+<h2 class="wp-block-heading">現行團體課程時間表</h2>
+
+</div>
+
+
+<p class="wp-block-paragraph">團體課每堂 90 分鐘（暖身 10 分鐘 → 桌球專業訓練 50 分鐘 → 休息與環境整理 10 分鐘 → 桌球比賽或遊戲與體能 20 分鐘）。</p>
+
+</div>
+
+
+<p class="lp-notice-strong wp-block-paragraph">※ 每學期會調整，實際時間參考當學期開課班級。各分店最新開班時段與剩餘名額，請加入官方 LINE 確認。</p>
+
+
+<div class="lp-schedule-wrap">
+<table class="lp-schedule-table" aria-label="現行團體課程時間表（蘆洲館參考）">
+<thead>
+<tr>
+<th>時段</th>
+<th>週一</th>
+<th>週二</th>
+<th>週三</th>
+<th>週四</th>
+<th>週五</th>
+<th>週六</th>
+<th>週日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:00–10:30</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span><span class="lp-slot-tag lp-slot-tag--toddler">幼幼班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+</tr>
+<tr>
+<td>10:30–12:00</td>
+<td><span class="lp-slot-tag lp-slot-tag--adult">成人班</span></td>
+<td>—</td>
+<td>—</td>
+<td><span class="lp-slot-tag lp-slot-tag--adult">成人班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--adult">成人班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--teen">國高中班</span><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span><span class="lp-slot-tag lp-slot-tag--toddler">幼幼班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--teen">國高中班</span><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+</tr>
+<tr>
+<td>13:30–15:00</td>
+<td><span class="lp-slot-tag lp-slot-tag--afterschool">課後安親</span></td>
+<td>—</td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span><span class="lp-slot-tag lp-slot-tag--afterschool">課後安親</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--afterschool">課後安親</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--adult">成人班</span><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span><span class="lp-slot-tag lp-slot-tag--afterschool">課後安親</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--teen">國高中班</span><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span><span class="lp-slot-tag lp-slot-tag--adult">成人班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--elite">菁英班</span><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+</tr>
+<tr>
+<td>15:00–16:30</td>
+<td><span class="lp-slot-tag lp-slot-tag--afterschool">課後安親</span></td>
+<td>—</td>
+<td><span class="lp-slot-tag lp-slot-tag--afterschool">課後安親</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--afterschool">課後安親</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--afterschool">課後安親</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--elite">菁英班</span></td>
+</tr>
+<tr>
+<td>16:30–18:00</td>
+<td><span class="lp-slot-tag lp-slot-tag--toddler">幼幼班</span><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span><span class="lp-slot-tag lp-slot-tag--super">超級幼幼班</span></td>
+<td>—</td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+<td>—</td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+<td>—</td>
+</tr>
+<tr>
+<td>18:00–19:30</td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+<td>—</td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>19:30–21:00</td>
+<td><span class="lp-slot-tag lp-slot-tag--adult">成人班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--adult">成人班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span><span class="lp-slot-tag lp-slot-tag--adult">成人班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span></td>
+<td><span class="lp-slot-tag lp-slot-tag--kids">兒童班</span><span class="lp-slot-tag lp-slot-tag--teen">國高中班</span></td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+<p class="lp-notice wp-block-paragraph" style="margin-top:16px;">※ 上表為蘆洲館現行團體課參考；林口店、親子班、媽媽班、銀髮班與個人客製班時段，以及平日 12:00 前早鳥優惠，請直接透過各分店官方 LINE 預約洽詢。</p>
+
+</div>
+
+</section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section id="rules" class="wp-block-group lp-section is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-shell is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-section-head is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-heading-group is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-eyebrow wp-block-paragraph">TRIAL, FAQ &#038; STUDENT RULES</p>
+
+
+<h2 class="wp-block-heading">常見問題、體驗方案與學員規章</h2>
+
+</div>
+
+
+<p class="wp-block-paragraph">第一次來上課前，關於體驗費用、球拍借用、家長陪同與館內規章，這裡一次說清楚。</p>
+
+</div>
+
+
+<div class="wp-block-group lp-grid-2 is-layout-flow wp-block-group-is-layout-flow" style="margin-bottom:32px;">
+<div class="lp-photo-card">
+<figure class="lp-photo-frame lp-photo-frame--wide"><img loading="lazy" decoding="async" width="1200" height="800" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/brand-equipment.webp' ) ); ?>" alt="Let's Play 專屬球拍與球具，提供免費借用與教練評估"/></figure>
+<div class="lp-photo-card-body">
+<div class="lp-badge-row"><span class="lp-badge lp-badge--green">免費試上</span><span class="lp-badge lp-badge--yellow">LINE 預約</span></div>
+<h3 class="wp-block-heading">體驗與試上說明</h3>
+<ul class="lp-rule-list">
+<li><strong>團體班免費試上</strong>：提供<strong>免費試上 20–30 分鐘</strong>（直接加入官方 LINE 即可預約），亦可洽詢整堂 90 分鐘完整體驗。</li>
+<li><strong>個人班整堂體驗</strong>：提供 60 分鐘一對一客製體驗（可選非指定教練、指定教練或指定甲級教練）。</li>
+<li><strong>課程與體驗費用</strong>：價目不公開於網路，<strong>歡迎現場洽詢或加入官方 LINE</strong>，由分店專人說明最新費用、開課狀況與當期新生／介紹優惠。</li>
+</ul>
+</div>
+</div>
+
+
+<div class="wp-block-group lp-course is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-index wp-block-paragraph">BEFORE YOUR FIRST CLASS</p>
+<h3 class="wp-block-heading">球拍・家長陪同・會員制度</h3>
+<ul class="lp-rule-list">
+<li><strong>免費借用球拍</strong>：體驗與初期上課<strong>提供免費借用球拍</strong>；後續需購買球拍時，可<strong>自備球拍帶來請教練評估</strong>，現場亦有販售各式球拍與球具。</li>
+<li><strong>家長可陪同</strong>：歡迎家長於場邊安心陪同觀課；3–4 歲超級幼幼班現場備有增高墊。</li>
+<li><strong>會員制度與專屬福利</strong>：依年資與堂數享有白銀／黃金／鑽石會員階級權益、免費租桌與臨打、智能發球機免費使用、檢定考試與學員盃等專屬福利（會員方案與費用請洽現場櫃檯或官方 LINE）。</li>
+</ul>
+</div>
+</div>
+
+
+<div class="wp-block-group lp-faq is-layout-flow wp-block-group-is-layout-flow">
+<details class="wp-block-details is-layout-flow wp-block-details-is-layout-flow" open><summary>課程費用與體驗怎麼算？如何預約免費體驗？</summary>
+<p class="wp-block-paragraph">課程、租桌與會員價目皆不公開於網路。<strong>課程與體驗費用、當學期開課狀況，歡迎現場洽詢或加入官方 LINE 預約免費體驗！</strong>團體班提供<strong>免費試上 20–30 分鐘</strong>，亦有團體整堂（90 分鐘）與一對一個人班（60 分鐘）體驗方案，加入蘆洲店或林口店官方 LINE 即可由專人為您說明與安排。</p>
+
+</details>
+
+
+<details class="wp-block-details is-layout-flow wp-block-details-is-layout-flow"><summary>需要自備球拍嗎？現場有借用或販售球拍嗎？</summary>
+<p class="wp-block-paragraph">球館<strong>提供免費借用球拍</strong>，新手第一次來不需先購買球拍。後續若有長期學習需求，歡迎<strong>自備球拍帶來請教練協助評估</strong>膠皮與拍型是否合適，<strong>現場亦有販售</strong>各階段適用球拍與周邊球具。</p>
+
+</details>
+
+
+<details class="wp-block-details is-layout-flow wp-block-details-is-layout-flow"><summary>家長可以陪同上課嗎？3–4 歲小朋友會不會太矮打不到？</summary>
+<p class="wp-block-paragraph"><strong>家長可以陪同</strong>在場邊觀課！針對 3–4 歲的<strong>超級幼幼班</strong>，場館特別提供專用<strong>增高墊</strong>與安全球感教具，讓小朋友能在安全高度輕鬆揮拍、快樂建立球感。</p>
+
+</details>
+
+
+<details class="wp-block-details is-layout-flow wp-block-details-is-layout-flow"><summary>學員須知與團體班開課規則</summary>
+<p class="wp-block-paragraph"><strong>學員須知</strong>：(1) 需穿著運動服裝、運動鞋，以避免運動傷害（勿穿涼鞋與拖鞋上課）。(2) 為維護教室清潔與整齊，上課完需將器材放置整齊，且在運動區禁止飲食。(3) 學員報名後請留意上課時間，無故缺課或<strong>未於時間內</strong>向球館請假，本球館可扣該堂上課次數。(4) 學員使用桌子，下課一小時可免費使用（需視現場狀況並提前預約）。</p>
+<p class="wp-block-paragraph"><strong>團體班編制</strong>：3 人（含）以上開班，基本師生比 <strong>1:6</strong>；當日到課 1 人上課 30 分鐘、2 人上課 60 分鐘（剩餘時間可留下自主訓練）、3 人以上 90 分鐘。</p>
+
+</details>
+
+
+<details class="wp-block-details is-layout-flow wp-block-details-is-layout-flow"><summary>請假、補課、轉班、退費與會員規章</summary>
+<p class="wp-block-paragraph"><strong>請假與補課</strong>：事假需於上課前 1 日告知，未於前一天請假記一點（累積兩點扣一堂，每十堂恢復點數）；無故未到累積兩次實施扣堂。病假若症狀於前一晚已出現，請於前一日 21:00 前通知；當天早上臨時不適請於 08:00 前通報，<span class="lp-text-alert">且需要就診證明</span>，即可保留補課權利。補課須事先預約；10 堂須於 4 個月內、20 堂須於 8 個月內完成（課程延期：事假 4 個月一次、傷病 6 個月一次）；孩童團體班、選手班、冬夏令營不同班別不可互補。</p>
+<p class="wp-block-paragraph"><strong>轉班與退費原則</strong>：轉班以一次為限（同級別插班，須持收據正本）。因故申請退費請持繳費證明正本至櫃檯辦理：未開課前 5 日以上退還 100%、5 日內退還 90%、開課後依已上單堂課計算扣抵並扣除手續與行政作業費，約 3–7 個工作天匯款退還（詳情請洽櫃檯或官方 LINE）。</p>
+<p class="wp-block-paragraph"><strong>會員規章</strong>：會員權益限本人使用、不得轉讓；每年 6/1、12/1 開放新會期報名與續報，權益有效期間為每年 1/1–6/30 及 7/1–12/31。會員卡存於本館雲端，歡迎隨時洽官方 LINE 或櫃檯查詢。</p>
+
+</details>
+
+
+<details class="wp-block-details is-layout-flow wp-block-details-is-layout-flow"><summary>場館須知與上課裝備提醒</summary>
+<p class="wp-block-paragraph">上課請穿著乾淨的<strong>運動服裝與室內運動鞋</strong>（嚴禁穿拖鞋、高跟鞋進入場館），並自備毛巾、水壺與換洗衣物。場館內禁止飲食、奔跑追逐、嬉戲喧嘩，請勿坐靠或拍打球桌、壓迫圍布架與球網；未經教練許可請勿操作發球機，非本場館教練嚴禁私人教學。租桌與臨打（含會員）請務必提前預約。</p>
+
+</details>
+
+
+<details class="wp-block-details is-layout-flow wp-block-details-is-layout-flow"><summary>完全沒有打過桌球，也可以參加嗎？</summary>
+<p class="wp-block-paragraph">當然可以！Let’s Play 專為零基礎到進階學員分齡分級設計課程。直接加入官方 LINE 告訴我們年齡、想上的據點與可安排時段，我們就會協助安排最適合的免費體驗班級。</p>
+
+</details>
+
+</div>
+
+</div>
+
+</section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="wp-block-group lp-cta is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-shell lp-cta-row is-layout-flow wp-block-group-is-layout-flow">
+<div class="wp-block-group lp-cta-copy is-layout-flow wp-block-group-is-layout-flow">
+<p class="lp-eyebrow wp-block-paragraph">FREE TRIAL BOOKING</p>
+
+
+<h2 class="wp-block-heading">直接加入官方 LINE，<br>預約免費體驗！</h2>
+
+
+<p class="wp-block-paragraph">選擇距離最近的據點加入 LINE，立即預約免費體驗並洽詢最新開班與方案。</p>
+
+</div>
+
+
+<div class="wp-block-buttons lp-actions is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/330apKT">蘆洲店 LINE ↗</a></div>
+
+
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/oS2hbAb">林口店 LINE ↗</a></div>
+
+</div>
+
+</div>
+
+</section>
+<!-- /wp:html -->

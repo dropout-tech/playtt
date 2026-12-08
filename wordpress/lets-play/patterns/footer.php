@@ -52,3 +52,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- wp:paragraph {"className":"lp-floating-line"} -->
 <p class="lp-floating-line"><a href="https://line.me/R/ti/p/@869usyqy" aria-label="透過 LINE 洽詢與預約">LINE<br>預約 ↗</a></p>
 <!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"lp-shell"} -->
+<p class="lp-shell"><a href="https://www.instagram.com/lets.play2018">蘆洲 Instagram</a> · <a href="https://www.instagram.com/linkoutabletennis">林口 Instagram</a></p>
+<!-- /wp:paragraph -->
