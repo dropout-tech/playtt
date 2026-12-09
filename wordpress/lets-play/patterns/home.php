@@ -445,3 +445,27 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 </section>
 <!-- /wp:group -->
+<!-- wp:group {"tagName":"section","className":"lp-section ","layout":{"type":"default"}} -->
+<section class="wp-block-group lp-section "><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
+<div class="wp-block-group lp-shell"><!-- wp:group {"className":"lp-section-head","layout":{"type":"default"}} -->
+<div class="wp-block-group lp-section-head"><!-- wp:group {"className":"lp-heading-group","layout":{"type":"default"}} -->
+<div class="wp-block-group lp-heading-group"><!-- wp:paragraph {"className":"lp-eyebrow"} -->
+<p class="lp-eyebrow">CLUB LIFE</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">從球館到比賽現場</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:buttons {"className":"lp-actions"} -->
+<div class="wp-block-buttons lp-actions"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/about/#club-life' ) ); ?>">看照片、影片與賽事成績 ↗</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->

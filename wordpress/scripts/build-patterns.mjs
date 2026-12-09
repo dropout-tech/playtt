@@ -121,6 +121,12 @@ for (const slug of ['class', 'learning', 'winter-camp-2027']) {
 }
 patterns.footer += p('<a href="https://www.instagram.com/lets.play2018">蘆洲 Instagram</a> · <a href="https://www.instagram.com/linkoutabletennis">林口 Instagram</a>', 'lp-shell');
 
+// Reuse the club gallery and its official social links in WordPress.
+const aboutPage = await readFile(path.resolve(root, '../cloudflare/public/about/index.html'), 'utf8');
+const gallery = aboutPage.match(/<section id="club-life"[\s\S]*?<\/section>/)[0];
+patterns.about += block('html', {}, gallery.replace(/\/wp-content\/uploads\/2026\/12\/([\w-]+\.webp)/g, (_, file) => asset(file)));
+patterns.home += section(head('CLUB LIFE', '從球館到比賽現場') + actions(button('看照片、影片與賽事成績 ↗', href('/about/#club-life'))));
+
 await mkdir(path.join(theme,'patterns'),{recursive:true});
 for (const [slug,html] of Object.entries(patterns)) {
   const title = pages.find(p=>p.pattern===slug)?.title || (slug==='header'?'品牌頁首':'品牌頁尾');

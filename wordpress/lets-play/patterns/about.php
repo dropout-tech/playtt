@@ -133,3 +133,32 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 </section>
 <!-- /wp:group -->
+<!-- wp:html -->
+<section id="club-life" class="lp-section">
+<div class="lp-shell">
+<p class="lp-eyebrow">CLUB LIFE</p>
+<h2>蘆洲、林口的球館日常</h2>
+<div class="lp-grid-2">
+<article class="lp-photo-card">
+  <figure class="lp-photo-frame lp-photo-frame--wide"><img loading="lazy" decoding="async" width="1280" height="720" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/luzhou-team.webp' ) ); ?>" alt="蘆洲館學員與教練在球桌旁合照"></figure>
+  <div class="lp-photo-card-body">
+    <h3>蘆洲館｜第一次拿球拍也能加入</h3>
+    <p>從握拍、控球開始，練習把球穩穩送到對面。冬令營的桌球育樂營把基本動作融入團體遊戲，讓孩子在對打中認識新球友。</p>
+    <p><a href="https://www.instagram.com/lets.play2018/reel/Dfmo0kmPEKD/" target="_blank" rel="noopener noreferrer">看蘆洲冬令營短片 ↗</a>　<a href="https://www.facebook.com/Letsplaypp" target="_blank" rel="noopener noreferrer">蘆洲 Facebook ↗</a></p>
+  </div>
+</article>
+<article class="lp-photo-card">
+  <figure class="lp-photo-frame lp-photo-frame--wide"><img loading="lazy" decoding="async" width="1280" height="960" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/linkou-gathering.webp' ) ); ?>" alt="林口館教練與大小學員在場內集合"></figure>
+  <div class="lp-photo-card-body">
+    <h3>林口館｜跟教練練，也能約球友打</h3>
+    <p>想專心調整動作，可以預約個人課。想找程度相近的球友，可以加入分級團體班。平常也開放零打和租桌，球館提供器材選購服務。</p>
+    <p><a href="https://www.instagram.com/linkoutabletennis/reel/DVbBbkMEtDz/" target="_blank" rel="noopener noreferrer">看場館短片 ↗</a>　<a href="https://www.instagram.com/linkoutabletennis/reel/Df2ERq_ICWM/" target="_blank" rel="noopener noreferrer">看林口冬令營短片 ↗</a>　<a href="https://www.facebook.com/profile.php?id=61584864704682" target="_blank" rel="noopener noreferrer">林口 Facebook ↗</a></p>
+  </div>
+</article>
+</div>
+<h3>2026 年 11 月｜兩館學員賽事成績</h3>
+<p>蘆洲學員在雋濠盃麗山站拿下 U10 女雙優勝，也在獅子王 1300 分積分賽獲得第二名。林口學員則在永信乒乓桌球個人積分賽取得國小四年級組第一名。</p>
+<p><a href="https://www.instagram.com/lets.play2018/p/DgCq_YVGbUf/" target="_blank" rel="noopener noreferrer">看得獎照片與賽事紀錄 ↗</a>　<a href="https://www.facebook.com/playpp2018/reels_tab" target="_blank" rel="noopener noreferrer">看聯盟 Facebook 短片 ↗</a></p>
+</div>
+</section>
+<!-- /wp:html -->
