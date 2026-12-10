@@ -42,7 +42,9 @@ for(const slug of ['','about/','class/','coaches/','locations/','partner/']){
   assert.match(html,/name="description"/);
   assert.ok(html.includes('https://playtt.tw'+('/'+slug)), 'Canonical');
   assert.ok(!/name=['"]robots['"][^>]*noindex/.test(html));
-  assert.ok(html.includes('line.me/R/ti/p/@869usyqy'));
+  for (const account of ['RrskQMk', '330apKT', 'oS2hbAb']) {
+    assert.ok(html.includes(`href="https://lin.ee/${account}"`), `Missing LINE contact ${account} on published page`);
+  }
 }
 // Discover published pages so future routes cannot silently miss the sitemap.
 const canonicalOrigin='https://playtt.tw';

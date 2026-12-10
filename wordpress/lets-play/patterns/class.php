@@ -229,7 +229,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </div>
 
 
-<p class="lp-notice-strong wp-block-paragraph">※ 每學期會調整，實際時間參考當學期開課班級。各分店最新開班時段與剩餘名額，請加入官方 LINE 確認。</p>
+<p class="lp-notice-strong wp-block-paragraph">課表每學期調整，實際時間以當學期開課班級為準。平日上午可彈性安排上課，請先透過分店 LINE 預約。各分店最新開班時段與剩餘名額，請加入官方 LINE 確認。</p>
 
 
 <div class="lp-schedule-wrap">

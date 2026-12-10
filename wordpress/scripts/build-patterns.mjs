@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const theme = path.join(root, 'lets-play');
 const coaches = JSON.parse(await readFile(path.join(root, 'content/coaches.json'), 'utf8')).filter(coach => !coach.pendingIdentity);
+const headquarters = 'https://lin.ee/RrskQMk';
 const line = 'https://line.me/R/ti/p/@869usyqy';
 const escape = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const href = p => `<?php echo esc_url( home_url( '${p}' ) ); ?>`;
@@ -40,7 +41,7 @@ const locations = (full=false) => group('lp-grid-2',locationData.map(location =>
 const patterns = {};
 const navItems = [['關於我們','/about/'],['課程資訊','/class/'],['教練團隊','/coaches/'],['據點','/locations/'],['合作招募','/partner/']];
 patterns.header = group('lp-header',group('lp-shell lp-header-row',block('image',{sizeSlug:'full',linkDestination:'custom',className:'lp-logo'},`<figure class="wp-block-image size-full lp-logo"><a href="${href('/')}"><img src="${asset('brand-logo.svg')}" alt="Let’s Play 桌球聯盟首頁"/></a></figure>`)+block('navigation',{overlayMenu:'mobile',ariaLabel:'主要導覽',layout:{type:'flex',justifyContent:'right'}},navItems.map(([label,url])=>self('navigation-link',{label,url:href(url),kind:'custom'})).join(''))));
-patterns.footer = group('lp-footer',group('lp-shell',group('lp-footer-row',group('lp-footer-brand',img('brand-logo.svg','Let’s Play 桌球聯盟','lp-logo')+p('運動 × 創新。從喜歡開始，一起玩桌球。'))+group('lp-footer-contact',p('<a href="tel:+886988521012">0988-521-012 郭執行長</a><br><a href="tel:+886282861011">02-8286-1011</a><br><a href="mailto:playpp2018@gmail.com">playpp2018@gmail.com</a>')+p('新北市蘆洲區長樂路106號3樓'))+group('lp-footer-social',p(`<a href="${line}">LINE @869usyqy ↗</a>`)+p('<a href="https://www.facebook.com/playpp2018">Facebook ↗</a>')))+group('lp-footer-bottom',p('© Let’s Play 桌球聯盟 · 一起玩，玩出你的可能。'))));
+patterns.footer = group('lp-footer',group('lp-shell',group('lp-footer-row',group('lp-footer-brand',img('brand-logo.svg','Let’s Play 桌球聯盟','lp-logo')+p('運動 × 創新。從喜歡開始，一起玩桌球。'))+group('lp-footer-contact',p('<a href="tel:+886988521012">0988-521-012 郭執行長</a><br><a href="tel:+886282861011">02-8286-1011</a><br><a href="mailto:playpp2018@gmail.com">playpp2018@gmail.com</a>')+p('新北市蘆洲區長樂路106號3樓'))+group('lp-footer-social',p(`<a href="${headquarters}">捷運課程與業務合作｜總部 LINE @655gzubc ↗</a>`)+p('<a href="https://lin.ee/330apKT">蘆洲店 LINE ↗</a>　<a href="https://lin.ee/oS2hbAb">林口店 LINE ↗</a>')+p('<a href="https://www.facebook.com/playpp2018">Facebook ↗</a>')))+group('lp-footer-bottom',p('© Let’s Play 桌球聯盟 · 一起玩，玩出你的可能。'))));
 patterns.footer += p(`<a href="${line}" aria-label="透過 LINE 洽詢與預約">LINE<br>預約 ↗</a>`,'lp-floating-line');
 const soundArt = () => group('lp-sound-grid', ['dong','kii','pa','ka','ko','siou'].map(n=>img('brand-'+n+'.svg','','lp-sound-tile')).join(''));
 patterns.home = group('lp-manual-hero',group('lp-shell lp-manual-hero-grid',group('lp-manual-hero-copy',p('JOOOOO! WITH US. / SINCE 2018','lp-eyebrow')+h('Jo起來，<br>玩一下！',1)+p('從第一拍開始，找到一起玩的快樂。','lp-manual-lead')+p('孩子、大人、朋友與家人，<br>在來回之間，讓桌球走進生活。')+actions(button('LINE 預約體驗 ↗',line),button('找到上場地點',href('/locations/'),true)))+soundArt()),'section')
@@ -83,7 +84,7 @@ patterns.coaches = intro('THE PEOPLE BEHIND YOUR PROGRESS','一起練習，一�
 patterns.locations = intro('OUR LOCATIONS','找到你的上場地點。','查看據點資訊，透過 LINE 確認課程、體驗與租桌時段。')+section(locations(true)+p('臨時公休、課程及租桌時段，請於到館前向各分店確認。','lp-notice'))+cta();
 patterns.partner = intro('PARTNERSHIP & CAREERS','讓更多人，一起玩桌球。','學校、企業、運動場館與教練夥伴，一起創造更多接觸桌球的機會。')
   +section(head('LET’S BUILD SOMETHING','把桌球，帶進不同的生活。')+group('lp-grid-3',group('lp-course',p('01 / EDUCATION','lp-index')+h('學校與補習班合作',3)+p('學校社團、幼兒園與補習班課程，結合遊戲、球感與基礎技術，討論適合孩子的教案。'))+group('lp-course',p('02 / COMMUNITY','lp-index')+h('企業與運動場館',3)+p('公司社團、福委會活動、運動中心與趣味比賽，提供教練進駐及活動合作洽詢。'))+group('lp-course',p('03 / COACHES','lp-index')+h('教練夥伴招募',3)+p('歡迎喜歡教學、樂於交流的教練，一起討論課程合作與發展機會。'))))
-  +section(group('lp-story-grid',group('lp-story-brand',p('SPORT × CREATIVITY','lp-eyebrow')+p('PLAY<br>TOGETHER.','lp-story-word'))+group('lp-story-copy',h('一起把想法，<br>變成新的可能。')+p('從同業聯盟、跨領域課程到桌球活動，我們樂於和不同領域的夥伴交流。')+p('透過 LINE 告訴我們單位名稱、合作構想、預計地點與時間，讓我們一起討論。')+actions(button('LINE 洽談合作 ↗',line)))),'lp-story');
+  +section(group('lp-story-grid',group('lp-story-brand',p('SPORT × CREATIVITY','lp-eyebrow')+p('PLAY<br>TOGETHER.','lp-story-word'))+group('lp-story-copy',h('一起把想法，<br>變成新的可能。')+p('從同業聯盟、跨領域課程到桌球活動，我們樂於和不同領域的夥伴交流。')+p('透過 LINE 告訴我們單位名稱、合作構想、預計地點與時間，讓我們一起討論。')+img('hq-line.png','掃碼加入總部 LINE @655gzubc')+actions(button('捷運課程與業務合作｜總部 LINE ↗',headquarters)))),'lp-story');
 const learningData = JSON.parse(await readFile(path.join(root, 'content/learning.json'), 'utf8'));
 const learning = learningPatterns({group,p,h,img,button,actions,section,head,detail,list,intro,href,asset},learningData);
 patterns['winter-camp-2027'] = learning.camp;

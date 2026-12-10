@@ -101,9 +101,12 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- wp:paragraph -->
 <p>透過 LINE 告訴我們單位名稱、合作構想、預計地點與時間，讓我們一起討論。</p>
 <!-- /wp:paragraph -->
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/hq-line.png' ) ); ?>" alt="掃碼加入總部 LINE @655gzubc"/></figure>
+<!-- /wp:image -->
 <!-- wp:buttons {"className":"lp-actions"} -->
 <div class="wp-block-buttons lp-actions"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://line.me/R/ti/p/@869usyqy">LINE 洽談合作 ↗</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/RrskQMk">捷運課程與業務合作｜總部 LINE ↗</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->

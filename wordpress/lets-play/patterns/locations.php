@@ -48,7 +48,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p>週六、週日 09:00–18:00</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>非營業時間可視課程調整，請先聯繫。</p>
+<p>平日上午可彈性安排上課，請先透過分店 LINE 預約。</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":4} -->
 <h4 class="wp-block-heading">大眾運輸</h4>

@@ -30,7 +30,10 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 <!-- wp:group {"className":"lp-footer-social","layout":{"type":"default"}} -->
 <div class="wp-block-group lp-footer-social"><!-- wp:paragraph -->
-<p><a href="https://line.me/R/ti/p/@869usyqy">LINE @869usyqy ↗</a></p>
+<p><a href="https://lin.ee/RrskQMk">捷運課程與業務合作｜總部 LINE @655gzubc ↗</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://lin.ee/330apKT">蘆洲店 LINE ↗</a>　<a href="https://lin.ee/oS2hbAb">林口店 LINE ↗</a></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p><a href="https://www.facebook.com/playpp2018">Facebook ↗</a></p>

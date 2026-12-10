@@ -33,7 +33,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.surveycake.com/s/Qlr36">前往線上報名 ↗</a></div>
 
 
-<div class="wp-block-button is-style-outline is-style-outline--2"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/ZUA3xsj">本活動 LINE 洽詢 ↗</a></div>
+<div class="wp-block-button is-style-outline is-style-outline--2"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/RrskQMk">捷運課程洽詢｜總部 LINE ↗</a></div>
 
 </div>
 
@@ -55,7 +55,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <h2 class="wp-block-heading">個人班</h2>
 
 
-<p class="wp-block-paragraph">1小時／堂；費用與可約時段請透過本活動 LINE 確認。</p>
+<p class="wp-block-paragraph">1小時／堂；費用與可約時段請透過總部 LINE 確認。</p>
 
 
 <p class="wp-block-paragraph">個人班日期、教練及可約時段，請透過本活動LINE確認。</p>
