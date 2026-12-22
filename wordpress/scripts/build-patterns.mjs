@@ -125,7 +125,7 @@ patterns.footer += p('<a href="https://www.instagram.com/lets.play2018">蘆洲 I
 // Reuse the club gallery and its official social links in WordPress.
 const homepage = await readFile(path.resolve(root, '../cloudflare/public/index.html'), 'utf8');
 const attendance = homepage.match(/<section id="attendance"[\s\S]*?<\/section>/)[0];
-patterns.home += block('html', {}, attendance);
+patterns.home += block('html', {}, attendance + '<script defer src="https://playtt.tw/attendance.js"></script>');
 const aboutPage = await readFile(path.resolve(root, '../cloudflare/public/about/index.html'), 'utf8');
 const vision = aboutPage.match(/<section class="lp-section" id="vision"[\s\S]*?<\/section>/)[0];
 patterns.about += block('html', {}, vision.replaceAll('"/story-', '"https://playtt.tw/story-').replace('href="/locations/"', `href="${href('/locations/')}"`));

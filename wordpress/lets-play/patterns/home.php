@@ -446,7 +446,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </section>
 <!-- /wp:group -->
 <!-- wp:html -->
-<section id="attendance" aria-labelledby="attendance-title" style="background:#063569;color:white;padding:36px 0">
+<section id="attendance" data-month="2026-11-01" aria-labelledby="attendance-title" style="background:#063569;color:white;padding:36px 0">
 <div class="lp-shell">
 <h2 id="attendance-title" style="color:white;font-size:clamp(21px,3vw,30px)">2026 年 11 月｜蘆洲、林口上課紀錄</h2>
 <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px;margin:24px 0">
@@ -457,7 +457,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p>自 2025 年 11 月有點名紀錄起，至 2026 年 11 月底，共有 416 位學員上過課。</p>
 <details><summary style="cursor:pointer">數字怎麼算？</summary><p>依兩館已結束並完成點名的課堂統計。每位學員每堂出席算一次，同一位學員在統計期間只算一人。堂數只計有學員出席的課，排除臨時散客、測試資料及請假、缺席紀錄。</p></details>
 </div>
-</section>
+</section><script defer src="https://playtt.tw/attendance.js"></script>
 <!-- /wp:html -->
 <!-- wp:group {"tagName":"section","className":"lp-section ","layout":{"type":"default"}} -->
 <section class="wp-block-group lp-section "><!-- wp:group {"className":"lp-shell","layout":{"type":"default"}} -->
