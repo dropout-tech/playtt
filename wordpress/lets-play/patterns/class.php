@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/oS2hbAb">林口店 LINE 預約免費體驗 ↗</a></div>
 
 
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#schedule">查看現行課表 ↓</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#schedule">查看蘆洲課表 ↓</a></div>
 
 </div>
 
@@ -79,7 +79,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </div>
 
 
-<p class="wp-block-paragraph">採 3–6 人小班制分齡分級，兼顧球感趣味與系統化基本功。課程價目不公開於網路，歡迎直接加入官方 LINE 洽詢最新方案與名額。</p>
+<p class="wp-block-paragraph">採 3–6 人小班制分齡分級，兼顧球感趣味與系統化基本功。歡迎直接加入官方 LINE 洽詢最新方案與名額。</p>
 
 </div>
 
@@ -158,7 +158,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p class="wp-block-paragraph">每堂 60 分鐘，依個人程度、目標與作息量身安排；支援 1 對 1 至 1 對 3 親友合上，快速突破動作瓶頸。</p>
 
 
-<p class="lp-notice wp-block-paragraph">費用與指定教練方案不公開，請洽各分店官方 LINE。</p>
+<p class="lp-notice wp-block-paragraph">想指定教練或了解費用，請洽分店 LINE。</p>
 
 </div>
 
@@ -198,7 +198,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <div class="lp-trial-banner">
 <div>
 <h3>課程與體驗費用、當學期開課狀況，歡迎現場洽詢或加入官方 LINE 預約免費體驗！</h3>
-<p>價目不公開於網路，告訴我們上課年齡、程度與方便時段，由分店專人於現場或官方 LINE 為您說明最新課程方案、當學期開課名額與預約免費體驗。</p>
+<p>預約時請告訴我們學員年齡、打球經驗和方便的時段，教練會協助選班。</p>
 </div>
 <div class="wp-block-buttons lp-actions is-layout-flex wp-block-buttons-is-layout-flex">
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lin.ee/330apKT">蘆洲店 LINE 洽詢 ↗</a></div>
@@ -219,7 +219,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p class="lp-eyebrow wp-block-paragraph">CURRENT SCHEDULE</p>
 
 
-<h2 class="wp-block-heading">現行團體課程時間表</h2>
+<h2 class="wp-block-heading">蘆洲店｜團體課參考課表</h2>
 
 </div>
 
@@ -229,11 +229,11 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </div>
 
 
-<p class="lp-notice-strong wp-block-paragraph">課表每學期調整，實際時間以當學期開課班級為準。平日上午可彈性安排上課，請先透過分店 LINE 預約。各分店最新開班時段與剩餘名額，請加入官方 LINE 確認。</p>
+<p class="lp-notice-strong wp-block-paragraph">林口店另有課表，請向林口店確認。蘆洲店課表每學期調整，實際時間以當學期開課班級為準。平日上午可彈性安排上課，請先透過分店 LINE 預約。各分店最新開班時段與剩餘名額，請加入官方 LINE 確認。</p>
 
 
 <div class="lp-schedule-wrap">
-<table class="lp-schedule-table" aria-label="現行團體課程時間表（蘆洲館參考）">
+<table class="lp-schedule-table" aria-label="蘆洲店｜團體課參考課表（蘆洲館參考）">
 <thead>
 <tr>
 <th>時段</th>
@@ -322,7 +322,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </div>
 
 
-<p class="lp-notice wp-block-paragraph" style="margin-top:16px;">※ 上表為蘆洲館現行團體課參考；林口店、親子班、媽媽班、銀髮班與個人客製班時段，以及平日 12:00 前早鳥優惠，請直接透過各分店官方 LINE 預約洽詢。</p>
+<p class="lp-notice wp-block-paragraph" style="margin-top:16px;">親子班、媽媽班、銀髮班與個人課可另約時段。<br><a href="https://lin.ee/330apKT">蘆洲店｜確認課表與名額 ↗</a>　<a href="https://lin.ee/oS2hbAb">林口店｜詢問當期課表 ↗</a></p>
 
 </div>
 
