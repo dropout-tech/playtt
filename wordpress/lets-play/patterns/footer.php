@@ -44,7 +44,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 <!-- wp:group {"className":"lp-footer-bottom","layout":{"type":"default"}} -->
 <div class="wp-block-group lp-footer-bottom"><!-- wp:paragraph -->
-<p>© Let’s Play 桌球聯盟 · 一起玩，玩出你的可能。</p>
+<p>© Let’s Play 桌球聯盟 · 一起玩，玩出你的可能。<br><small>課務系統由 <a href="https://dropout.tw/kaiketong" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">琢奧科技・開課通</a> 提供</small></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
