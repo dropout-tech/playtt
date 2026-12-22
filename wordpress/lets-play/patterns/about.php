@@ -134,6 +134,30 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </section>
 <!-- /wp:group -->
 <!-- wp:html -->
+<section class="lp-section" id="vision">
+<div class="lp-shell">
+<p class="lp-eyebrow">LET’S PLAY DREAM</p>
+<h2>一張球桌，讓一家人玩在一起</h2>
+<p>阿寬教練從松山家商一路練球到大學。受到林學宜教授啟發，他開始想，除了比賽和訓練，桌球還能怎麼玩？</p>
+<div class="lp-grid-2">
+<article class="lp-photo-card">
+<video controls playsinline preload="none" width="960" height="540" style="display:block;width:100%;height:auto" poster="https://playtt.tw/story-1.jpg" src="https://playtt.tw/story-1.mp4" aria-label="教練與孩子的球桌練習短片"></video>
+<div class="lp-photo-card-body"><h3>品牌願景｜陪你打上一輩子的球</h3>
+<p>孩子今天學會發球，回家就能教爸媽。週末再約阿公阿嬤來一場，三代人都能輪流上桌。這是我們想像的日常，每個人都能按自己的節奏，享受多接到一球的快樂。</p></div>
+</article>
+<article class="lp-photo-card">
+<video controls playsinline preload="none" width="960" height="540" style="display:block;width:100%;height:auto" poster="https://playtt.tw/story-2.jpg" src="https://playtt.tw/story-2.mp4" aria-label="走進球館看教練示範與學員練習"></video>
+<div class="lp-photo-card-body"><h3>品牌使命｜讓第一拍變簡單</h3>
+<p>教練先陪你試幾球，再用一句好記的口訣，帶你找到揮拍的節奏。我們也和學校、社區及不同領域的夥伴合作，讓更多人有機會拿起球拍。</p></div>
+</article>
+</div>
+<h3>我們珍惜的，是發自內心的快樂</h3>
+<p>孩子專心盯著來球，第一次連續接到三拍。上班族下班後約朋友打一場，把工作的壓力放在場外。退休後，每週都有熟悉的球友等著一起練球。你最想約誰來打下一場？</p>
+<a href="<?php echo esc_url( home_url( '/locations/' ) ); ?>">找球館，約一場免費體驗 ↗</a>
+</div>
+</section>
+<!-- /wp:html -->
+<!-- wp:html -->
 <section id="club-life" class="lp-section">
 <div class="lp-shell">
 <p class="lp-eyebrow">CLUB LIFE</p>

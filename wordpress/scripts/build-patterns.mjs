@@ -124,6 +124,8 @@ patterns.footer += p('<a href="https://www.instagram.com/lets.play2018">蘆洲 I
 
 // Reuse the club gallery and its official social links in WordPress.
 const aboutPage = await readFile(path.resolve(root, '../cloudflare/public/about/index.html'), 'utf8');
+const vision = aboutPage.match(/<section class="lp-section" id="vision"[\s\S]*?<\/section>/)[0];
+patterns.about += block('html', {}, vision.replaceAll('"/story-', '"https://playtt.tw/story-').replace('href="/locations/"', `href="${href('/locations/')}"`));
 const gallery = aboutPage.match(/<section id="club-life"[\s\S]*?<\/section>/)[0];
 patterns.about += block('html', {}, gallery.replace(/\/wp-content\/uploads\/2026\/12\/([\w-]+\.webp)/g, (_, file) => asset(file)));
 patterns.home += section(head('CLUB LIFE', '從球館到比賽現場') + actions(button('看照片、影片與賽事成績 ↗', href('/about/#club-life'))));
