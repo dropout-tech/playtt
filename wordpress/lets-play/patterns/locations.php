@@ -184,3 +184,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 </section>
 <!-- /wp:group -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/class/#linkou-schedule' ) ); ?>">查看林口團體課表 ↗</a></p>
+<!-- /wp:paragraph -->

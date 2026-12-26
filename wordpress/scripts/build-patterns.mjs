@@ -133,6 +133,9 @@ const gallery = aboutPage.match(/<section id="club-life"[\s\S]*?<\/section>/)[0]
 patterns.about += block('html', {}, gallery.replace(/\/wp-content\/uploads\/2026\/12\/([\w-]+\.webp)/g, (_, file) => asset(file)));
 patterns.home += section(head('CLUB LIFE', '從球館到比賽現場') + actions(button('看照片、影片與賽事成績 ↗', href('/about/#club-life'))));
 
+const jointBanner = block('html', {}, `<img src="${asset('metro-abest.jpg')}" width="1087" height="190" style="width:100%;max-width:680px;height:auto;display:block;margin:18px auto" loading="lazy" alt="Let’s Play × A-BEST 體育聯盟 × 台北捷運 Metro Taipei">`);
+for (const slug of ['home', 'about', 'partner']) patterns[slug] += jointBanner;
+patterns.locations += p(`<a href="${href('/class/#linkou-schedule')}">查看林口團體課表 ↗</a>`);
 await mkdir(path.join(theme,'patterns'),{recursive:true});
 for (const [slug,html] of Object.entries(patterns)) {
   const title = pages.find(p=>p.pattern===slug)?.title || (slug==='header'?'品牌頁首':'品牌頁尾');
