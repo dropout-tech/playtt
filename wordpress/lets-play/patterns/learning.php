@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p class="lp-eyebrow wp-block-paragraph">LEARNING &#038; PROGRESS</p>
 
 
-<h1 class="wp-block-heading">看見每一階段的進步。</h1>
+<h1 class="wp-block-heading">桌球課綱與分級檢定</h1>
 
 
 <p class="lp-lead wp-block-paragraph">認識冬夏令營課程流程、初階到菁英的五日課綱，以及檢定考試與學員盃。</p>

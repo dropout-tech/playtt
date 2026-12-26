@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p class="lp-eyebrow wp-block-paragraph">CLASSES &#038; SCHEDULE · 原來，桌球一點也不難！</p>
 
 
-<h1 class="wp-block-heading">一球一球再一球，<br>感受身體節奏感。</h1>
+<h1 class="wp-block-heading">蘆洲、林口桌球課程<br>與每週課表</h1>
 
 
 <p class="lp-lead wp-block-paragraph">從 3 歲超級幼幼班到 90 歲銀髮「爺孫練」，下雨天不能去公園就來打桌球！教練像鄰居大哥哥般用簡單口訣引導，直接加入官方 LINE 即可預約免費體驗！</p>

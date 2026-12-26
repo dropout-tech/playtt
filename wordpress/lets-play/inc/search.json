@@ -1,0 +1,521 @@
+{
+  "home": {
+    "title": "蘆洲、林口桌球教室｜兒童與成人桌球課程｜Let’s Play 桌球聯盟",
+    "description": "在新北市蘆洲、林口學桌球，從幼兒球感、兒童團體班到成人個人課與銀髮班。查看兩館課表、教練與交通資訊，加入分店 LINE 預約免費體驗。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://playtt.tw/#page",
+          "url": "https://playtt.tw/",
+          "name": "蘆洲、林口桌球教室｜兒童與成人桌球課程｜Let’s Play 桌球聯盟",
+          "description": "在新北市蘆洲、林口學桌球，從幼兒球感、兒童團體班到成人個人課與銀髮班。查看兩館課表、教練與交通資訊，加入分店 LINE 預約免費體驗。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          }
+        }
+      ]
+    }
+  },
+  "class": {
+    "title": "蘆洲、林口桌球課表｜幼兒、兒童與成人班｜Let’s Play 桌球聯盟",
+    "description": "依年齡和程度選擇團體班、個人課或菁英班。分別查看蘆洲店與林口店每週上課時段、班級人數、體驗借拍和補課規定。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://playtt.tw/class/#page",
+          "url": "https://playtt.tw/class/",
+          "name": "蘆洲、林口桌球課表｜幼兒、兒童與成人班｜Let’s Play 桌球聯盟",
+          "description": "依年齡和程度選擇團體班、個人課或菁英班。分別查看蘆洲店與林口店每週上課時段、班級人數、體驗借拍和補課規定。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/class/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/class/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "蘆洲、林口桌球課表",
+              "item": "https://playtt.tw/class/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "locations": {
+    "title": "蘆洲、林口桌球館｜地址、交通與停車｜Let’s Play 桌球聯盟",
+    "description": "蘆洲店在長樂路 106 號 3 樓，從捷運蘆洲站步行可達。林口店在中山路 248 號 B1-2，提供免費停車。查詢兩館電話、公車路線與 LINE 預約方式。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "ContactPage",
+          "@id": "https://playtt.tw/locations/#page",
+          "url": "https://playtt.tw/locations/",
+          "name": "蘆洲、林口桌球館｜地址、交通與停車｜Let’s Play 桌球聯盟",
+          "description": "蘆洲店在長樂路 106 號 3 樓，從捷運蘆洲站步行可達。林口店在中山路 248 號 B1-2，提供免費停車。查詢兩館電話、公車路線與 LINE 預約方式。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/locations/#breadcrumb"
+          },
+          "mainEntity": [
+            {
+              "@id": "https://playtt.tw/locations/#luzhou"
+            },
+            {
+              "@id": "https://playtt.tw/locations/#linkou"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/locations/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "蘆洲、林口桌球館",
+              "item": "https://playtt.tw/locations/"
+            }
+          ]
+        },
+        {
+          "@type": "SportsActivityLocation",
+          "@id": "https://playtt.tw/locations/#luzhou",
+          "url": "https://playtt.tw/locations/#luzhou",
+          "name": "Let’s Play 蘆洲店",
+          "telephone": "+886282861011",
+          "image": "https://playtt.tw/wp-content/uploads/2026/12/venue-luzhou-kids.webp",
+          "parentOrganization": {
+            "@id": "https://playtt.tw/#org"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "TW",
+            "addressRegion": "新北市",
+            "addressLocality": "蘆洲區",
+            "streetAddress": "長樂路106號3樓"
+          }
+        },
+        {
+          "@type": "SportsActivityLocation",
+          "@id": "https://playtt.tw/locations/#linkou",
+          "url": "https://playtt.tw/locations/#linkou",
+          "name": "Let’s Play 林口店",
+          "telephone": "+886226026300",
+          "image": "https://playtt.tw/wp-content/uploads/2026/12/venue-linkou-action.webp",
+          "parentOrganization": {
+            "@id": "https://playtt.tw/#org"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "TW",
+            "addressRegion": "新北市",
+            "addressLocality": "林口區",
+            "streetAddress": "菁湖里中山路248號B1-2"
+          }
+        }
+      ]
+    }
+  },
+  "coaches": {
+    "title": "蘆洲、林口桌球教練｜教學特色與經歷｜Let’s Play 桌球聯盟",
+    "description": "認識 Let’s Play 桌球教練的教學方式、專業證照與比賽經歷。從孩子第一次握拍到成人練習發球和對打，依照學習目標洽詢合適的教練。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://playtt.tw/coaches/#page",
+          "url": "https://playtt.tw/coaches/",
+          "name": "蘆洲、林口桌球教練｜教學特色與經歷｜Let’s Play 桌球聯盟",
+          "description": "認識 Let’s Play 桌球教練的教學方式、專業證照與比賽經歷。從孩子第一次握拍到成人練習發球和對打，依照學習目標洽詢合適的教練。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/coaches/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/coaches/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "蘆洲、林口桌球教練",
+              "item": "https://playtt.tw/coaches/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "learning": {
+    "title": "桌球課綱與檢定｜初階到菁英的學習進度｜Let’s Play 桌球聯盟",
+    "description": "了解桌球冬夏令營的三小時流程、五日課綱及 C、B、A、S 四級檢定。查看各段練習項目、通過標準與學員盃參賽方式。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://playtt.tw/learning/#page",
+          "url": "https://playtt.tw/learning/",
+          "name": "桌球課綱與檢定｜初階到菁英的學習進度｜Let’s Play 桌球聯盟",
+          "description": "了解桌球冬夏令營的三小時流程、五日課綱及 C、B、A、S 四級檢定。查看各段練習項目、通過標準與學員盃參賽方式。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/learning/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/learning/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "桌球課綱與檢定",
+              "item": "https://playtt.tw/learning/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "about": {
+    "title": "品牌故事｜從蘆洲到林口，一起玩桌球｜Let’s Play 桌球聯盟",
+    "description": "從 2018 年創立的初衷，到蘆洲與林口球館的教學日常。透過教練影片、課堂照片與學員賽事紀錄，認識 Let’s Play 的教學理念。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "AboutPage",
+          "@id": "https://playtt.tw/about/#page",
+          "url": "https://playtt.tw/about/",
+          "name": "品牌故事｜從蘆洲到林口，一起玩桌球｜Let’s Play 桌球聯盟",
+          "description": "從 2018 年創立的初衷，到蘆洲與林口球館的教學日常。透過教練影片、課堂照片與學員賽事紀錄，認識 Let’s Play 的教學理念。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/about/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/about/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "品牌故事",
+              "item": "https://playtt.tw/about/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "partner": {
+    "title": "桌球教學合作與教練招募｜校園社團、企業活動｜Let’s Play 桌球聯盟",
+    "description": "尋找桌球社團外派教練、企業桌球活動或運動場館合作？了解 Let’s Play 的合作方式與教練招募，透過總部 LINE 洽談地點、時間與人數。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://playtt.tw/partner/#page",
+          "url": "https://playtt.tw/partner/",
+          "name": "桌球教學合作與教練招募｜校園社團、企業活動｜Let’s Play 桌球聯盟",
+          "description": "尋找桌球社團外派教練、企業桌球活動或運動場館合作？了解 Let’s Play 的合作方式與教練招募，透過總部 LINE 洽談地點、時間與人數。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/partner/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/partner/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "桌球教學合作與教練招募",
+              "item": "https://playtt.tw/partner/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "winter-camp-2027": {
+    "title": "2027 台北桌球冬令營｜北投、板橋、南港｜Let’s Play 桌球聯盟",
+    "description": "台北捷運與 A-BEST 體育聯盟合作，2027 年 1 月 21 日至 2 月 4 日共三梯次。查看北投會館、板橋捷運與南港展覽館的桌球特訓班、個人課與報名方式。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://playtt.tw/winter-camp-2027/#page",
+          "url": "https://playtt.tw/winter-camp-2027/",
+          "name": "2027 台北桌球冬令營｜北投、板橋、南港｜Let’s Play 桌球聯盟",
+          "description": "台北捷運與 A-BEST 體育聯盟合作，2027 年 1 月 21 日至 2 月 4 日共三梯次。查看北投會館、板橋捷運與南港展覽館的桌球特訓班、個人課與報名方式。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/winter-camp-2027/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/winter-camp-2027/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "2027 台北桌球冬令營",
+              "item": "https://playtt.tw/winter-camp-2027/"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

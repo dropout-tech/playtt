@@ -49,11 +49,15 @@ for(const slug of ['','about/','class/','coaches/','locations/','partner/']){
 // Discover published pages so future routes cannot silently miss the sitemap.
 const canonicalOrigin='https://playtt.tw';
 const publicUrls=[];
+const seoPages = [];
+const pageTitles = new Set();
+const descriptions = new Set();
 for(const file of files.filter(file=>path.basename(file)==='index.html')){
   const html=await readFile(file,'utf8');
   if(/<meta\b[^>]*name=['"]robots['"][^>]*content=['"][^'"]*\bnoindex\b/i.test(html))continue;
   const relative=path.relative(root,path.dirname(file)).split(path.sep).join('/');
   const expected=canonicalOrigin+'/'+(relative?relative+'/':'');
+  seoPages.push({html, file, relative, expected});
   const canonical=html.match(/<link\b[^>]*rel=['"]canonical['"][^>]*href=['"]([^'"]+)/i)?.[1];
   assert.equal(canonical,expected,'Canonical URL must match published route: '+file);
   publicUrls.push(expected);
@@ -63,6 +67,28 @@ assert.match(sitemap,/<urlset\b[^>]*xmlns="http:\/\/www.sitemaps.org\/schemas\/s
 const sitemapUrls=[...sitemap.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(m=>m[1]);
 assert.equal(sitemapUrls.length,new Set(sitemapUrls).size,'Duplicate sitemap URL');
 assert.deepEqual([...sitemapUrls].sort(),publicUrls.sort(),'Sitemap must contain exactly the published canonical pages');
+for (const {html, file, relative, expected} of seoPages) {
+  const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+  const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
+  assert.ok(title && !pageTitles.has(title), 'Missing or repeated title: ' + file);
+  assert.ok(description && !descriptions.has(description), 'Missing or repeated description: ' + file);
+  pageTitles.add(title);
+  descriptions.add(description);
+  assert.equal(html.match(/<h1\b/g)?.length, 1, file);
+  assert.ok(html.includes('property="og:title" content="' + title + '"'), file);
+  const graph = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1])['@graph'];
+  assert.ok(graph.some(item => item.url === expected && item.name === title), file);
+  if (relative) assert.ok(graph.some(item => item['@type'] === 'BreadcrumbList'), file);
+  if (relative === 'locations') {
+    const venues = graph.filter(item => item['@type'] === 'SportsActivityLocation');
+    assert.equal(venues.length, 2);
+    for (const venue of venues) {
+      assert.ok(html.includes('id="' + venue.url.split('#')[1] + '"'));
+      assert.ok(html.includes('tel:' + venue.telephone));
+      await stat(path.join(root, new URL(venue.image).pathname));
+    }
+  }
+}
 const robots=await readFile(path.join(root,'robots.txt'),'utf8');
 assert.match(robots,/^Sitemap:\s*https:\/\/playtt\.tw\/sitemap\.xml\s*$/m);
 assert.ok(!/^Disallow:\s*\/\s*$/m.test(robots),'Public site must allow crawling');

@@ -50,9 +50,26 @@ add_filter( 'render_block_core/image', function ( $html, $block ) {
 }, 20, 2 );
 
 // Keep core canonical output and sitemap. Provide defaults only when no SEO plugin owns them.
+function playtt_search_metadata() {
+    if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) || defined( 'AIOSEO_VERSION' ) || ! is_page() ) {
+        return array();
+    }
+    static $pages;
+    if ( ! isset( $pages ) ) {
+        $pages = json_decode( file_get_contents( __DIR__ . '/inc/search.json' ), true );
+    }
+    $slug = is_front_page() ? 'home' : get_post_field( 'post_name', get_queried_object_id() );
+    return $pages[ $slug ] ?? array();
+}
+
+add_filter( 'pre_get_document_title', function ( $title ) {
+    return playtt_search_metadata()['title'] ?? $title;
+} );
+
 add_action( 'wp_head', function () {
     if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) || defined( 'AIOSEO_VERSION' ) || is_404() || ! is_singular() ) { return; }
-    $description = get_the_excerpt();
+    $metadata = playtt_search_metadata();
+    $description = $metadata['description'] ?? get_the_excerpt();
     if ( ! $description ) { $description = get_bloginfo( 'description' ); }
     $description = wp_strip_all_tags( $description );
     echo '<meta name="description" content="' . esc_attr( $description ) . '">' . "\n";
@@ -63,6 +80,9 @@ add_action( 'wp_head', function () {
     echo '<meta property="og:locale" content="zh_TW">' . "\n";
     echo '<meta property="og:image" content="' . esc_url( get_theme_file_uri( 'assets/images/share.jpg' ) ) . '">' . "\n";
     $schema = array( '@context' => 'https://schema.org', '@type' => 'WebSite', 'name' => get_bloginfo( 'name' ), 'url' => home_url( '/' ), 'inLanguage' => 'zh-TW' );
+    if ( isset( $metadata['schema'] ) && home_url( '/' ) === 'https://playtt.tw/' ) {
+        $schema = $metadata['schema'];
+    }
     echo '<script type="application/ld+json">' . wp_json_encode( $schema, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP ) . '</script>' . "\n";
 } );
 

@@ -23,6 +23,12 @@ test('new page must be added to sitemap before publication',async()=>{
   await writeFile(path.join(dir,'future/index.html'),html);
   const missing=check(dir);assert.notEqual(missing.status,0);assert.match(missing.stderr,/Sitemap must contain exactly/);
   await sitemap(dir,s=>s.replace('</urlset>','<url><loc>https://playtt.tw/future/</loc></url></urlset>'));
+  const duplicate = check(dir);
+  assert.match(duplicate.stderr, /repeated title/);
+  const title = html.match(/<title>([^<]+)<\/title>/)[1];
+  const description = html.match(/name="description" content="([^"]+)"/)[1];
+  await writeFile(path.join(dir,'future/index.html'), html
+    .replaceAll(title, 'Future page').replaceAll(description, 'Future page description'));
   const included=check(dir);assert.equal(included.status,0,included.stderr);
 });
 test('duplicate sitemap entry is rejected',async()=>{

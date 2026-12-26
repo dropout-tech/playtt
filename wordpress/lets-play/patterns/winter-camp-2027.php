@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p class="lp-eyebrow wp-block-paragraph">WINTER CAMP / 2027</p>
 
 
-<h1 class="wp-block-heading">2027 桌球寒假課程</h1>
+<h1 class="wp-block-heading">2027 桌球冬令營</h1>
 <img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/metro-abest.jpg' ) ); ?>" width="1087" height="190" style="width:100%;max-width:680px;height:auto;display:block;margin:18px auto" loading="lazy" alt="Let’s Play × A-BEST 體育聯盟 × 台北捷運 Metro Taipei">
 
 
