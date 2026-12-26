@@ -172,7 +172,7 @@
         {
           "@type": "SportsActivityLocation",
           "@id": "https://playtt.tw/locations/#luzhou",
-          "url": "https://playtt.tw/locations/#luzhou",
+          "url": "https://playtt.tw/luzhou/",
           "name": "Let’s Play 蘆洲店",
           "telephone": "+886282861011",
           "image": "https://playtt.tw/wp-content/uploads/2026/12/venue-luzhou-kids.webp",
@@ -190,7 +190,7 @@
         {
           "@type": "SportsActivityLocation",
           "@id": "https://playtt.tw/locations/#linkou",
-          "url": "https://playtt.tw/locations/#linkou",
+          "url": "https://playtt.tw/linkou/",
           "name": "Let’s Play 林口店",
           "telephone": "+886226026300",
           "image": "https://playtt.tw/wp-content/uploads/2026/12/venue-linkou-action.webp",
@@ -513,6 +513,192 @@
               "name": "2027 台北桌球冬令營",
               "item": "https://playtt.tw/winter-camp-2027/"
             }
+          ]
+        }
+      ]
+    }
+  },
+  "luzhou": {
+    "title": "蘆洲桌球教室｜捷運蘆洲站附近的兒童與成人桌球課｜Let’s Play",
+    "description": "從捷運蘆洲站步行約 6 分鐘到長樂路 106 號 3 樓。查看兒童、國高中與成人團體課表、平日彈性預約方式及柳堤公園站交通指引。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://playtt.tw/luzhou/#page",
+          "url": "https://playtt.tw/luzhou/",
+          "name": "蘆洲桌球教室｜捷運蘆洲站附近的兒童與成人桌球課｜Let’s Play",
+          "description": "從捷運蘆洲站步行約 6 分鐘到長樂路 106 號 3 樓。查看兒童、國高中與成人團體課表、平日彈性預約方式及柳堤公園站交通指引。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/luzhou/#breadcrumb"
+          },
+          "mainEntity": {
+            "@id": "https://playtt.tw/locations/#luzhou"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/luzhou/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "球館據點",
+              "item": "https://playtt.tw/locations/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "蘆洲店",
+              "item": "https://playtt.tw/luzhou/"
+            }
+          ]
+        },
+        {
+          "@type": "SportsActivityLocation",
+          "@id": "https://playtt.tw/locations/#luzhou",
+          "url": "https://playtt.tw/luzhou/",
+          "name": "Let’s Play 蘆洲店",
+          "telephone": "+886282861011",
+          "image": "https://playtt.tw/wp-content/uploads/2026/12/venue-luzhou-kids.webp",
+          "parentOrganization": {
+            "@id": "https://playtt.tw/#org"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "TW",
+            "addressRegion": "新北市",
+            "addressLocality": "蘆洲區",
+            "streetAddress": "長樂路106號3樓"
+          },
+          "sameAs": [
+            "https://m.facebook.com/Letsplaypp",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        }
+      ]
+    }
+  },
+  "linkou": {
+    "title": "林口桌球教室｜中山路桌球課程、租桌與免費停車｜Let’s Play",
+    "description": "林口桌球教室位於中山路 248 號 B1-2，與特力屋共用免費停車場。查看幼幼班、兒童、國高中、成人及菁英班時段，預約體驗或詢問租桌。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://playtt.tw/linkou/#page",
+          "url": "https://playtt.tw/linkou/",
+          "name": "林口桌球教室｜中山路桌球課程、租桌與免費停車｜Let’s Play",
+          "description": "林口桌球教室位於中山路 248 號 B1-2，與特力屋共用免費停車場。查看幼幼班、兒童、國高中、成人及菁英班時段，預約體驗或詢問租桌。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/linkou/#breadcrumb"
+          },
+          "mainEntity": {
+            "@id": "https://playtt.tw/locations/#linkou"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/linkou/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "球館據點",
+              "item": "https://playtt.tw/locations/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "林口店",
+              "item": "https://playtt.tw/linkou/"
+            }
+          ]
+        },
+        {
+          "@type": "SportsActivityLocation",
+          "@id": "https://playtt.tw/locations/#linkou",
+          "url": "https://playtt.tw/linkou/",
+          "name": "Let’s Play 林口店",
+          "telephone": "+886226026300",
+          "image": "https://playtt.tw/wp-content/uploads/2026/12/venue-linkou-action.webp",
+          "parentOrganization": {
+            "@id": "https://playtt.tw/#org"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "TW",
+            "addressRegion": "新北市",
+            "addressLocality": "林口區",
+            "streetAddress": "菁湖里中山路248號B1-2"
+          },
+          "sameAs": [
+            "https://www.facebook.com/profile.php?id=61584864704682",
+            "https://www.instagram.com/linkoutabletennis/"
           ]
         }
       ]

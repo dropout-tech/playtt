@@ -221,6 +221,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 
 <h2 class="wp-block-heading">蘆洲店｜團體課參考課表</h2>
+<p class="lp-text-link"><a href="<?php echo esc_url( home_url( '/luzhou/' ) ); ?>">蘆洲店課程、交通與預約 →</a></p>
 
 </div>
 
@@ -335,6 +336,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <div class="lp-shell">
 <p class="lp-eyebrow">LINKOU</p>
 <h2>林口店｜團體課參考課表</h2>
+<p class="lp-text-link"><a href="<?php echo esc_url( home_url( '/linkou/' ) ); ?>">林口店課程、交通與預約 →</a></p>
 <p>本期課表列有兒童班、國高中班、成人班、菁英班與幼幼班（5–6 歲）。兒童班依程度分初階、中階和高階。各班是否成班與剩餘名額，請向林口店確認。</p>
 <p>團體班每班 4–6 人，每堂 90 分鐘。菁英班每班 3–6 人，每堂 3 小時。個人課可選一對一至一對三，每堂 60 分鐘，另約時間。</p>
 <div class="lp-grid-2" style="align-items:start;margin:24px 0">

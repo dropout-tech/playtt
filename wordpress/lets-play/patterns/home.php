@@ -445,6 +445,12 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 </section>
 <!-- /wp:group -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/luzhou/' ) ); ?>">蘆洲桌球教室課程與交通 →</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/linkou/' ) ); ?>">林口桌球教室課程與交通 →</a></p>
+<!-- /wp:paragraph -->
 <!-- wp:html -->
 <section id="attendance" data-month="2026-11-01" aria-labelledby="attendance-title" style="background:#063569;color:white;padding:36px 0">
 <div class="lp-shell">

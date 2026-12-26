@@ -102,7 +102,17 @@ const pages = [
   {slug:'partner',pattern:'partner',title:'合作與招募',excerpt:'學校、企業、運動場館與教練夥伴，和 Let’s Play 一起推廣桌球。'},
 ];
 // Keep the published course timetable and assessment criteria in sync with the installable theme.
-for (const slug of ['class', 'learning', 'winter-camp-2027']) {
+const branchSlugs = ['luzhou', 'linkou'];
+const searchMetadata = JSON.parse(await readFile(path.join(theme, 'inc/search.json'), 'utf8'));
+for (const slug of branchSlugs) {
+  const meta = searchMetadata[slug];
+  const title = meta.title.split('｜')[0];
+  pages.push({slug, pattern:slug, title, excerpt:meta.description});
+  const link = p(`<a href="${href('/' + slug + '/')}">${title}課程與交通 →</a>`);
+  patterns.locations += link;
+  patterns.home += link;
+}
+for (const slug of ['class', 'learning', 'winter-camp-2027', ...branchSlugs]) {
   const publicDir = path.resolve(root, '../cloudflare/public');
   const page = await readFile(path.join(publicDir, slug, 'index.html'), 'utf8');
   const sections = page.match(/<section\b[^>]*>[\s\S]*?<\/section>/g);

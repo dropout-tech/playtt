@@ -36,7 +36,7 @@ for(const file of files){
     const target=await stat(resolved);if(target.isDirectory())await stat(path.join(resolved,'index.html'));
   }
 }
-for(const slug of ['','about/','class/','coaches/','locations/','partner/']){
+for(const slug of ['','about/','class/','coaches/','locations/','partner/','luzhou/','linkou/']){
   const html=await readFile(path.join(root,slug,'index.html'),'utf8');
   assert.match(html,/<html lang="zh-TW"/);
   assert.match(html,/name="description"/);
@@ -79,11 +79,22 @@ for (const {html, file, relative, expected} of seoPages) {
   const graph = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1])['@graph'];
   assert.ok(graph.some(item => item.url === expected && item.name === title), file);
   if (relative) assert.ok(graph.some(item => item['@type'] === 'BreadcrumbList'), file);
+  if (['luzhou', 'linkou'].includes(relative)) {
+    const venue = graph.find(item => item['@type'] === 'SportsActivityLocation');
+    assert.equal(venue?.url, expected);
+    assert.ok(html.includes('tel:' + venue.telephone));
+    assert.equal((html.match(/<summary>週/g) || []).length, 7);
+    assert.ok(html.includes('id="schedule"'));
+    for (const from of ['', 'class', 'locations']) {
+      const source = await readFile(path.join(root, from, 'index.html'), 'utf8');
+      assert.ok(source.includes('href="/' + relative + '/"'));
+    }
+  }
   if (relative === 'locations') {
     const venues = graph.filter(item => item['@type'] === 'SportsActivityLocation');
     assert.equal(venues.length, 2);
     for (const venue of venues) {
-      assert.ok(html.includes('id="' + venue.url.split('#')[1] + '"'));
+      assert.ok(html.includes('id="' + venue['@id'].split('#')[1] + '"'));
       assert.ok(html.includes('tel:' + venue.telephone));
       await stat(path.join(root, new URL(venue.image).pathname));
     }

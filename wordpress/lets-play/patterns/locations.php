@@ -185,5 +185,11 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </section>
 <!-- /wp:group -->
 <!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/luzhou/' ) ); ?>">蘆洲桌球教室課程與交通 →</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/linkou/' ) ); ?>">林口桌球教室課程與交通 →</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
 <p><a href="<?php echo esc_url( home_url( '/class/#linkou-schedule' ) ); ?>">查看林口團體課表 ↗</a></p>
 <!-- /wp:paragraph -->
