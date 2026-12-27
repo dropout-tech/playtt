@@ -159,7 +159,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p class="wp-block-paragraph">每堂 60 分鐘，依個人程度、目標與作息量身安排；支援 1 對 1 至 1 對 3 親友合上，快速突破動作瓶頸。</p>
 
 
-<p class="lp-notice wp-block-paragraph">先看<a href="/coaches/">桌球教練的教學特色</a>，再向分店詢問指定教練的時段與費用。</p>
+<p class="lp-notice wp-block-paragraph">先看<a href="<?php echo esc_url( home_url( '/coaches/' ) ); ?>">桌球教練的教學特色</a>，再向分店詢問指定教練的時段與費用。</p>
 
 </div>
 
@@ -406,6 +406,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p class="wp-block-paragraph">想集中練習發球或步法，可以選每堂 60 分鐘的一對一教練課，也能約一到兩位親友一起上課。喜歡和不同球友對打，可以選每堂 90 分鐘的團體班，蘆洲每班 3–6 人，林口每班 4–6 人。</p>
 <p class="wp-block-paragraph">第一次來可預約免費體驗，現場可借球拍。詢問當期課程費用，請點選 <a href="https://lin.ee/330apKT">蘆洲店 LINE</a> 或 <a href="https://lin.ee/oS2hbAb">林口店 LINE</a>，告訴我們學員年齡、程度、人數和方便的時段。</p>
 
+<p class="lp-text-link"><a href="<?php echo esc_url( home_url( '/course-fees/' ) ); ?>">桌球課程費用與選課指南 →</a></p>
 </details>
 
 

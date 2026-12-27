@@ -1048,3 +1048,6 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:group -->
 </section>
 <!-- /wp:group -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/course-fees/' ) ); ?>">桌球課程費用與選課指南 →</a></p>
+<!-- /wp:paragraph -->

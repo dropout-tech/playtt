@@ -703,5 +703,73 @@
         }
       ]
     }
+  },
+  "course-fees": {
+    "title": "桌球課程費用與選課指南｜蘆洲、林口一對一與團體班｜Let’s Play",
+    "description": "桌球一對一和團體班怎麼選？比較蘆洲、林口的每堂時間、班級人數與練習方式，了解詢價時要確認的堂數、補課與球拍需求。透過分店 LINE 取得當期費用，預約免費體驗。",
+    "schema": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://playtt.tw/#website",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "inLanguage": "zh-TW",
+          "publisher": {
+            "@id": "https://playtt.tw/#org"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://playtt.tw/#org",
+          "name": "Let’s Play 桌球聯盟",
+          "url": "https://playtt.tw/",
+          "logo": "https://playtt.tw/wp-content/themes/lets-play/assets/images/brand-logo.svg",
+          "sameAs": [
+            "https://www.facebook.com/playpp2018",
+            "https://www.instagram.com/lets.play2018/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://playtt.tw/course-fees/#page",
+          "url": "https://playtt.tw/course-fees/",
+          "name": "桌球課程費用與選課指南｜蘆洲、林口一對一與團體班｜Let’s Play",
+          "description": "桌球一對一和團體班怎麼選？比較蘆洲、林口的每堂時間、班級人數與練習方式，了解詢價時要確認的堂數、補課與球拍需求。透過分店 LINE 取得當期費用，預約免費體驗。",
+          "inLanguage": "zh-TW",
+          "isPartOf": {
+            "@id": "https://playtt.tw/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://playtt.tw/course-fees/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://playtt.tw/course-fees/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://playtt.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "桌球課程",
+              "item": "https://playtt.tw/class/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "桌球課程費用與選課指南",
+              "item": "https://playtt.tw/course-fees/"
+            }
+          ]
+        }
+      ]
+    }
   }
 }

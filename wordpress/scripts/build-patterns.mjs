@@ -112,7 +112,9 @@ for (const slug of branchSlugs) {
   patterns.locations += link;
   patterns.home += link;
 }
-for (const slug of ['class', 'learning', 'winter-camp-2027', ...branchSlugs]) {
+pages.push({slug:'course-fees',pattern:'course-fees',title:'桌球課程費用與選課指南',excerpt:searchMetadata['course-fees'].description});
+patterns.coaches += p(`<a href="${href('/course-fees/')}">桌球課程費用與選課指南 →</a>`);
+for (const slug of ['course-fees', 'class', 'learning', 'winter-camp-2027', ...branchSlugs]) {
   const publicDir = path.resolve(root, '../cloudflare/public');
   const page = await readFile(path.join(publicDir, slug, 'index.html'), 'utf8');
   const sections = page.match(/<section\b[^>]*>[\s\S]*?<\/section>/g);
