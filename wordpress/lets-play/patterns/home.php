@@ -451,6 +451,15 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- wp:paragraph -->
 <p><a href="<?php echo esc_url( home_url( '/linkou/' ) ); ?>">林口桌球教室課程與交通 →</a></p>
 <!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/kids/' ) ); ?>">蘆洲、林口兒童桌球課程</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/adults/' ) ); ?>">蘆洲、林口成人桌球班</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/trial/' ) ); ?>">免費桌球體驗課</a></p>
+<!-- /wp:paragraph -->
 <!-- wp:html -->
 <section id="attendance" data-month="2026-11-01" aria-labelledby="attendance-title" style="background:#063569;color:white;padding:36px 0">
 <div class="lp-shell">

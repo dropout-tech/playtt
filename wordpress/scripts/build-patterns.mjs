@@ -114,7 +114,15 @@ for (const slug of branchSlugs) {
 }
 pages.push({slug:'course-fees',pattern:'course-fees',title:'桌球課程費用與選課指南',excerpt:searchMetadata['course-fees'].description});
 patterns.coaches += p(`<a href="${href('/course-fees/')}">桌球課程費用與選課指南 →</a>`);
-for (const slug of ['course-fees', 'class', 'learning', 'winter-camp-2027', ...branchSlugs]) {
+const enrolment = Object.keys(searchMetadata).filter(k => ['kids','adults','trial'].includes(k) || k.startsWith('coach-'));
+for (const slug of enrolment) {
+  const meta = searchMetadata[slug];
+  const title = meta.title.split('｜')[0];
+  pages.push({slug,pattern:slug,title,excerpt:meta.description});
+  const target = slug.startsWith('coach-') ? 'coaches' : 'home';
+  patterns[target] += p(`<a href="${href('/'+slug+'/')}">${title}</a>`);
+}
+for (const slug of [...enrolment, 'course-fees', 'class', 'learning', 'winter-camp-2027', ...branchSlugs]) {
   const publicDir = path.resolve(root, '../cloudflare/public');
   const page = await readFile(path.join(publicDir, slug, 'index.html'), 'utf8');
   const sections = page.match(/<section\b[^>]*>[\s\S]*?<\/section>/g);
@@ -128,6 +136,7 @@ for (const slug of ['course-fees', 'class', 'learning', 'winter-camp-2027', ...b
       section = section.replaceAll(url, asset(name));
     }
     section = section.replace(/href="(\/[a-z0-9-]+\/(?:#[a-z-]+)?)"/g, (_, url) => 'href="' + href(url) + '"');
+    if (enrolment.includes(slug)) section = section.replaceAll('"/story-', '"https://playtt.tw/story-');
     blocks.push(block('html', {}, section));
   }
   patterns[slug] = blocks.join('\n');

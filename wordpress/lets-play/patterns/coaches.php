@@ -1051,3 +1051,45 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- wp:paragraph -->
 <p><a href="<?php echo esc_url( home_url( '/course-fees/' ) ); ?>">桌球課程費用與選課指南 →</a></p>
 <!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-01/' ) ); ?>">郭則寬（阿寬）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-02/' ) ); ?>">楊秉翰（羊羊）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-03/' ) ); ?>">賴佩圻（Peggy）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-04/' ) ); ?>">王韻涵（Amber）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-07/' ) ); ?>">蔡鎮宇（小蔡）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-08/' ) ); ?>">林培中（派派）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-09/' ) ); ?>">温達威（威廉）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-11/' ) ); ?>">周長德（小周）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-16/' ) ); ?>">許力仁（小許）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-18/' ) ); ?>">周秉澄（Bingo）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-19/' ) ); ?>">柳俊佑（小佑）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-20/' ) ); ?>">陳予晴（Jessie）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-21/' ) ); ?>">邱昱衽（阿邱）教練</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="<?php echo esc_url( home_url( '/coach-23/' ) ); ?>">陳品勳（小勳）教練</a></p>
+<!-- /wp:paragraph -->

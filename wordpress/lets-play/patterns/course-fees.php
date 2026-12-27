@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <!-- /wp:html -->
 
 <!-- wp:html -->
-<section class="lp-section"><div class="lp-shell"><p class="lp-eyebrow">01 / 選班</p><h2>桌球一對一和團體班怎麼選？</h2>
+<section class="lp-section"><div class="lp-shell"><p class="lp-eyebrow">01 / 選班</p><h2>桌球一對一和團體班怎麼選？</h2><p class="lp-text-link"><a href="<?php echo esc_url( home_url( '/kids/' ) ); ?>">兒童與幼兒桌球課 →</a>　<a href="<?php echo esc_url( home_url( '/adults/' ) ); ?>">成人桌球課 →</a>　<a href="<?php echo esc_url( home_url( '/trial/' ) ); ?>">免費體驗須知 →</a></p>
 <div class="lp-grid-2">
 <div class="lp-course"><h3>想修正動作，選個人課</h3><p><strong>每堂 60 分鐘，1 對 1 至 1 對 3</strong></p><p>例如正手練習很順，一到比賽卻常把球打出界。教練可以觀察你的站位、擊球時間和拍面角度，針對卡住的動作反覆練習。</p><p>想和家人或朋友一起上課，可先告訴分店每個人的程度，確認能否合上。</p><a href="<?php echo esc_url( home_url( '/coaches/' ) ); ?>">看看教練的教學特色 →</a></div>
 <div class="lp-course"><h3>想固定找人對打，選團體班</h3><p><strong>每堂 90 分鐘，蘆洲 3–6 人、林口 4–6 人</strong></p><p>如果你能接回教練餵的球，換個對手卻跟不上節奏，輪流和同學對打就能練習判斷不同球速與落點。初學者也能依年齡和程度分班。</p><p>替孩子選班時，除了年齡，也可以說明孩子能否連續回球，方便教練建議合適的班級。</p><a href="<?php echo esc_url( home_url( '/class/' ) ); ?>">查看兩店每週課表 →</a></div>

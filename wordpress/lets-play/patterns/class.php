@@ -75,7 +75,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <p class="lp-eyebrow wp-block-paragraph">ALL-AGE PROGRAMS</p>
 
 
-<h2 class="wp-block-heading">全齡分齡課程，找到最適合的班級。</h2>
+<h2 class="wp-block-heading">全齡分齡課程，找到最適合的班級。</h2><p class="lp-text-link"><a href="<?php echo esc_url( home_url( '/kids/' ) ); ?>">兒童與幼兒桌球課 →</a>　<a href="<?php echo esc_url( home_url( '/adults/' ) ); ?>">成人桌球課 →</a>　<a href="<?php echo esc_url( home_url( '/trial/' ) ); ?>">免費體驗須知 →</a></p>
 
 </div>
 
