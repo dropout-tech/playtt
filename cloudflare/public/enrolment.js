@@ -1,3 +1,20 @@
+// Let’s Play streams only production traffic. Keep LINE usable if analytics is blocked.
+const measurementId = 'G-M38VJF22J2';
+window.dataLayer = window.dataLayer || [];
+function gtag(){ window.dataLayer.push(arguments); }
+if (location.origin === 'https://playtt.tw' && navigator.globalPrivacyControl !== true) {
+  gtag('js', new Date());
+  gtag('config', measurementId, {
+    page_location: location.origin + location.pathname,
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+  document.head.append(tag);
+}
+
 // Keep branch links functional without JS. A click signals interest, not a booking.
 const stores = new Map([['https://lin.ee/330apKT','luzhou'],['https://lin.ee/oS2hbAb','linkou']]);
 document.addEventListener('click', event => {
@@ -6,9 +23,7 @@ document.addEventListener('click', event => {
   if (!branch) return;
   const placement = link.closest('.lp-trial-nav') ? 'mobile_bar' :
     link.closest('footer') ? 'footer' : link.closest('header') ? 'header' : 'content';
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){ window.dataLayer.push(arguments); }
-  gtag('event','line_contact_click',{branch,placement,page_path:location.pathname});
+  gtag('event','line_contact_click',{send_to:measurementId,branch,placement,page_path:location.pathname});
 });
 const links = [...stores.keys()].map(url => document.querySelector('a[href="'+url+'"]'));
 if (links.every(Boolean)) {
